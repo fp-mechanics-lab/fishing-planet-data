@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+*.tmp
+# 原始抓取与探针产物不进公开仓库
+captures/
+*.log
