@@ -1,0 +1,213 @@
+{
+ "pond_name": "Rocky Lake",
+ "pond_name_cn": "落基湖 科罗拉多",
+ "zones": [
+  {
+   "name": "attr_Trout_Jumping",
+   "x": 0.0,
+   "z": 7.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 1
+  },
+  {
+   "name": "attr_Trout_Jumping (1)",
+   "x": -26.6,
+   "z": 10.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 2
+  },
+  {
+   "name": "attr_Trout_Jumping (2)",
+   "x": 20.4,
+   "z": 15.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 3
+  },
+  {
+   "name": "attr_Trout_Jumping (3)",
+   "x": -15,
+   "z": -11.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 4
+  },
+  {
+   "name": "attr_Trout_Jumping (4)",
+   "x": -3.5,
+   "z": 21.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 5
+  },
+  {
+   "name": "attr_Trout_Jumping (5)",
+   "x": -25.5,
+   "z": -3.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 6
+  },
+  {
+   "name": "attr_Trout_Jumping (6)",
+   "x": 27.2,
+   "z": -7.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 7
+  },
+  {
+   "name": "attr_Trout_Jumping (7)",
+   "x": 1.1,
+   "z": -7.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 8
+  }
+ ],
+ "fish": [
+  {
+   "name": "Black Crappie",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Bluegill",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Colorado Golden Trout",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Cutthroat Trout",
+   "ranks": [
+    "Young",
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Golden Shiner",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Rainbow Trout",
+   "ranks": [
+    "Young",
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "White Bass",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "White Sucker",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Greenback Cutthroat Trout",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Longnose Dace",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  }
+ ],
+ "typeOrder": [
+  "sp_Trout",
+  "fishing_zone",
+  "exit_zone",
+  "teleport_point"
+ ],
+ "terrainOrigin": [
+  -100,
+  -100
+ ],
+ "terrainSize": 200,
+ "terrainGridRes": 1024,
+ "waterThreshold": 0.19607843137254902,
+ "teleportPoints": [
+  {
+   "name": "LocationNenuphars",
+   "x": -12.1,
+   "z": -32.1
+  },
+  {
+   "name": "LocationStones",
+   "x": 32.9,
+   "z": -28.6
+  }
+ ],
+ "landingSpots": [],
+ "fishingZones": [
+  {
+   "name": "fishing-zone",
+   "x": -16.9,
+   "z": -24.17,
+   "w": 4.9,
+   "h": 10.5
+  }
+ ],
+ "exitZones": [
+  {
+   "name": "exit-zone",
+   "x": -73.28,
+   "z": 20.67,
+   "w": 1.99,
+   "h": 8.55
+  }
+ ],
+ "zoneSource": "runtime_registry_v1"
+}

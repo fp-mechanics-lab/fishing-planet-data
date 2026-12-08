@@ -1,0 +1,379 @@
+{
+ "pond_name": "Falcon Lake",
+ "pond_name_cn": "猎鹰湖 俄勒冈",
+ "zones": [
+  {
+   "name": "attr_Trout_Jumping",
+   "x": 14.4,
+   "z": 25.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 1
+  },
+  {
+   "name": "attr_Trout_Jumping (1)",
+   "x": -42.9,
+   "z": -51.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 2
+  },
+  {
+   "name": "attr_Trout_Jumping (2)",
+   "x": 71.1,
+   "z": -28.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 3
+  },
+  {
+   "name": "attr_Trout_Jumping (3)",
+   "x": 43.2,
+   "z": 11.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 4
+  },
+  {
+   "name": "attr_Trout_Jumping (4)",
+   "x": 44.6,
+   "z": 43.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 5
+  },
+  {
+   "name": "attr_Trout_Jumping (5)",
+   "x": -58.2,
+   "z": 63.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 6
+  },
+  {
+   "name": "attr_Trout_Jumping (6)",
+   "x": -16.6,
+   "z": -36.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 7
+  },
+  {
+   "name": "attr_Trout_Jumping (7)",
+   "x": -70.5,
+   "z": -69.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 8
+  },
+  {
+   "name": "attr_Trout_Jumping (8)",
+   "x": -90.8,
+   "z": 106.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 9
+  },
+  {
+   "name": "attr_Trout_Jumping (9)",
+   "x": 90.6,
+   "z": -2.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 10
+  },
+  {
+   "name": "attr_Trout_Jumping (10)",
+   "x": 43.2,
+   "z": 14.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 11
+  },
+  {
+   "name": "attr_Trout_Jumping (11)",
+   "x": -56.2,
+   "z": 70.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 12
+  },
+  {
+   "name": "attr_Trout_Jumping (12)",
+   "x": -20.3,
+   "z": -38.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 13
+  },
+  {
+   "name": "attr_Trout_Jumping (13)",
+   "x": -60.0,
+   "z": -74.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 14
+  },
+  {
+   "name": "attr_Trout_Jumping (14)",
+   "x": 47.0,
+   "z": -49.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Trout",
+   "color": "#ff99cc",
+   "label": "褐鳟活跃区",
+   "serverId": 15
+  }
+ ],
+ "fish": [
+  {
+   "name": "Brown Trout",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Cutthroat Trout",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Oregon Redband Trout",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Pumpkinseed",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Rainbow Trout",
+   "ranks": [
+    "Young",
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Redbreast Sunfish",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Rock Bass",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Smallmouth Bass",
+   "ranks": [
+    "Young",
+    "Common",
+    "Trophy"
+   ]
+  }
+ ],
+ "typeOrder": [
+  "sp_Trout",
+  "landing_spot",
+  "fishing_zone",
+  "exit_zone",
+  "teleport_point"
+ ],
+ "teleportPoints": [
+  {
+   "name": "LocationLogs",
+   "x": -55.9,
+   "z": 1.9
+  },
+  {
+   "name": "LocationFall",
+   "x": 17.7,
+   "z": -81.7
+  },
+  {
+   "name": "LocationRocks",
+   "x": 41.7,
+   "z": 60.9
+  },
+  {
+   "name": "LocationFord",
+   "x": -87.7,
+   "z": -78.6
+  },
+  {
+   "name": "LocationLogsBridge",
+   "x": -76.3,
+   "z": 81.6
+  }
+ ],
+ "waterThreshold": 0.1,
+ "terrainGridRes": 1024,
+ "terrainOrigin": [
+  -317.5,
+  -317.5
+ ],
+ "terrainSize": 635,
+ "landingSpots": [
+  {
+   "name": "Landing Spot",
+   "x": -20.65,
+   "z": -6.27
+  },
+  {
+   "name": "Landing Spot",
+   "x": 39.19,
+   "z": -23.1
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.49,
+   "z": -22.22
+  },
+  {
+   "name": "Landing Spot",
+   "x": 34.47,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.52,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.13,
+   "z": -22.68
+  },
+  {
+   "name": "Landing Spot",
+   "x": 37.61,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.12,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.68,
+   "z": -22.19
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.24,
+   "z": -22.22
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.68,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -22.63
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.49,
+   "z": -21.68
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -22.19
+  },
+  {
+   "name": "Landing Spot",
+   "x": 33.8,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 38.28,
+   "z": -22.8
+  }
+ ],
+ "fishingZones": [
+  {
+   "name": "fishing-zone",
+   "x": -57.33,
+   "z": -10.36,
+   "w": 11.15,
+   "h": 29.94
+  }
+ ],
+ "exitZones": [
+  {
+   "name": "exit-zone",
+   "x": -125.08,
+   "z": 25.81,
+   "w": 3.44,
+   "h": 7.43
+  }
+ ],
+ "zoneSource": "runtime_registry_v1",
+ "gridSize": 0.620117
+}

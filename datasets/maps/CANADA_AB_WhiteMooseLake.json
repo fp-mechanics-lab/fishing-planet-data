@@ -1,0 +1,294 @@
+{
+ "pond_name": "White Moose Lake",
+ "pond_name_cn": "白驼鹿湖 加拿大",
+ "zones": [
+  {
+   "name": "Salmon_Jumping_Atlantic_Attr",
+   "x": -6,
+   "z": -2.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Atlantic",
+   "color": "#ff5566",
+   "label": "大西洋鲑活跃区",
+   "serverId": 1
+  },
+  {
+   "name": "Salmon_Jumping_Atlantic_Attr (1)",
+   "x": 20.2,
+   "z": 29,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Atlantic",
+   "color": "#ff5566",
+   "label": "大西洋鲑活跃区",
+   "serverId": 2
+  },
+  {
+   "name": "Salmon_Jumping_Atlantic_Attr (2)",
+   "x": 52.7,
+   "z": 51.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Atlantic",
+   "color": "#ff5566",
+   "label": "大西洋鲑活跃区",
+   "serverId": 3
+  },
+  {
+   "name": "Salmon_Jumping_Atlantic_Attr (3)",
+   "x": 83.5,
+   "z": 77,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Atlantic",
+   "color": "#ff5566",
+   "label": "大西洋鲑活跃区",
+   "serverId": 4
+  },
+  {
+   "name": "Salmon_Jumping_Atlantic_Attr (4)",
+   "x": 48.2,
+   "z": 92,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Atlantic",
+   "color": "#ff5566",
+   "label": "大西洋鲑活跃区",
+   "serverId": 5
+  },
+  {
+   "name": "Salmon_Jumping_Atlantic_Attr (5)",
+   "x": 5.9,
+   "z": 73.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Atlantic",
+   "color": "#ff5566",
+   "label": "大西洋鲑活跃区",
+   "serverId": 6
+  },
+  {
+   "name": "Salmon_Jumping_Atlantic_Attr (6)",
+   "x": -41.9,
+   "z": 42.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Atlantic",
+   "color": "#ff5566",
+   "label": "大西洋鲑活跃区",
+   "serverId": 7
+  },
+  {
+   "name": "Salmon_Jumping_Atlantic_Attr (7)",
+   "x": -63.9,
+   "z": -12,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Atlantic",
+   "color": "#ff5566",
+   "label": "大西洋鲑活跃区",
+   "serverId": 8
+  }
+ ],
+ "fish": [
+  {
+   "name": "Atlantic Salmon",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Brook Trout",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Burbot",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Lake Chub",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Lake Trout",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Lake Whitefish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Northern Pike",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Pumpkinseed",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Splake",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "White Sucker",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Yellow Perch",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  }
+ ],
+ "typeOrder": [
+  "sp_Atlantic",
+  "landing_spot",
+  "exit_zone",
+  "teleport_point"
+ ],
+ "teleportPoints": [
+  {
+   "name": "LocationFishermanHouse",
+   "x": 62.4,
+   "z": -5.0
+  },
+  {
+   "name": "LocationBridge",
+   "x": 126.6,
+   "z": 65.5
+  }
+ ],
+ "waterThreshold": 0.4975,
+ "terrainGridRes": 1024,
+ "terrainOrigin": [
+  -464.6000061035156,
+  -451.2999877929688
+ ],
+ "terrainSize": 750,
+ "landingSpots": [
+  {
+   "name": "Landing Spot",
+   "x": 38.28,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -22.19
+  },
+  {
+   "name": "Landing Spot",
+   "x": 33.8,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -22.63
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.49,
+   "z": -21.68
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.24,
+   "z": -22.22
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.67,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.12,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.68,
+   "z": -22.19
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.13,
+   "z": -22.68
+  },
+  {
+   "name": "Landing Spot",
+   "x": 37.61,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.52,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 34.47,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 39.19,
+   "z": -23.1
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.49,
+   "z": -22.22
+  }
+ ],
+ "fishingZones": [],
+ "exitZones": [
+  {
+   "name": "exit-zone-2",
+   "x": 43.18,
+   "z": -23.96,
+   "w": 7.23,
+   "h": 8.55
+  }
+ ],
+ "zoneSource": "runtime_registry_v1"
+}

@@ -1,0 +1,861 @@
+{
+ "pond_name": "Lone Star Lake",
+ "pond_name_cn": "德克萨斯 孤星湖",
+ "zones": [
+  {
+   "name": "FAZ_Jump_Shad_LmBass",
+   "x": 14.9,
+   "z": 20.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 1
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (1)",
+   "x": 120.7,
+   "z": 49.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 2
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (2)",
+   "x": 162.5,
+   "z": 20.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 3
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (3)",
+   "x": 214.7,
+   "z": 23.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 4
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (4)",
+   "x": 30.7,
+   "z": 48.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 5
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (5)",
+   "x": 46.0,
+   "z": -23.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 6
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (6)",
+   "x": 46.8,
+   "z": -46.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 7
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (7)",
+   "x": 68.6,
+   "z": -52.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 8
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (8)",
+   "x": 70.8,
+   "z": -20.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 9
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (9)",
+   "x": 99.5,
+   "z": -36.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 10
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (10)",
+   "x": 133.3,
+   "z": -23.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 11
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (11)",
+   "x": -49.3,
+   "z": -16.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 12
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (12)",
+   "x": -60.0,
+   "z": 23.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 13
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (13)",
+   "x": -79.5,
+   "z": 12.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 14
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (14)",
+   "x": -141.2,
+   "z": 45.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 15
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (15)",
+   "x": -195.2,
+   "z": 5.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 16
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (16)",
+   "x": -210.1,
+   "z": 27.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 17
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (17)",
+   "x": -153.8,
+   "z": -31.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 18
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (18)",
+   "x": -124.9,
+   "z": -48.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 19
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (19)",
+   "x": -78.1,
+   "z": -54.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 20
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (20)",
+   "x": -28.8,
+   "z": -38.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 21
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (21)",
+   "x": -136.7,
+   "z": -35.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 22
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (22)",
+   "x": -153.9,
+   "z": 10.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 23
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (23)",
+   "x": -141.5,
+   "z": 17.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 24
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (24)",
+   "x": -34.7,
+   "z": 14.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 25
+  },
+  {
+   "name": "FAZ_Jump_Pike",
+   "x": 34.3,
+   "z": 51.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pike",
+   "color": "#ff9900",
+   "label": "白斑狗鱼活跃区",
+   "serverId": 50
+  },
+  {
+   "name": "FAZ_Jump_Pike (1)",
+   "x": 55.6,
+   "z": -26.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 51
+  },
+  {
+   "name": "FAZ_Jump_Pike (2)",
+   "x": 59.6,
+   "z": -46.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 52
+  },
+  {
+   "name": "FAZ_Jump_Pike (3)",
+   "x": 30.4,
+   "z": -40.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 53
+  },
+  {
+   "name": "FAZ_Jump_Pike (4)",
+   "x": 160.2,
+   "z": 0.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 54
+  },
+  {
+   "name": "FAZ_Jump_Pike (5)",
+   "x": 154.3,
+   "z": 39.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 55
+  },
+  {
+   "name": "FAZ_Jump_Pike (6)",
+   "x": 209.3,
+   "z": 33.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 56
+  },
+  {
+   "name": "FAZ_Jump_Pike (7)",
+   "x": 233.6,
+   "z": 40.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 57
+  },
+  {
+   "name": "FAZ_Jump_Pike (8)",
+   "x": -28.1,
+   "z": -27.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 58
+  },
+  {
+   "name": "FAZ_Jump_Pike (9)",
+   "x": -86.2,
+   "z": -54.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 59
+  },
+  {
+   "name": "FAZ_Jump_Pike (10)",
+   "x": -141.4,
+   "z": -34.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 60
+  },
+  {
+   "name": "FAZ_Jump_Pike (11)",
+   "x": -158.9,
+   "z": 35.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 61
+  },
+  {
+   "name": "FAZ_Jump_Pike (12)",
+   "x": -136.3,
+   "z": 55.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 62
+  },
+  {
+   "name": "FAZ_Jump_Pike (13)",
+   "x": -245.0,
+   "z": 20.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 63
+  },
+  {
+   "name": "FAZ_Jump_Pike (14)",
+   "x": -193.0,
+   "z": 4.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 64
+  },
+  {
+   "name": "FAZ_Jump_Pike (15)",
+   "x": -83,
+   "z": 20.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 65
+  },
+  {
+   "name": "FAZ_Jump_Pike (16)",
+   "x": 165.3,
+   "z": 20.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 66
+  },
+  {
+   "name": "FAZ_Jump_Pike (17)",
+   "x": 273.0,
+   "z": 51.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "faz",
+   "color": "#00ff88",
+   "label": "FAZ 活跃区",
+   "serverId": 67
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass",
+   "x": -34.4,
+   "z": 13.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 100
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (1)",
+   "x": -45.4,
+   "z": -21.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 101
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (2)",
+   "x": -62.6,
+   "z": 22.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 102
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (3)",
+   "x": -81.9,
+   "z": -54.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 103
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (4)",
+   "x": -109.8,
+   "z": 32.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 104
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (5)",
+   "x": -128.7,
+   "z": -49.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 105
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (6)",
+   "x": -139.4,
+   "z": -37.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 106
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (7)",
+   "x": -232.5,
+   "z": 19.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 107
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (8)",
+   "x": -43.3,
+   "z": -15.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 108
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (9)",
+   "x": -31.6,
+   "z": 9.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 109
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (10)",
+   "x": -111.7,
+   "z": 35.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 110
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (11)",
+   "x": -228.3,
+   "z": 14,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 111
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass (12)",
+   "x": -83.3,
+   "z": -54.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 112
+  }
+ ],
+ "fish": [
+  {
+   "name": "Blacktail Shiner",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Bluegill",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Channel Catfish",
+   "ranks": [
+    "Young"
+   ]
+  },
+  {
+   "name": "Golden Shiner",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Grass Pickerel",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Green Sunfish",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Redear Sunfish",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Smallmouth Buffalo",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Spotted Bass",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "White Crappie",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Guadalupe Bass",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Warmouth",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Yellow Bass",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Largemouth Bass",
+   "ranks": [
+    "Young"
+   ]
+  },
+  {
+   "name": "Threadfin Shad",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  }
+ ],
+ "typeOrder": [
+  "sp_Shad",
+  "sp_Pike",
+  "faz",
+  "landing_spot",
+  "fishing_zone",
+  "exit_zone",
+  "teleport_point"
+ ],
+ "landingSpots": [
+  {
+   "name": "Landing Spot",
+   "x": 124.12,
+   "z": 60.12
+  },
+  {
+   "name": "Landing Spot",
+   "x": 120.16,
+   "z": 61.21
+  },
+  {
+   "name": "Landing Spot",
+   "x": 116.13,
+   "z": 60.12
+  },
+  {
+   "name": "Landing Spot",
+   "x": 120.16,
+   "z": 60.42
+  },
+  {
+   "name": "Landing Spot",
+   "x": 120.93,
+   "z": 62.12
+  },
+  {
+   "name": "Landing Spot",
+   "x": 118.7,
+   "z": 61.15
+  },
+  {
+   "name": "Landing Spot",
+   "x": 119.48,
+   "z": 60.12
+  },
+  {
+   "name": "Landing Spot",
+   "x": 118.49,
+   "z": 62.33
+  },
+  {
+   "name": "Landing Spot",
+   "x": 119.49,
+   "z": 61.2
+  },
+  {
+   "name": "Landing Spot",
+   "x": 118.51,
+   "z": 60.33
+  },
+  {
+   "name": "Landing Spot",
+   "x": 122.92,
+   "z": 60.12
+  },
+  {
+   "name": "Landing Spot",
+   "x": 119.2,
+   "z": 62.33
+  },
+  {
+   "name": "Landing Spot",
+   "x": 117.34,
+   "z": 60.12
+  },
+  {
+   "name": "Landing Spot",
+   "x": 120.16,
+   "z": 62.33
+  },
+  {
+   "name": "Landing Spot",
+   "x": 125.75,
+   "z": 59.58
+  },
+  {
+   "name": "Landing Spot",
+   "x": 120.93,
+   "z": 61.14
+  }
+ ],
+ "fishingZones": [
+  {
+   "name": "fishing-zone-1",
+   "x": 152.28,
+   "z": 17.68,
+   "w": 6.7,
+   "h": 7.95
+  }
+ ],
+ "exitZones": [
+  {
+   "name": "exit-zone-dam1",
+   "x": -31.03,
+   "z": 75.89,
+   "w": 6.2,
+   "h": 6.24
+  }
+ ],
+ "terrainGridRes": 1024,
+ "terrainOrigin": [
+  -500,
+  -500
+ ],
+ "terrainSize": 1000,
+ "teleportPoints": [
+  {
+   "name": "LocationHome",
+   "x": 69.0,
+   "z": -19.2
+  },
+  {
+   "name": "LocationBridge",
+   "x": 89.7,
+   "z": 55.4
+  },
+  {
+   "name": "LocationUnderDam",
+   "x": -20.1,
+   "z": 60.1
+  },
+  {
+   "name": "Location1",
+   "x": 64.6,
+   "z": -5.7
+  }
+ ],
+ "waterThreshold": 0.25,
+ "zoneSource": "runtime_registry_v1",
+ "gridSize": 0.976562
+}

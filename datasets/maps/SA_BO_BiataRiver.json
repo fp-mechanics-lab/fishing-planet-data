@@ -1,0 +1,1713 @@
+{
+ "pond_name": "Marron River",
+ "pond_name_cn": "玻利维亚 马龙河",
+ "zones": [
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (1)",
+   "x": 127.9,
+   "z": -522.4,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 1
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (2)",
+   "x": 61.5,
+   "z": -453.8,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 2
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (3)",
+   "x": 24.8,
+   "z": -368.6,
+   "w": 15.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 3
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (4)",
+   "x": -21.3,
+   "z": -295.1,
+   "w": 13.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 4
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (5)",
+   "x": -74.8,
+   "z": -248.6,
+   "w": 17.0,
+   "h": 11.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 5
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (6)",
+   "x": -227.6,
+   "z": -208.4,
+   "w": 15.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 6
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (7)",
+   "x": -139.0,
+   "z": -125.9,
+   "w": 8.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 7
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (8)",
+   "x": -100.9,
+   "z": -127.2,
+   "w": 14.0,
+   "h": 9.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 8
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (9)",
+   "x": -196.5,
+   "z": -67.9,
+   "w": 14.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 9
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (10)",
+   "x": -123.8,
+   "z": -41.8,
+   "w": 14.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 10
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (11)",
+   "x": -151.6,
+   "z": -10.1,
+   "w": 16.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 11
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (12)",
+   "x": -167.2,
+   "z": 155.3,
+   "w": 16.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 12
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (13)",
+   "x": -260.0,
+   "z": 220.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 13
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (14)",
+   "x": -330.9,
+   "z": 207.2,
+   "w": 18.0,
+   "h": 11.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 14
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (15)",
+   "x": -367.6,
+   "z": 320.1,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 15
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (16)",
+   "x": -430.8,
+   "z": 384.1,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 16
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (17)",
+   "x": -237.8,
+   "z": 277.9,
+   "w": 15.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 17
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (18)",
+   "x": -309.6,
+   "z": 444.5,
+   "w": 9.0,
+   "h": 9.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 18
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (19)",
+   "x": -171.2,
+   "z": 327.5,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 19
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (20)",
+   "x": -162.6,
+   "z": 381.8,
+   "w": 17.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 20
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (21)",
+   "x": 170.6,
+   "z": -93.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 21
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (22)",
+   "x": 234.0,
+   "z": 28.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 22
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (23)",
+   "x": 209.9,
+   "z": 199.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 23
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (24)",
+   "x": 236.6,
+   "z": 300.0,
+   "w": 11.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 24
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (25)",
+   "x": 172.7,
+   "z": 326.3,
+   "w": 14.0,
+   "h": 9.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 25
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (26)",
+   "x": 198.4,
+   "z": 545.7,
+   "w": 9.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 26
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (27)",
+   "x": 175.9,
+   "z": 672.9,
+   "w": 12.0,
+   "h": 9.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 27
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (28)",
+   "x": 247.8,
+   "z": 598.9,
+   "w": 16.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 28
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (29)",
+   "x": 137.9,
+   "z": -346.7,
+   "w": 16.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 29
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (30)",
+   "x": 153.8,
+   "z": -224.2,
+   "w": 11.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 30
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (31)",
+   "x": -4.1,
+   "z": -184.2,
+   "w": 20.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 31
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (32)",
+   "x": 46.1,
+   "z": -79.4,
+   "w": 15.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 32
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (33)",
+   "x": 98.4,
+   "z": 103.2,
+   "w": 12.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 33
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (34)",
+   "x": 122.4,
+   "z": 0.4,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 34
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (35)",
+   "x": -65.4,
+   "z": 320.2,
+   "w": 10.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 35
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (36)",
+   "x": 43.7,
+   "z": 241.7,
+   "w": 15.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 36
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (37)",
+   "x": 93.8,
+   "z": 309.1,
+   "w": 10.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 37
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (38)",
+   "x": 61.4,
+   "z": 468.6,
+   "w": 14.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 38
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (39)",
+   "x": -7.3,
+   "z": 403.2,
+   "w": 14.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 39
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (40)",
+   "x": -18.9,
+   "z": 457.9,
+   "w": 9.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 40
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (41)",
+   "x": -106.0,
+   "z": 545.3,
+   "w": 13.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 41
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (42)",
+   "x": -61.7,
+   "z": 660.8,
+   "w": 15.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 42
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (43)",
+   "x": -139.1,
+   "z": 688.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 43
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (44)",
+   "x": 54.9,
+   "z": -426.7,
+   "w": 11.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 44
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (45)",
+   "x": -67.7,
+   "z": -254.9,
+   "w": 15.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 45
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (46)",
+   "x": -148.2,
+   "z": -142.8,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 46
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (47)",
+   "x": -102.3,
+   "z": -124.9,
+   "w": 15.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 47
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (48)",
+   "x": -202.9,
+   "z": -60.5,
+   "w": 13.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 48
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (49)",
+   "x": -155.7,
+   "z": -6.2,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 49
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (50)",
+   "x": -168.7,
+   "z": 167.5,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 50
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (51)",
+   "x": -367.2,
+   "z": 318.6,
+   "w": 15.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 51
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (52)",
+   "x": -434.5,
+   "z": 393.9,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 52
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (53)",
+   "x": -309.5,
+   "z": 444.1,
+   "w": 10.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 53
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (54)",
+   "x": -170.2,
+   "z": 372.1,
+   "w": 15.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 54
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (55)",
+   "x": 201.6,
+   "z": 59.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 55
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (56)",
+   "x": 209.4,
+   "z": 198.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 56
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (57)",
+   "x": 237.3,
+   "z": 298.8,
+   "w": 9.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 57
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (58)",
+   "x": 173.6,
+   "z": 329.8,
+   "w": 11.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 58
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (59)",
+   "x": 219.2,
+   "z": 651.7,
+   "w": 17.0,
+   "h": 9.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 59
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (60)",
+   "x": 251.3,
+   "z": 602.8,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 60
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (61)",
+   "x": -6.1,
+   "z": -177.2,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 61
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (62)",
+   "x": -63.8,
+   "z": 208.5,
+   "w": 22.0,
+   "h": 13.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 62
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (63)",
+   "x": 64,
+   "z": 453.5,
+   "w": 17.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 63
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (64)",
+   "x": -5.6,
+   "z": 352.6,
+   "w": 12.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 64
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (65)",
+   "x": -20.4,
+   "z": 437.3,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 65
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (66)",
+   "x": -113.6,
+   "z": 549.2,
+   "w": 9.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 66
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (67)",
+   "x": -71.0,
+   "z": 675.6,
+   "w": 15.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 67
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (68)",
+   "x": -139.6,
+   "z": 695.0,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 68
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (69)",
+   "x": 236.0,
+   "z": -552.8,
+   "w": 14.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 69
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (70)",
+   "x": 70.1,
+   "z": -373.8,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 70
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (71)",
+   "x": -190.8,
+   "z": -187.4,
+   "w": 15.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 71
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (72)",
+   "x": -175.6,
+   "z": -123.0,
+   "w": 9.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 72
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (73)",
+   "x": -82.4,
+   "z": -62.7,
+   "w": 11.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 73
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (74)",
+   "x": 86.8,
+   "z": -194.9,
+   "w": 11.0,
+   "h": 11.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 74
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (75)",
+   "x": -30.1,
+   "z": -54.6,
+   "w": 15.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 75
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (76)",
+   "x": 216.8,
+   "z": -22.2,
+   "w": 14.0,
+   "h": 9.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 76
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (77)",
+   "x": 196.0,
+   "z": 219.4,
+   "w": 13.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 77
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (78)",
+   "x": 210.9,
+   "z": 411.3,
+   "w": 15.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 78
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (79)",
+   "x": 72.1,
+   "z": 369.7,
+   "w": 24.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 79
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (80)",
+   "x": -18.0,
+   "z": 474.6,
+   "w": 10.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 80
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (81)",
+   "x": -101.5,
+   "z": 109.7,
+   "w": 14.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 81
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (82)",
+   "x": -131.1,
+   "z": 683.2,
+   "w": 13.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 82
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (83)",
+   "x": -133.8,
+   "z": 710.1,
+   "w": 12.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 83
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (84)",
+   "x": -182.1,
+   "z": 248.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 84
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (85)",
+   "x": -203.2,
+   "z": 386.0,
+   "w": 11.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 85
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (86)",
+   "x": -296.3,
+   "z": 262.1,
+   "w": 14.0,
+   "h": 8.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 86
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (87)",
+   "x": 170.7,
+   "z": -517.7,
+   "w": 20.0,
+   "h": 15.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 87
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (88)",
+   "x": 72.8,
+   "z": -285.3,
+   "w": 25.0,
+   "h": 20.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 88
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (89)",
+   "x": 21.2,
+   "z": -108.1,
+   "w": 30.0,
+   "h": 25.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 89
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (90)",
+   "x": 9.0,
+   "z": 180.3,
+   "w": 30.0,
+   "h": 25.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 90
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (91)",
+   "x": -38.2,
+   "z": 491.9,
+   "w": 25.0,
+   "h": 20.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 91
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (92)",
+   "x": -74.2,
+   "z": 661.8,
+   "w": 15.0,
+   "h": 15.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 92
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (93)",
+   "x": 127.0,
+   "z": 566.9,
+   "w": 20.0,
+   "h": 15.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 93
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (94)",
+   "x": 84.7,
+   "z": 334.9,
+   "w": 25.0,
+   "h": 15.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 94
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (95)",
+   "x": 126.1,
+   "z": 82.8,
+   "w": 25.0,
+   "h": 20.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 95
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (96)",
+   "x": 195.2,
+   "z": 210.1,
+   "w": 20.0,
+   "h": 20.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 96
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (97)",
+   "x": -66.2,
+   "z": -256.8,
+   "w": 20.0,
+   "h": 20.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 97
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (98)",
+   "x": -190.2,
+   "z": -231.5,
+   "w": 30.0,
+   "h": 25.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 98
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (99)",
+   "x": -120.8,
+   "z": -101.0,
+   "w": 20.0,
+   "h": 15.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 99
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (100)",
+   "x": -140.2,
+   "z": 62.8,
+   "w": 15.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 100
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (101)",
+   "x": -325.3,
+   "z": 216.8,
+   "w": 20.0,
+   "h": 15.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 101
+  },
+  {
+   "name": "Bubbles_PeacockBass_Big_Attr (102)",
+   "x": -275.0,
+   "z": 339.3,
+   "w": 15.0,
+   "h": 10.0,
+   "type": "sp_PeacockBass",
+   "color": "#ff44cc",
+   "label": "眼点丽鱼活跃区",
+   "serverId": 102
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (103)",
+   "x": 184.7,
+   "z": -547.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 103
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (104)",
+   "x": 51.9,
+   "z": -440.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 104
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (105)",
+   "x": -121.7,
+   "z": -225.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 105
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (106)",
+   "x": -255.2,
+   "z": -128.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 106
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (107)",
+   "x": -129.6,
+   "z": -97.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 107
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (108)",
+   "x": -219.2,
+   "z": -26.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 108
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (109)",
+   "x": -121.5,
+   "z": 25.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 109
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (110)",
+   "x": -176.8,
+   "z": 104.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 110
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (111)",
+   "x": -273.3,
+   "z": 251.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 111
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (112)",
+   "x": -411.5,
+   "z": 360.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 112
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (113)",
+   "x": -185.4,
+   "z": 237.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 113
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (114)",
+   "x": -206.0,
+   "z": 356.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 114
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (115)",
+   "x": -138.1,
+   "z": 426.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 115
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (116)",
+   "x": -293.7,
+   "z": 348.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 116
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (117)",
+   "x": -18.6,
+   "z": -131.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 117
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (118)",
+   "x": -72.3,
+   "z": 310.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 118
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (119)",
+   "x": -15.9,
+   "z": 422.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 119
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (120)",
+   "x": -115.4,
+   "z": 553.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 120
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (121)",
+   "x": -118.9,
+   "z": 714.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 121
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (122)",
+   "x": -105.9,
+   "z": 692.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 122
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (123)",
+   "x": 73.4,
+   "z": 359.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 123
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (124)",
+   "x": 61.3,
+   "z": 478,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 124
+  },
+  {
+   "name": "Brycon_FishJumping _Attr (125)",
+   "x": -23.0,
+   "z": 448.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Brycon",
+   "color": "#ccaa33",
+   "label": "石脂鲤活跃区",
+   "serverId": 125
+  }
+ ],
+ "fish": [
+  {
+   "name": "Apapa",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Biara",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Brycon",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Butterfly Peacock Bass",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Flatwhiskered Catfish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Gilded Catfish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Jacunda",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Oscar",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Payara",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Red Peacock Bass",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Red Tail Barracuda",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Red-Bellied Piranha",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Redeye Piranha",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Redtail Catfish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Ripsaw Catfish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Silver Croaker",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Sorubim Catfish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Spotted Aracu",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Tambaqui",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Trahira",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  }
+ ],
+ "typeOrder": [
+  "sp_PeacockBass",
+  "sp_Brycon",
+  "landing_spot",
+  "fishing_zone",
+  "teleport_point"
+ ],
+ "teleportPoints": [
+  {
+   "name": "Loc_1_Tree",
+   "x": 180.3,
+   "z": -377.3
+  },
+  {
+   "name": "Loc_2_Doc",
+   "x": 133.0,
+   "z": 276.2
+  },
+  {
+   "name": "Loc_3_Village",
+   "x": 134.5,
+   "z": 504.1
+  },
+  {
+   "name": "Loc_4_Lake",
+   "x": -200.5,
+   "z": -280.0
+  },
+  {
+   "name": "Loc_5_Island",
+   "x": 54.9,
+   "z": 106.7
+  },
+  {
+   "name": "Loc_6_Sunken_Tree",
+   "x": -304.4,
+   "z": 187.2
+  },
+  {
+   "name": "dock",
+   "x": 124.0,
+   "z": 273.5
+  }
+ ],
+ "waterThreshold": 0.125,
+ "terrainGridRes": 1024,
+ "terrainOrigin": [
+  -600,
+  -600
+ ],
+ "terrainSize": 1400,
+ "landingSpots": [
+  {
+   "name": "Landing Spot",
+   "x": -196.82,
+   "z": 70.0
+  },
+  {
+   "name": "Landing Spot",
+   "x": -199.58,
+   "z": 71.24
+  },
+  {
+   "name": "Landing Spot",
+   "x": -197.49,
+   "z": 70.0
+  },
+  {
+   "name": "Landing Spot",
+   "x": -199.97,
+   "z": 70.12
+  },
+  {
+   "name": "Landing Spot",
+   "x": -198.61,
+   "z": 70.58
+  },
+  {
+   "name": "Landing Spot",
+   "x": -195.91,
+   "z": 69.7
+  },
+  {
+   "name": "Landing Spot",
+   "x": -199.04,
+   "z": 71.24
+  },
+  {
+   "name": "Landing Spot",
+   "x": -200.63,
+   "z": 70.0
+  },
+  {
+   "name": "Landing Spot",
+   "x": -198.61,
+   "z": 71.12
+  },
+  {
+   "name": "Landing Spot",
+   "x": -199.04,
+   "z": 70.17
+  },
+  {
+   "name": "Landing Spot",
+   "x": -201.3,
+   "z": 70.0
+  },
+  {
+   "name": "Landing Spot",
+   "x": -199.04,
+   "z": 70.61
+  },
+  {
+   "name": "Landing Spot",
+   "x": -199.42,
+   "z": 70.61
+  },
+  {
+   "name": "Landing Spot",
+   "x": -199.98,
+   "z": 71.24
+  },
+  {
+   "name": "Landing Spot",
+   "x": -199.42,
+   "z": 70.0
+  },
+  {
+   "name": "Landing Spot",
+   "x": -199.86,
+   "z": 70.58
+  }
+ ],
+ "fishingZones": [
+  {
+   "name": "zone 1",
+   "x": -308.52,
+   "z": 113.85,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 5",
+   "x": -291.33,
+   "z": 158.2,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 4",
+   "x": -308.51,
+   "z": 161.13,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 2",
+   "x": -313.85,
+   "z": 107.79,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 3",
+   "x": -313.94,
+   "z": 127.92,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "exitZones": [],
+ "zoneSource": "runtime_registry_v1"
+}

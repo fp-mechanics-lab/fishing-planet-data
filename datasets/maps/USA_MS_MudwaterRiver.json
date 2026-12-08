@@ -1,0 +1,417 @@
+{
+ "pond_name": "Mudwater River",
+ "pond_name_cn": "泥水河 密西西比",
+ "zones": [
+  {
+   "name": "FAZ_Jump_Shad",
+   "x": -65.3,
+   "z": 70.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 31
+  },
+  {
+   "name": "FAZ_Jump_Shad",
+   "x": -68.3,
+   "z": 55.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 32
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass",
+   "x": -66.2,
+   "z": 41.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 33
+  },
+  {
+   "name": "FAZ_Jump_Shad",
+   "x": -60.5,
+   "z": 29.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 34
+  },
+  {
+   "name": "FAZ_Jump_Shad",
+   "x": -50.4,
+   "z": 19.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 35
+  },
+  {
+   "name": "FAZ_Jump_Shad",
+   "x": -37.3,
+   "z": 13.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 36
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass",
+   "x": -20.3,
+   "z": 10.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 37
+  },
+  {
+   "name": "FAZ_Jump_Shad",
+   "x": -1.8,
+   "z": 9.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 38
+  },
+  {
+   "name": "FAZ_Jump_Shad",
+   "x": 14.6,
+   "z": 6.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 39
+  },
+  {
+   "name": "FAZ_Jump_Shad",
+   "x": 31.6,
+   "z": 1.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 40
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass",
+   "x": 46.3,
+   "z": -5.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 41
+  },
+  {
+   "name": "FAZ_Jump_Shad",
+   "x": 60.2,
+   "z": -17.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 42
+  },
+  {
+   "name": "FAZ_Jump_Shad",
+   "x": 68.2,
+   "z": -31.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 43
+  },
+  {
+   "name": "FAZ_Jump_Shad_LmBass",
+   "x": 71.6,
+   "z": -45.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 44
+  },
+  {
+   "name": "FAZ_Jump_Shad",
+   "x": 72.2,
+   "z": -58.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 45
+  }
+ ],
+ "fish": [
+  {
+   "name": "Black Bullhead Catfish",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Blacktail Shiner",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Bluegill",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Bluntnose Minnow",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Bowfin",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Chain Pickerel",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Channel Catfish",
+   "ranks": [
+    "Young",
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Common Shiner",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Freshwater Drum",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Grass Pickerel",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Green Sunfish",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Largemouth Bass",
+   "ranks": [
+    "Young",
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Pumpkinseed",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "White Crappie",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Yellow Bass",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Shortnose Gar",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  }
+ ],
+ "typeOrder": [
+  "sp_Shad",
+  "landing_spot",
+  "fishing_zone",
+  "exit_zone",
+  "teleport_point"
+ ],
+ "teleportPoints": [
+  {
+   "name": "LocationBulrush",
+   "x": 58.2,
+   "z": 28.4
+  },
+  {
+   "name": "LocationLog",
+   "x": -43.8,
+   "z": 43.5
+  },
+  {
+   "name": "LocationBoats",
+   "x": 23.8,
+   "z": -32.2
+  }
+ ],
+ "waterThreshold": 0.5,
+ "terrainGridRes": 1024,
+ "terrainOrigin": [
+  -100,
+  -100
+ ],
+ "terrainSize": 200,
+ "landingSpots": [
+  {
+   "name": "Landing Spot",
+   "x": 38.28,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -22.19
+  },
+  {
+   "name": "Landing Spot",
+   "x": 33.8,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -22.63
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.49,
+   "z": -21.68
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.24,
+   "z": -22.22
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.67,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.12,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.68,
+   "z": -22.19
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.13,
+   "z": -22.68
+  },
+  {
+   "name": "Landing Spot",
+   "x": 37.61,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.52,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 34.47,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 39.19,
+   "z": -23.1
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.49,
+   "z": -22.22
+  }
+ ],
+ "fishingZones": [
+  {
+   "name": "fishing-zone",
+   "x": 54.56,
+   "z": 16.16,
+   "w": 6.7,
+   "h": 11.46
+  }
+ ],
+ "exitZones": [
+  {
+   "name": "exit-zone",
+   "x": 77.69,
+   "z": 38.42,
+   "w": 3.44,
+   "h": 6.06
+  }
+ ],
+ "zoneSource": "runtime_registry_v1",
+ "gridSize": 0.195312
+}

@@ -1,0 +1,698 @@
+{
+ "pond_name": "Kaniq Creek",
+ "pond_name_cn": "卡尼克溪 阿拉斯加",
+ "zones": [
+  {
+   "name": "Salmon_Jumping_Sockeye_Attr ",
+   "x": -199.5,
+   "z": -43.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Sockeye",
+   "color": "#ff4466",
+   "label": "红鲑鱼活跃区",
+   "serverId": 1
+  },
+  {
+   "name": "Salmon_Jumping_Sockeye_Attr (1)",
+   "x": 248.6,
+   "z": 113,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Sockeye",
+   "color": "#ff4466",
+   "label": "红鲑鱼活跃区",
+   "serverId": 2
+  },
+  {
+   "name": "Salmon_Jumping_Sockeye_Attr (2)",
+   "x": 292.2,
+   "z": 95.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Sockeye",
+   "color": "#ff4466",
+   "label": "红鲑鱼活跃区",
+   "serverId": 3
+  },
+  {
+   "name": "Salmon_Jumping_Sockeye_Attr (3)",
+   "x": 310.5,
+   "z": 103.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Sockeye",
+   "color": "#ff4466",
+   "label": "红鲑鱼活跃区",
+   "serverId": 4
+  },
+  {
+   "name": "Salmon_Jumping_Coho_Attr",
+   "x": -416.9,
+   "z": -285.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Coho",
+   "color": "#ff77aa",
+   "label": "银大麻哈鱼活跃区",
+   "serverId": 5
+  },
+  {
+   "name": "Salmon_Jumping_Coho_Attr (1)",
+   "x": -391.5,
+   "z": -279.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Coho",
+   "color": "#ff77aa",
+   "label": "银大麻哈鱼活跃区",
+   "serverId": 6
+  },
+  {
+   "name": "Salmon_Jumping_Coho_Attr (2)",
+   "x": -367.0,
+   "z": -276.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Coho",
+   "color": "#ff77aa",
+   "label": "银大麻哈鱼活跃区",
+   "serverId": 7
+  },
+  {
+   "name": "Salmon_Jumping_Coho_Attr (3)",
+   "x": -329.7,
+   "z": -264.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Coho",
+   "color": "#ff77aa",
+   "label": "银大麻哈鱼活跃区",
+   "serverId": 8
+  },
+  {
+   "name": "Salmon_Jumping_Coho_Attr (4)",
+   "x": -296.9,
+   "z": -200.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Coho",
+   "color": "#ff77aa",
+   "label": "银大麻哈鱼活跃区",
+   "serverId": 9
+  },
+  {
+   "name": "Salmon_Jumping_Coho_Attr (5)",
+   "x": -288,
+   "z": -167,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Coho",
+   "color": "#ff77aa",
+   "label": "银大麻哈鱼活跃区",
+   "serverId": 10
+  },
+  {
+   "name": "Salmon_Jumping_Coho_Attr (6)",
+   "x": -268,
+   "z": -141.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Coho",
+   "color": "#ff77aa",
+   "label": "银大麻哈鱼活跃区",
+   "serverId": 11
+  },
+  {
+   "name": "Salmon_Jumping_Coho_Attr (7)",
+   "x": -231.1,
+   "z": -110.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Coho",
+   "color": "#ff77aa",
+   "label": "银大麻哈鱼活跃区",
+   "serverId": 12
+  },
+  {
+   "name": "Salmon_Jumping_Chinook_Attr",
+   "x": -419.8,
+   "z": -295.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Chinook",
+   "color": "#ff3377",
+   "label": "帝王鲑活跃区",
+   "serverId": 13
+  },
+  {
+   "name": "Salmon_Jumping_Chinook_Attr (1)",
+   "x": -312.0,
+   "z": -250.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Chinook",
+   "color": "#ff3377",
+   "label": "帝王鲑活跃区",
+   "serverId": 14
+  },
+  {
+   "name": "Salmon_Jumping_Chinook_Attr (2)",
+   "x": -279.1,
+   "z": -213.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Chinook",
+   "color": "#ff3377",
+   "label": "帝王鲑活跃区",
+   "serverId": 15
+  },
+  {
+   "name": "Salmon_Jumping_Chinook_Attr (3)",
+   "x": -275.9,
+   "z": -201.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Chinook",
+   "color": "#ff3377",
+   "label": "帝王鲑活跃区",
+   "serverId": 16
+  },
+  {
+   "name": "Salmon_Jumping_Chinook_Attr (4)",
+   "x": -201.8,
+   "z": -128.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Chinook",
+   "color": "#ff3377",
+   "label": "帝王鲑活跃区",
+   "serverId": 17
+  },
+  {
+   "name": "Salmon_Jumping_Chinook_Attr (5)",
+   "x": -193.5,
+   "z": -105.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Chinook",
+   "color": "#ff3377",
+   "label": "帝王鲑活跃区",
+   "serverId": 18
+  },
+  {
+   "name": "Salmon_Jumping_Chum_Attr",
+   "x": -197.0,
+   "z": -71.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Chum",
+   "color": "#ff5588",
+   "label": "大麻哈鱼活跃区",
+   "serverId": 19
+  },
+  {
+   "name": "Salmon_Jumping_Chum_Attr (1)",
+   "x": -195.9,
+   "z": -52.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Chum",
+   "color": "#ff5588",
+   "label": "大麻哈鱼活跃区",
+   "serverId": 20
+  },
+  {
+   "name": "Salmon_Jumping_Chum_Attr (2)",
+   "x": -184.6,
+   "z": -30.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Chum",
+   "color": "#ff5588",
+   "label": "大麻哈鱼活跃区",
+   "serverId": 21
+  },
+  {
+   "name": "Salmon_Jumping_Chum_Attr (3)",
+   "x": -178.1,
+   "z": -13.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Chum",
+   "color": "#ff5588",
+   "label": "大麻哈鱼活跃区",
+   "serverId": 22
+  },
+  {
+   "name": "Salmon_Jumping_Chum_Attr (4)",
+   "x": 39.1,
+   "z": 154,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Chum",
+   "color": "#ff5588",
+   "label": "大麻哈鱼活跃区",
+   "serverId": 23
+  },
+  {
+   "name": "Salmon_Jumping_Chum_Attr (5)",
+   "x": 58.1,
+   "z": 154.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Chum",
+   "color": "#ff5588",
+   "label": "大麻哈鱼活跃区",
+   "serverId": 24
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr",
+   "x": 243.9,
+   "z": 19.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 25
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (1)",
+   "x": 272.7,
+   "z": 40.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 26
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (2)",
+   "x": 247.6,
+   "z": 73.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 27
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (3)",
+   "x": 211.1,
+   "z": 45.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 28
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (4)",
+   "x": 182.9,
+   "z": 27.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 29
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (5)",
+   "x": 189.9,
+   "z": 53.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 30
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (6)",
+   "x": 186.9,
+   "z": 89.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 31
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (7)",
+   "x": 120.2,
+   "z": 21.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 32
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (8)",
+   "x": 135.5,
+   "z": 63.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 33
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (9)",
+   "x": 141.1,
+   "z": 114.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 34
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (10)",
+   "x": 105.7,
+   "z": 76.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 35
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (11)",
+   "x": 121.1,
+   "z": 100.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 36
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (12)",
+   "x": 76.1,
+   "z": 100.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 37
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (13)",
+   "x": 52.8,
+   "z": 64.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 38
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (14)",
+   "x": 70.7,
+   "z": 17.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 39
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (15)",
+   "x": 22.1,
+   "z": 29.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 40
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (16)",
+   "x": -14.2,
+   "z": 34.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 41
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (17)",
+   "x": -5.9,
+   "z": 67.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 42
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (18)",
+   "x": -33.2,
+   "z": 96.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 43
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (19)",
+   "x": -66.9,
+   "z": 60.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 44
+  },
+  {
+   "name": "Salmon_Jumping_Pink_Attr (20)",
+   "x": -180.7,
+   "z": -96.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pink",
+   "color": "#ffaacc",
+   "label": "粉红鲑活跃区",
+   "serverId": 45
+  }
+ ],
+ "fish": [
+  {
+   "name": "Alaska Blackfish",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Bull Trout",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Chinook Salmon",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Chum Salmon",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Coho Salmon",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Dolly Varden",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Longnose Sucker",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Northern Pike",
+   "ranks": [
+    "Young",
+    "Common"
+   ]
+  },
+  {
+   "name": "Pink Salmon",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Sockeye Salmon",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  }
+ ],
+ "typeOrder": [
+  "sp_Pink",
+  "sp_Coho",
+  "sp_Chinook",
+  "sp_Chum",
+  "sp_Sockeye",
+  "landing_spot",
+  "teleport_point"
+ ],
+ "teleportPoints": [
+  {
+   "name": "LocAlasaka_TamingTheKaniq",
+   "x": 84.3,
+   "z": 72.5
+  },
+  {
+   "name": "LocAlasaka_AnglingTheMiddle-Earth",
+   "x": -212.8,
+   "z": 8.0
+  },
+  {
+   "name": "LocAlasaka_Hunter-sCabin",
+   "x": -116.7,
+   "z": -147.6
+  }
+ ],
+ "waterThreshold": 0.1,
+ "terrainGridRes": 1024,
+ "terrainOrigin": [
+  -550,
+  -550
+ ],
+ "terrainSize": 1100,
+ "landingSpots": [
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 34.47,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.49,
+   "z": -22.22
+  },
+  {
+   "name": "Landing Spot",
+   "x": 39.19,
+   "z": -23.1
+  },
+  {
+   "name": "Landing Spot",
+   "x": 37.61,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.13,
+   "z": -22.68
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.52,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.67,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.24,
+   "z": -22.22
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.68,
+   "z": -22.19
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.12,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 33.8,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -22.19
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.49,
+   "z": -21.68
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -22.63
+  },
+  {
+   "name": "Landing Spot",
+   "x": 38.28,
+   "z": -22.8
+  }
+ ],
+ "fishingZones": [],
+ "exitZones": [],
+ "zoneSource": "runtime_registry_v1"
+}

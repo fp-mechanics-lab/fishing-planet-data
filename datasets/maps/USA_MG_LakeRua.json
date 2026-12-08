@@ -1,0 +1,1076 @@
+{
+ "pond_name": "Saint-Croix Lake",
+ "pond_name_cn": "密歇根 圣克洛伊湖",
+ "zones": [
+  {
+   "name": "Pike_Jumping_Attr_1",
+   "x": -99.6,
+   "z": -322.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pike",
+   "color": "#ff9900",
+   "label": "白斑狗鱼活跃区",
+   "serverId": 1
+  },
+  {
+   "name": "Pike_Jumping_Attr_2",
+   "x": -66.0,
+   "z": -138.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pike",
+   "color": "#ff9900",
+   "label": "白斑狗鱼活跃区",
+   "serverId": 2
+  },
+  {
+   "name": "Pike_Jumping_Attr_3",
+   "x": -10.6,
+   "z": -49.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Pike",
+   "color": "#ff9900",
+   "label": "白斑狗鱼活跃区",
+   "serverId": 3
+  },
+  {
+   "name": "Muskie_Jumping_Attr_4",
+   "x": -104.2,
+   "z": -352.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Muskie",
+   "color": "#ff6600",
+   "label": "北美狗鱼活跃区",
+   "serverId": 4
+  },
+  {
+   "name": "Muskie_Jumping_Attr_5",
+   "x": -82.6,
+   "z": -263.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Muskie",
+   "color": "#ff6600",
+   "label": "北美狗鱼活跃区",
+   "serverId": 5
+  },
+  {
+   "name": "Muskie_Jumping_Attr_6",
+   "x": -59.8,
+   "z": -208.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Muskie",
+   "color": "#ff6600",
+   "label": "北美狗鱼活跃区",
+   "serverId": 6
+  },
+  {
+   "name": "TigerMuskie_Jumping_Attr_7",
+   "x": -60.0,
+   "z": -209.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_TigerMuskie",
+   "color": "#ff7733",
+   "label": "杂交狗鱼活跃区",
+   "serverId": 7
+  },
+  {
+   "name": "TigerMuskie_Jumping_Attr_8",
+   "x": -55.1,
+   "z": -114.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_TigerMuskie",
+   "color": "#ff7733",
+   "label": "杂交狗鱼活跃区",
+   "serverId": 8
+  },
+  {
+   "name": "ClearMuskie_Jumping_Attr_9",
+   "x": -52.0,
+   "z": -281,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ClearMuskie",
+   "color": "#cc5500",
+   "label": "光秃秃的北美狗鱼活跃区",
+   "serverId": 9
+  },
+  {
+   "name": "ClearMuskie_Jumping_Attr_10",
+   "x": -24.6,
+   "z": -187.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ClearMuskie",
+   "color": "#cc5500",
+   "label": "光秃秃的北美狗鱼活跃区",
+   "serverId": 10
+  },
+  {
+   "name": "ClearMuskie_Jumping_Attr_11",
+   "x": -96.7,
+   "z": -78,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ClearMuskie",
+   "color": "#cc5500",
+   "label": "光秃秃的北美狗鱼活跃区",
+   "serverId": 11
+  },
+  {
+   "name": "concentratedBubblesCatfish_Attr_12",
+   "x": 284.2,
+   "z": -231.5,
+   "w": 17.0,
+   "h": 17.0,
+   "type": "sp_Catfish",
+   "color": "#ff6644",
+   "label": "鲶鱼活跃区",
+   "serverId": 12
+  },
+  {
+   "name": "concentratedBubblesCatfish_Attr_13",
+   "x": 287.8,
+   "z": -195,
+   "w": 17.0,
+   "h": 17.0,
+   "type": "sp_Catfish",
+   "color": "#ff6644",
+   "label": "鲶鱼活跃区",
+   "serverId": 13
+  },
+  {
+   "name": "concentratedBubblesCatfish_Attr_14",
+   "x": 284.4,
+   "z": -155.8,
+   "w": 17.0,
+   "h": 17.0,
+   "type": "sp_Catfish",
+   "color": "#ff6644",
+   "label": "鲶鱼活跃区",
+   "serverId": 14
+  },
+  {
+   "name": "concentratedBubblesCatfish_Attr_15",
+   "x": 263.3,
+   "z": -180.2,
+   "w": 14.0,
+   "h": 19.0,
+   "type": "sp_Catfish",
+   "color": "#ff6644",
+   "label": "鲶鱼活跃区",
+   "serverId": 15
+  },
+  {
+   "name": "concentratedBubblesCatfish_Attr_16",
+   "x": 262.8,
+   "z": -211.2,
+   "w": 13.0,
+   "h": 17.0,
+   "type": "sp_Catfish",
+   "color": "#ff6644",
+   "label": "鲶鱼活跃区",
+   "serverId": 16
+  },
+  {
+   "name": "concentratedBubblesCatfish_Attr_17",
+   "x": 218.8,
+   "z": -195.3,
+   "w": 10.0,
+   "h": 22.0,
+   "type": "sp_Catfish",
+   "color": "#ff6644",
+   "label": "鲶鱼活跃区",
+   "serverId": 17
+  },
+  {
+   "name": "concentratedBubblesCatfish_Attr_18",
+   "x": 218.8,
+   "z": -163.8,
+   "w": 10.0,
+   "h": 22.0,
+   "type": "sp_Catfish",
+   "color": "#ff6644",
+   "label": "鲶鱼活跃区",
+   "serverId": 18
+  },
+  {
+   "name": "concentratedBubblesCatfish_Attr_19",
+   "x": 186.9,
+   "z": -49.5,
+   "w": 20.0,
+   "h": 28.0,
+   "type": "sp_Catfish",
+   "color": "#ff6644",
+   "label": "鲶鱼活跃区",
+   "serverId": 19
+  },
+  {
+   "name": "concentratedBubblesCatfish_Attr_20",
+   "x": 142.3,
+   "z": 85.4,
+   "w": 28.0,
+   "h": 16.0,
+   "type": "sp_Catfish",
+   "color": "#ff6644",
+   "label": "鲶鱼活跃区",
+   "serverId": 20
+  },
+  {
+   "name": "concentratedBubblesCatfish_Attr_21",
+   "x": 70.8,
+   "z": 96.8,
+   "w": 24.0,
+   "h": 14.0,
+   "type": "sp_Catfish",
+   "color": "#ff6644",
+   "label": "鲶鱼活跃区",
+   "serverId": 21
+  },
+  {
+   "name": "concentratedBubblesCatfish_Attr_22",
+   "x": 33.8,
+   "z": 90.6,
+   "w": 24.0,
+   "h": 14.0,
+   "type": "sp_Catfish",
+   "color": "#ff6644",
+   "label": "鲶鱼活跃区",
+   "serverId": 22
+  },
+  {
+   "name": "concentratedBubblesDrum_Attr_23",
+   "x": 70.1,
+   "z": 96.9,
+   "w": 25.0,
+   "h": 15.0,
+   "type": "sp_Drum",
+   "color": "#6699cc",
+   "label": "淡水石首鱼活跃区",
+   "serverId": 23
+  },
+  {
+   "name": "concentratedBubblesDrum_Attr_24",
+   "x": 25.9,
+   "z": 85.2,
+   "w": 28.0,
+   "h": 16.0,
+   "type": "sp_Drum",
+   "color": "#6699cc",
+   "label": "淡水石首鱼活跃区",
+   "serverId": 24
+  },
+  {
+   "name": "concentratedBubblesDrum_Attr_25",
+   "x": -16.1,
+   "z": 48.7,
+   "w": 33.0,
+   "h": 15.0,
+   "type": "sp_Drum",
+   "color": "#6699cc",
+   "label": "淡水石首鱼活跃区",
+   "serverId": 25
+  },
+  {
+   "name": "concentratedBubblesDrum_Attr_26",
+   "x": -34.9,
+   "z": -12.5,
+   "w": 25.0,
+   "h": 13.0,
+   "type": "sp_Drum",
+   "color": "#6699cc",
+   "label": "淡水石首鱼活跃区",
+   "serverId": 26
+  },
+  {
+   "name": "concentratedBubblesDrum_Attr_27",
+   "x": -52.4,
+   "z": -47,
+   "w": 29.0,
+   "h": 15.0,
+   "type": "sp_Drum",
+   "color": "#6699cc",
+   "label": "淡水石首鱼活跃区",
+   "serverId": 27
+  },
+  {
+   "name": "concentratedBubblesDrum_Attr_28",
+   "x": -62.1,
+   "z": -92.4,
+   "w": 24.0,
+   "h": 13.0,
+   "type": "sp_Drum",
+   "color": "#6699cc",
+   "label": "淡水石首鱼活跃区",
+   "serverId": 28
+  },
+  {
+   "name": "concentratedBubblesDrum_Attr_29",
+   "x": -0.3,
+   "z": -61.8,
+   "w": 28.0,
+   "h": 14.0,
+   "type": "sp_Drum",
+   "color": "#6699cc",
+   "label": "淡水石首鱼活跃区",
+   "serverId": 29
+  },
+  {
+   "name": "concentratedBubblesDrum_Attr_30",
+   "x": -27.4,
+   "z": -85.8,
+   "w": 23.0,
+   "h": 13.0,
+   "type": "sp_Drum",
+   "color": "#6699cc",
+   "label": "淡水石首鱼活跃区",
+   "serverId": 30
+  },
+  {
+   "name": "concentratedBubblesDrum_Attr_31",
+   "x": -38.8,
+   "z": -109.6,
+   "w": 20.0,
+   "h": 10.0,
+   "type": "sp_Drum",
+   "color": "#6699cc",
+   "label": "淡水石首鱼活跃区",
+   "serverId": 31
+  },
+  {
+   "name": "smallFishJumping_WBass_32",
+   "x": -36.8,
+   "z": -139.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "baitfish",
+   "color": "#ffff44",
+   "label": "饵鱼活跃区",
+   "serverId": 32
+  },
+  {
+   "name": "concentratedBubbles_Medium_WBass_33",
+   "x": -36.7,
+   "z": -139.8,
+   "w": 9.0,
+   "h": 20.0,
+   "type": "sp_WBass",
+   "color": "#9966cc",
+   "label": "白鲈活跃区",
+   "serverId": 33
+  },
+  {
+   "name": "concentratedBubbles_Medium_WBass_34",
+   "x": -36.8,
+   "z": -139.8,
+   "w": 8.0,
+   "h": 22.0,
+   "type": "sp_WBass",
+   "color": "#9966cc",
+   "label": "白鲈活跃区",
+   "serverId": 34
+  },
+  {
+   "name": "smallFishJumping_WBass_35",
+   "x": -54.1,
+   "z": -21.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "baitfish",
+   "color": "#ffff44",
+   "label": "饵鱼活跃区",
+   "serverId": 35
+  },
+  {
+   "name": "concentratedBubbles_Medium_WBass_36",
+   "x": -54.1,
+   "z": -21.8,
+   "w": 27.0,
+   "h": 9.0,
+   "type": "sp_WBass",
+   "color": "#9966cc",
+   "label": "白鲈活跃区",
+   "serverId": 36
+  },
+  {
+   "name": "concentratedBubbles_Medium_WBass_37",
+   "x": -54.0,
+   "z": -21.4,
+   "w": 24.0,
+   "h": 12.0,
+   "type": "sp_WBass",
+   "color": "#9966cc",
+   "label": "白鲈活跃区",
+   "serverId": 37
+  },
+  {
+   "name": "smallFishJumping_Perch_38",
+   "x": 17.3,
+   "z": -36.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 38
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_39",
+   "x": 17.7,
+   "z": -36.4,
+   "w": 22.0,
+   "h": 10.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 39
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_40",
+   "x": 17.4,
+   "z": -36.5,
+   "w": 22.0,
+   "h": 10.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 40
+  },
+  {
+   "name": "smallFishJumping_Perch_41",
+   "x": 41.0,
+   "z": -17.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 41
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_42",
+   "x": 41.3,
+   "z": -16.9,
+   "w": 23.0,
+   "h": 9.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 42
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_43",
+   "x": 41.2,
+   "z": -16.7,
+   "w": 23.0,
+   "h": 9.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 43
+  },
+  {
+   "name": "smallFishJumping_Perch_44",
+   "x": 74.0,
+   "z": -10.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 44
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_45",
+   "x": 73.9,
+   "z": -10.4,
+   "w": 24.0,
+   "h": 11.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 45
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_46",
+   "x": 73.9,
+   "z": -10.4,
+   "w": 24.0,
+   "h": 11.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 46
+  },
+  {
+   "name": "smallFishJumping_Perch_47",
+   "x": 106.2,
+   "z": -11.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 47
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_48",
+   "x": 106.3,
+   "z": -12.0,
+   "w": 24.0,
+   "h": 10.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 48
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_49",
+   "x": 106.3,
+   "z": -12.0,
+   "w": 24.0,
+   "h": 10.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 49
+  },
+  {
+   "name": "smallFishJumping_Perch_50",
+   "x": -45.9,
+   "z": 239,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 50
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_51",
+   "x": -45.7,
+   "z": 239,
+   "w": 23.0,
+   "h": 21.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 51
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_52",
+   "x": -45.9,
+   "z": 239,
+   "w": 23.0,
+   "h": 21.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 52
+  },
+  {
+   "name": "smallFishJumping_Perch_53",
+   "x": -102.5,
+   "z": 251.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 53
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_54",
+   "x": -102.5,
+   "z": 252.1,
+   "w": 32.0,
+   "h": 18.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 54
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_55",
+   "x": -102.6,
+   "z": 251.8,
+   "w": 32.0,
+   "h": 18.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 55
+  },
+  {
+   "name": "smallFishJumping_Perch_56",
+   "x": -152.3,
+   "z": 192.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 56
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_57",
+   "x": -152.4,
+   "z": 192.3,
+   "w": 14.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 57
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_58",
+   "x": -152.2,
+   "z": 192.3,
+   "w": 14.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 58
+  },
+  {
+   "name": "smallFishJumping_Perch_59",
+   "x": -171.9,
+   "z": 189.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 59
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_60",
+   "x": -171.8,
+   "z": 189.1,
+   "w": 15.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 60
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_61",
+   "x": -171.9,
+   "z": 189.1,
+   "w": 15.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 61
+  },
+  {
+   "name": "smallFishJumping_Perch_62",
+   "x": -185.1,
+   "z": 208.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 62
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_63",
+   "x": -184.8,
+   "z": 208.6,
+   "w": 28.0,
+   "h": 20.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 63
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_64",
+   "x": -184.9,
+   "z": 208.5,
+   "w": 28.0,
+   "h": 20.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 64
+  },
+  {
+   "name": "smallFishJumping_Perch_65",
+   "x": -231.8,
+   "z": 146.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 65
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_66",
+   "x": -232.1,
+   "z": 146.2,
+   "w": 30.0,
+   "h": 18.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 66
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_67",
+   "x": -231.8,
+   "z": 146.2,
+   "w": 30.0,
+   "h": 18.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 67
+  },
+  {
+   "name": "smallFishJumping_Perch_68",
+   "x": -168.3,
+   "z": 100,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 68
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_69",
+   "x": -169,
+   "z": 100.5,
+   "w": 18.0,
+   "h": 10.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 69
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_70",
+   "x": -169,
+   "z": 100.6,
+   "w": 18.0,
+   "h": 10.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 70
+  },
+  {
+   "name": "smallFishJumping_Perch_71",
+   "x": -241.2,
+   "z": 82.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 71
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_72",
+   "x": -241.1,
+   "z": 82.4,
+   "w": 30.0,
+   "h": 18.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 72
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_73",
+   "x": -241.2,
+   "z": 82.8,
+   "w": 30.0,
+   "h": 18.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 73
+  },
+  {
+   "name": "smallFishJumping_Perch_74",
+   "x": -225.4,
+   "z": 32.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 74
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_75",
+   "x": -225.5,
+   "z": 33,
+   "w": 27.0,
+   "h": 17.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 75
+  },
+  {
+   "name": "concentratedBubbles_Medium_Perch_76",
+   "x": -225.2,
+   "z": 32.6,
+   "w": 27.0,
+   "h": 17.0,
+   "type": "sp_Perch",
+   "color": "#cc44ff",
+   "label": "河鲈活跃区",
+   "serverId": 76
+  }
+ ],
+ "fish": [
+  {
+   "name": "American Shad",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Atlantic Salmon",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Blue Catfish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Bluntnose Minnow",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Brook Trout",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Brown Bullhead Catfish",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Brown Trout",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Clear Muskie",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Freshwater Drum",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Golden Shiner",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Green Sunfish",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Lake Sturgeon",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Muskellunge",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Northern Pike",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Pumpkinseed",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Rock Bass",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Smallmouth Bass",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Tiger Muskie",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Tiger Trout",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Walleye",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "White Bass",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Yellow Perch",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  }
+ ],
+ "typeOrder": [
+  "sp_Perch",
+  "sp_Catfish",
+  "sp_Drum",
+  "sp_WBass",
+  "sp_Pike",
+  "sp_Muskie",
+  "sp_ClearMuskie",
+  "sp_TigerMuskie",
+  "baitfish",
+  "fishing_zone",
+  "exit_zone",
+  "teleport_point"
+ ],
+ "teleportPoints": [
+  {
+   "name": "LocationLighthouse",
+   "x": -148.0,
+   "z": 151.0
+  },
+  {
+   "name": "LocationPier",
+   "x": -15.5,
+   "z": 103.1
+  },
+  {
+   "name": "LocationPikePier",
+   "x": -23.3,
+   "z": -290.2
+  },
+  {
+   "name": "LocationPonton",
+   "x": 307.1,
+   "z": -120.6
+  },
+  {
+   "name": "LocationForeland",
+   "x": 82.5,
+   "z": -70.7
+  },
+  {
+   "name": "LocationBoatView",
+   "x": -113.0,
+   "z": -68.2
+  }
+ ],
+ "waterThreshold": 0.2,
+ "terrainGridRes": 1024,
+ "terrainOrigin": [
+  -396.29998779296875,
+  -506.5
+ ],
+ "terrainSize": 900,
+ "landingSpots": [],
+ "fishingZones": [
+  {
+   "name": "fishing-zone",
+   "x": 324.84,
+   "z": 314.21,
+   "w": 8.62,
+   "h": 16.23
+  }
+ ],
+ "exitZones": [
+  {
+   "name": "exit-zone",
+   "x": 317.94,
+   "z": 328.01,
+   "w": 3.44,
+   "h": 8.55
+  }
+ ],
+ "zoneSource": "runtime_registry_v1"
+}

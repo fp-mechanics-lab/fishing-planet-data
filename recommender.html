@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fishing Planet 饵料推荐器</title>
+<style>
+:root { --bg: #1a1a2e; --card: #16213e; --accent: #4fc3f7; --border: #333; --text: #eee; --muted: #888; --success: #00cc66; --warn: #ffa500; --danger: #ff5555; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui,sans-serif; line-height:1.7; }
+
+.nav { position:fixed; top:0; left:0; right:0; z-index:100; background:var(--card); border-bottom:1px solid var(--border); display:flex; align-items:center; padding:0 24px; height:56px; gap:24px; }
+.nav h1 { font-size:18px; color:var(--accent); white-space:nowrap; }
+.nav-links { display:flex; gap:4px; }
+.nav-links a { color:var(--muted); text-decoration:none; padding:6px 14px; border-radius:6px; font-size:13px; transition:all .2s; }
+.nav-links a:hover { color:var(--accent); background:rgba(79,195,247,.08); }
+.nav-links a.active { color:var(--accent); background:rgba(79,195,247,.15); }
+
+.main { max-width:960px; margin:72px auto 40px; padding:0 24px; }
+
+.hero { text-align:center; padding:32px 0 24px; }
+.hero h2 { font-size:28px; color:var(--accent); margin-bottom:8px; }
+.hero p { color:var(--muted); font-size:14px; }
+
+.info-box { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:14px 18px; margin-bottom:24px; font-size:13px; color:var(--muted); line-height:1.8; }
+.info-box strong { color:#0c6; }
+
+.toolbar { display:flex; gap:12px; margin-bottom:20px; flex-wrap:wrap; align-items:center; }
+.toolbar input { flex:1; min-width:200px; padding:10px 16px; background:var(--card); border:1px solid var(--border); border-radius:8px; color:var(--text); font-size:14px; }
+.toolbar input:focus { outline:none; border-color:var(--accent); }
+.toolbar input::placeholder { color:var(--muted); }
+
+.mode-btns { display:flex; gap:4px; }
+.mode-btn { padding:8px 16px; border-radius:8px; cursor:pointer; font-size:13px; background:transparent; border:1px solid var(--border); color:var(--muted); transition:all .2s; }
+.mode-btn:hover { border-color:var(--accent); color:var(--accent); }
+.mode-btn.active { background:var(--accent); color:var(--bg); border-color:var(--accent); }
+
+#baitResults { min-height:200px; }
+
+.result-card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px; margin-bottom:8px; }
+.result-card .title { font-size:16px; font-weight:600; color:var(--accent); margin-bottom:4px; }
+.result-card .subtitle { font-size:11px; color:var(--muted); margin-bottom:8px; }
+.result-card .tags { display:flex; gap:6px; flex-wrap:wrap; }
+.result-tag { padding:4px 12px; border-radius:6px; font-size:12px; background:rgba(79,195,247,.1); border:1px solid var(--border); }
+.result-fish { padding:2px 8px; border-radius:4px; font-size:11px; background:rgba(0,204,102,.1); border:1px solid rgba(0,204,102,.2); }
+
+.empty { color:var(--muted); text-align:center; padding:24px; font-size:14px; }
+
+.comp-toolbar { display:none; gap:12px; margin-bottom:20px; flex-wrap:wrap; align-items:center; }
+.comp-toolbar select { padding:10px 14px; background:var(--card); border:1px solid var(--border); border-radius:8px; color:var(--text); font-size:14px; min-width:180px; }
+.comp-toolbar select:focus { outline:none; border-color:var(--accent); }
+
+.comp-table { width:100%; border-collapse:collapse; font-size:13px; }
+.comp-table th { text-align:left; padding:8px 10px; border-bottom:2px solid var(--border); color:var(--muted); font-weight:600; font-size:12px; white-space:nowrap; }
+.comp-table td { padding:7px 10px; border-bottom:1px solid rgba(51,51,51,.5); }
+.comp-table tr:hover td { background:rgba(79,195,247,.04); }
+.comp-table .sel { font-weight:700; color:var(--accent); }
+.comp-table .competitor { font-size:11px; color:var(--muted); }
+.bar-cell { display:flex; align-items:center; gap:6px; }
+.bar-bg { width:60px; height:8px; background:rgba(255,255,255,.06); border-radius:4px; overflow:hidden; flex-shrink:0; }
+.bar-fill { height:100%; border-radius:4px; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <h1>🎣 Fishing Planet</h1>
+  <div class="nav-links">
+    <a href="index.html">🏠 主页</a>
+    <a href="maps.html">🗺️ 地图集</a>
+    <a href="baitdb.html">饵料数据库</a>
+    <a href="recommender.html" class="active">饵料推荐器</a>
+    <a href="tackle.html">物品数据库</a>
+  </div>
+</nav>
+
+<div class="main">
+  <div class="hero">
+    <h2>饵料推荐器</h2>
+    <p>选择目标鱼种或饵料，查看吸引力匹配（902 种饵料）。</p>
+  </div>
+
+  <div class="info-box">
+    <strong>吸引力</strong> 表示饵料对目标鱼种的吸引力等级（1~8），数值越高该鱼越容易被吸引。
+    吸引力受鱼饵类型、颜色、拖拽手法等多因素影响。详见 <a href="baitdb.html" style="color:var(--accent);text-decoration:none">饵料数据库</a>。
+  </div>
+
+  <div class="toolbar">
+    <input type="text" id="baitSearch" placeholder="输入鱼种或饵料名称开始搜索..." autofocus>
+    <div class="mode-btns">
+      <button class="mode-btn active" data-mode="fish2bait">以鱼找饵</button>
+      <button class="mode-btn" data-mode="bait2fish">以饵找鱼</button>
+      <button class="mode-btn" data-mode="compete">比赛选饵</button>
+    </div>
+  </div>
+
+  <div class="comp-toolbar" id="compToolbar">
+    <select id="compMap"><option value="">选择地图...</option></select>
+    <select id="compFish"><option value="">选择目标鱼...</option></select>
+    <select id="compForm">
+      <option value="all">全部形态</option>
+      <option value="base">普通</option>
+      <option value="T">奖杯</option>
+      <option value="U">特殊</option>
+    </select>
+    <select id="compType">
+      <option value="">全部类型</option>
+      <option value="lure">路亚</option>
+      <option value="traditional">传统</option>
+      <option value="ball">球饵</option>
+    </select>
+  </div>
+
+  <div id="baitResults"></div>
+</div>
+
+<script src="data/attr_profiles.js"></script>
+<script src="data/fish_names.js"></script>
+<script src="data/bait_hook_map.js"></script>
+<script src="data/maps_meta.js"></script>
+<script src="data/map_fish.js"></script>
+<script src="data/fish_en_cn.js"></script>
+<script>
+(function(){
+  var mode = "fish2bait";
+
+  var TYPE_MAP = {
+    Lure: 'lure', JigBait: 'lure', JigHead: 'lure',
+    BoilBait: 'ball',
+    Bait: 'traditional', SaltwaterSkirt: 'traditional', SquidChain: 'traditional', Tail: 'traditional',
+    Hook: 'lure', InventoryItem: 'lure'
+  };
+  var TYPE_LABEL = {lure:'路亚', traditional:'传统', ball:'球'};
+
+  function getType(p) { return TYPE_MAP[p.cls || ''] || 'lure'; }
+  function fishName(c) { return FISH_NAMES[c] || c; }
+
+  function findFishCodes(q) {
+    var codes = [];
+    for (var c in FISH_NAMES) {
+      if (FISH_NAMES[c].toLowerCase().indexOf(q) >= 0 || c.toLowerCase().indexOf(q) >= 0) codes.push(c);
+    }
+    return codes;
+  }
+
+  function attrStyle(a) {
+    if (a >= 8) return 'color:#ff5555;font-weight:700';
+    if (a >= 6) return 'color:#ffa726;font-weight:600';
+    if (a >= 4) return 'color:#4fc3f7';
+    if (a >= 2) return 'color:#00cc66';
+    return 'color:#888';
+  }
+
+  function render() {
+    var q = document.getElementById("baitSearch").value.toLowerCase().trim();
+    var container = document.getElementById("baitResults");
+    if (!q) { container.innerHTML = '<div class="empty">输入鱼种或饵料名称开始搜索</div>'; return; }
+    var html = '';
+
+    if (mode === "fish2bait") {
+      var fishCodes = findFishCodes(q);
+      if (!fishCodes.length) { container.innerHTML = '<div class="empty">未找到匹配的鱼种</div>'; return; }
+
+      fishCodes.forEach(function(code) {
+        var name = fishName(code);
+        var results = [];
+        ATTR_PROFILES.forEach(function(p) {
+          (p.variants || []).forEach(function(v) {
+            (v.top || []).forEach(function(t) {
+              if (t.c === code && t.a > 0) {
+                results.push({name: p.name, cn: v.cn || '', type: getType(p), attr: t.a, itemId: v.itemId || 0});
+              }
+            });
+          });
+        });
+
+        // Fallback: unique→trophy→base share bait preferences (more selective as size increases)
+        if (!results.length) {
+          var fallbacks = [];
+          if (code.endsWith('U')) fallbacks = [code.replace(/U$/, 'T'), code.replace(/U$/, '')];
+          else if (code.endsWith('T')) fallbacks = [code.replace(/T$/, '')];
+          else if (code.endsWith('Y')) fallbacks = [code.replace(/Y$/, '')];
+          for (var fi = 0; fi < fallbacks.length && !results.length; fi++) {
+            var fb = fallbacks[fi];
+            if (!FISH_NAMES[fb]) continue;
+            ATTR_PROFILES.forEach(function(p) {
+              (p.variants || []).forEach(function(v) {
+                (v.top || []).forEach(function(t) {
+                  if (t.c === fb && t.a > 0) {
+                    results.push({name: p.name, cn: v.cn || '', type: getType(p), attr: t.a, itemId: v.itemId || 0});
+                  }
+                });
+              });
+            });
+            if (results.length) name += ' → 参考 ' + fishName(fb);
+          }
+        }
+
+        if (!results.length) return;
+        results.sort(function(a,b){ return b.attr - a.attr; });
+
+        // Collect hook ranges from results
+        var hookRanges = {};
+        results.forEach(function(r) {
+          if (r.itemId && BAIT_HOOK_MAP[r.itemId]) {
+            var hr = BAIT_HOOK_MAP[r.itemId];
+            if (!hookRanges[hr]) hookRanges[hr] = 0;
+            hookRanges[hr]++;
+          }
+        });
+        var hookSummary = Object.keys(hookRanges).sort(function(a,b){ return hookRanges[b] - hookRanges[a]; });
+
+        html += '<div class="result-card">';
+        html += '<div class="title">' + name + ' <span style="font-size:12px;color:var(--muted)">' + code + '</span></div>';
+        html += '<div class="subtitle">共 ' + results.length + ' 种饵料有效（吸引力>0），按吸引力排序</div>';
+        if (hookSummary.length > 0) {
+          html += '<div style="margin-bottom:10px;padding:8px 12px;background:rgba(0,204,102,.08);border:1px solid rgba(0,204,102,.2);border-radius:6px;font-size:12px">';
+          html += '<span style="color:#0c6;font-weight:600">🪝 推荐钩号：</span>';
+          hookSummary.forEach(function(hr, i) {
+            var cnt = hookRanges[hr];
+            html += '<span style="display:inline-block;padding:2px 8px;margin:2px 4px;border-radius:4px;background:rgba(0,204,102,.12);color:#0c6;font-weight:600">' + hr + '</span>';
+            html += '<span style="font-size:10px;color:var(--muted)">' + cnt + '种饵</span>';
+          });
+          html += '</div>';
+        }
+        html += '<div class="tags">';
+        results.forEach(function(r) {
+          var label = r.cn ? r.name + ' (' + r.cn + ')' : r.name;
+          var hook = r.itemId && BAIT_HOOK_MAP[r.itemId] ? BAIT_HOOK_MAP[r.itemId] : '';
+          html += '<span class="result-tag">';
+          html += '<b style="' + attrStyle(r.attr) + '">' + r.attr + '</b> ' + label;
+          html += ' <span style="font-size:10px;color:var(--muted)">' + (TYPE_LABEL[r.type]||'') + '</span>';
+          if (hook) html += ' <span style="font-size:10px;color:#0c6;font-weight:600">🪝' + hook + '</span>';
+          html += '</span>';
+        });
+        html += '</div></div>';
+      });
+
+      if (!html) container.innerHTML = '<div class="empty">匹配的鱼种暂无吸引力数据</div>';
+      else container.innerHTML = html;
+
+    } else {
+      var matches = ATTR_PROFILES.filter(function(p){ return p.name.toLowerCase().indexOf(q) >= 0; });
+      if (!matches.length) { container.innerHTML = '<div class="empty">未找到匹配的饵料</div>'; return; }
+
+      matches.forEach(function(p) {
+        var fishMap = {};
+        (p.variants || []).forEach(function(v) {
+          (v.top || []).forEach(function(t) {
+            if (t.a > 0 && (!fishMap[t.c] || t.a > fishMap[t.c])) fishMap[t.c] = t.a;
+          });
+        });
+        var fishList = Object.keys(fishMap).map(function(c){ return {code:c, attr:fishMap[c]}; }).sort(function(a,b){ return b.attr - a.attr; });
+
+        // Collect hook info from all variants
+        var hookSet = {};
+        (p.variants || []).forEach(function(v) {
+          if (v.itemId && BAIT_HOOK_MAP[v.itemId]) hookSet[BAIT_HOOK_MAP[v.itemId]] = 1;
+        });
+        var hooks = Object.keys(hookSet);
+
+        html += '<div class="result-card">';
+        html += '<div class="title">' + p.name;
+        if (p.variants.length > 1) html += ' <span style="font-size:11px;color:var(--muted)">' + p.variants.length + ' 色</span>';
+        html += ' <span style="font-size:11px">' + (TYPE_LABEL[getType(p)]||'') + '</span>';
+        if (hooks.length) html += ' <span style="font-size:11px;color:#0c6;font-weight:600">🪝 ' + hooks.join(' / ') + '</span>';
+        html += '</div>';
+        html += '<div class="subtitle">对 ' + fishList.length + ' 种鱼有吸引力（>0）</div>';
+        html += '<div class="tags">';
+        fishList.forEach(function(f) {
+          html += '<span class="result-fish">';
+          html += '<b style="' + attrStyle(f.attr) + '">' + f.attr + '</b> ' + fishName(f.code) + '</span>';
+        });
+        html += '</div></div>';
+      });
+      container.innerHTML = html;
+    }
+  }
+
+  document.getElementById('baitSearch').addEventListener('input', render);
+  render();
+
+  // === 比赛选饵模式 ===
+
+  // 构建英文名→鱼代号映射
+  var cnToCodes = {};
+  for (var _c in FISH_NAMES) {
+    var _cn = FISH_NAMES[_c];
+    if (!cnToCodes[_cn]) cnToCodes[_cn] = [];
+    cnToCodes[_cn].push(_c);
+  }
+  // 构建英文名→鱼代号映射（含 T/U/Y 变体）
+  var enToBaseCodes = {};
+  for (var _en in FISH_EN_CN) {
+    var _cn = FISH_EN_CN[_en];
+    if (_cn && cnToCodes[_cn]) enToBaseCodes[_en] = cnToCodes[_cn];
+  }
+  function allForms(baseCodes) {
+    var out = [];
+    baseCodes.forEach(function(bc) {
+      out.push(bc);
+      if (FISH_NAMES[bc + 'T']) out.push(bc + 'T');
+      if (FISH_NAMES[bc + 'U']) out.push(bc + 'U');
+      if (FISH_NAMES[bc + 'Y']) out.push(bc + 'Y');
+    });
+    return out;
+  }
+
+  // 填充地图下拉
+  var mapSel = document.getElementById('compMap');
+  var sortedMaps = MAPS_META.slice().sort(function(a,b){ return a.name_cn.localeCompare(b.name_cn, 'zh'); });
+  sortedMaps.forEach(function(m) {
+    var opt = document.createElement('option');
+    opt.value = m.id;
+    opt.textContent = m.name_cn;
+    mapSel.appendChild(opt);
+  });
+
+  // 地图→目标鱼下拉
+  mapSel.addEventListener('change', function() {
+    var fishSel = document.getElementById('compFish');
+    fishSel.innerHTML = '<option value="">选择目标鱼...</option>';
+    if (!this.value) { renderComp(); return; }
+    var pond = MAP_FISH.ponds.find(function(p){ return p.id === mapSel.value; });
+    if (!pond) return;
+    pond.fish.forEach(function(f) {
+      var opt = document.createElement('option');
+      opt.value = f.name;
+      var cn = FISH_EN_CN[f.name] || f.name;
+      opt.textContent = cn;
+      fishSel.appendChild(opt);
+    });
+  });
+
+  document.getElementById('compFish').addEventListener('change', renderComp);
+  document.getElementById('compForm').addEventListener('change', renderComp);
+  document.getElementById('compType').addEventListener('change', renderComp);
+
+  function renderComp() {
+    var container = document.getElementById('baitResults');
+    var mapId = mapSel.value;
+    var fishEn = document.getElementById('compFish').value;
+    if (!mapId || !fishEn) { container.innerHTML = '<div class="empty">选择地图和目标鱼种开始分析</div>'; return; }
+
+    // 目标鱼的代号，根据形态筛选
+    var allTargetCodes = allForms(enToBaseCodes[fishEn] || []);
+    if (!allTargetCodes.length) { container.innerHTML = '<div class="empty">目标鱼种无吸引力映射数据</div>'; return; }
+    var formFilter = document.getElementById('compForm').value;
+    var targetCodes;
+    if (formFilter === 'all') {
+      targetCodes = allTargetCodes;
+    } else if (formFilter === 'base') {
+      targetCodes = allTargetCodes.filter(function(c){ return !/[TUY]$/.test(c); });
+    } else {
+      targetCodes = allTargetCodes.filter(function(c){ return c.endsWith(formFilter); });
+    }
+    if (!targetCodes.length) targetCodes = allTargetCodes;
+
+    // 竞争鱼：同地图其他鱼的所有代号
+    var pond = MAP_FISH.ponds.find(function(p){ return p.id === mapId; });
+    var compCodes = {};
+    pond.fish.forEach(function(f) {
+      if (f.name === fishEn) return;
+      var codes = allForms(enToBaseCodes[f.name] || []);
+      codes.forEach(function(c){ compCodes[c] = FISH_EN_CN[f.name] || f.name; });
+    });
+
+    // 评分每个饵料
+    var results = [];
+    ATTR_PROFILES.forEach(function(p) {
+      var bestTarget = 0, bestComp = 0, bestCompName = '', bestVn = '';
+      (p.variants || []).forEach(function(v) {
+        var tA = 0, cA = 0, cN = '';
+        (v.top || []).forEach(function(t) {
+          if (targetCodes.indexOf(t.c) >= 0 && t.a > tA) tA = t.a;
+          if (compCodes[t.c] && t.a > cA) { cA = t.a; cN = compCodes[t.c]; }
+        });
+        if (tA > bestTarget || (tA === bestTarget && cA < bestComp)) {
+          bestTarget = tA; bestComp = cA; bestCompName = cN; bestVn = v.cn || '';
+        }
+      });
+      if (bestTarget > 0) {
+        var sel = bestTarget / Math.max(1, bestComp);
+        results.push({
+          name: p.name, cn: bestVn, type: getType(p),
+          targetAttr: bestTarget, compAttr: bestComp, compName: bestCompName,
+          selectivity: sel, score: bestTarget * sel
+        });
+      }
+    });
+    results.sort(function(a,b){ return b.score - a.score; });
+
+    var typeFilter = document.getElementById('compType').value;
+    if (typeFilter) results = results.filter(function(r){ return r.type === typeFilter; });
+
+    if (!results.length) { container.innerHTML = '<div class="empty">没有找到对目标鱼有效的饵料</div>'; return; }
+
+    var tgtCn = FISH_EN_CN[fishEn] || fishEn;
+    var formLabel = {all:'全部形态',base:'普通',T:'奖杯',U:'特殊'}[formFilter] || '';
+    var html = '<div class="info-box"><strong>' + tgtCn + '</strong>（' + formLabel + '）在 <strong>' + (MAPS_META.find(function(m){return m.id===mapId})||{}).name_cn + '</strong> 的选饵分析（' + results.length + ' 种有效饵料）<br>选择性 = 目标吸引力 / 竞争吸引力，越高越不容易钓到杂鱼</div>';
+
+    html += '<table class="comp-table"><tr><th>#</th><th>饵料</th><th>类型</th><th>目标</th><th>最大竞争</th><th>选择性</th><th>综合分</th></tr>';
+    results.forEach(function(r, i) {
+      var barColor = r.selectivity >= 5 ? '#00cc66' : r.selectivity >= 2 ? '#4fc3f7' : r.selectivity >= 1 ? '#ffa726' : '#ff5555';
+      html += '<tr>';
+      html += '<td>' + (i+1) + '</td>';
+      html += '<td><b style="color:var(--accent)">' + r.name + '</b>' + (r.cn ? ' <span style="color:var(--muted);font-size:11px">(' + r.cn + ')</span>' : '') + '</td>';
+      html += '<td>' + (TYPE_LABEL[r.type]||'') + '</td>';
+      html += '<td><b style="' + attrStyle(r.targetAttr) + '">' + r.targetAttr + '</b></td>';
+      html += '<td><b style="' + attrStyle(r.compAttr) + '">' + r.compAttr + '</b>' + (r.compName ? ' <span class="competitor">' + r.compName + '</span>' : ' <span class="competitor">无</span>') + '</td>';
+      html += '<td class="sel"><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:' + Math.min(100, r.selectivity * 20) + '%;background:' + barColor + '"></div></div>' + r.selectivity.toFixed(1) + '</div></td>';
+      html += '<td>' + r.score.toFixed(1) + '</td>';
+      html += '</tr>';
+    });
+    html += '</table>';
+    container.innerHTML = html;
+  }
+
+  // 模式切换：显示/隐藏对应 UI
+  var searchInput = document.getElementById('baitSearch');
+  var compToolbar = document.getElementById('compToolbar');
+
+  function switchMode(newMode) {
+    mode = newMode;
+    var isComp = mode === 'compete';
+    searchInput.style.display = isComp ? 'none' : '';
+    compToolbar.style.display = isComp ? 'flex' : 'none';
+    if (isComp) renderComp(); else render();
+  }
+
+  document.querySelectorAll('.mode-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('.mode-btn').forEach(function(b) { b.classList.remove('active'); });
+      this.classList.add('active');
+      switchMode(this.getAttribute('data-mode'));
+    });
+  });
+}());
+</script>
+</body>
+</html>

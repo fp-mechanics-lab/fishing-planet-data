@@ -1,0 +1,2726 @@
+{
+ "ponds": [
+  {
+   "id": "USA_TX_HomeWaterway",
+   "name": "Lone Star Lake, Texas",
+   "fish": [
+    {
+     "name": "Blacktail Shiner",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Bluegill",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Channel Catfish",
+     "ranks": [
+      "Young"
+     ]
+    },
+    {
+     "name": "Golden Shiner",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Grass Pickerel",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Green Sunfish",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Redear Sunfish",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Smallmouth Buffalo",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Spotted Bass",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "White Crappie",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Guadalupe Bass",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Warmouth",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Yellow Bass",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Largemouth Bass",
+     "ranks": [
+      "Young"
+     ]
+    },
+    {
+     "name": "Threadfin Shad",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "USA_NY_EmeraldLake",
+   "name": "Emerald Lake, New York",
+   "fish": [
+    {
+     "name": "Black Crappie",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Bluntnose Minnow",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Chain Pickerel",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Shiner",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Golden Shiner",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Grass Pickerel",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Northern Pike",
+     "ranks": [
+      "Young",
+      "Common"
+     ]
+    },
+    {
+     "name": "Pumpkinseed",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Redfin Pickerel",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Sauger",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Walleye",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Yellow Perch",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "USA_MS_MudwaterRiver",
+   "name": "Mudwater River, Missouri",
+   "fish": [
+    {
+     "name": "Black Bullhead Catfish",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Blacktail Shiner",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Bluegill",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Bluntnose Minnow",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Bowfin",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Chain Pickerel",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Channel Catfish",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Common Shiner",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Freshwater Drum",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Grass Pickerel",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Green Sunfish",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Largemouth Bass",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Pumpkinseed",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "White Crappie",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Yellow Bass",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Shortnose Gar",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "USA_MG_LakeRua",
+   "name": "Saint-Croix Lake, Michigan",
+   "fish": [
+    {
+     "name": "American Shad",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Atlantic Salmon",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Blue Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Bluntnose Minnow",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Brook Trout",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Brown Bullhead Catfish",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Brown Trout",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Clear Muskie",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Freshwater Drum",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Golden Shiner",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Green Sunfish",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Lake Sturgeon",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Muskellunge",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Northern Pike",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Pumpkinseed",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Rock Bass",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Smallmouth Bass",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Tiger Muskie",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Tiger Trout",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Walleye",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "White Bass",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Yellow Perch",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "USA_OR_FalconLake",
+   "name": "Falcon Lake, Oregon",
+   "fish": [
+    {
+     "name": "Brown Trout",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Cutthroat Trout",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Oregon Redband Trout",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Pumpkinseed",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Rainbow Trout",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Redbreast Sunfish",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Rock Bass",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Smallmouth Bass",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "USA_CA_SanJoaquinDelta",
+   "name": "San Joaquin Delta, California",
+   "fish": [
+    {
+     "name": "Bluegill",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "California Roach",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Chinook Salmon",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Common Carp",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Largemouth Bass",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Redear Sunfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Smallmouth Bass",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Steelhead",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Striped Bass",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "White Catfish",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "White Crappie",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "White Sturgeon",
+     "ranks": [
+      "Common"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "USA_AK_KaniqCreek",
+   "name": "Kaniq Creek, Alaska",
+   "fish": [
+    {
+     "name": "Alaska Blackfish",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Bull Trout",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Chinook Salmon",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Chum Salmon",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Coho Salmon",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Dolly Varden",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Longnose Sucker",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Northern Pike",
+     "ranks": [
+      "Young",
+      "Common"
+     ]
+    },
+    {
+     "name": "Pink Salmon",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Sockeye Salmon",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CANADA_AB_WhiteMooseLake",
+   "name": "White Moose Lake, Alberta",
+   "fish": [
+    {
+     "name": "Atlantic Salmon",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Brook Trout",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Burbot",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Lake Chub",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Lake Trout",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Lake Whitefish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Northern Pike",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Pumpkinseed",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Splake",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "White Sucker",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Yellow Perch",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CANADA_ON_LakeLaurier",
+   "name": "Lake Laurier, Ontario",
+   "fish": [
+    {
+     "name": "Black Crappie",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Bluegill",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Brown Bullhead",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Brown Trout",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Chain Pickerel",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Lake Whitefish",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Largemouth Bass",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Northern Pike",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Rock Bass",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Walleye",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "White Sucker",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Yellow Perch",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EU_DE_Sander_Baggersee",
+   "name": "Sander Baggersee, Germany",
+   "fish": [
+    {
+     "name": "Bighead Carp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Bream",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Carp",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Common Roach",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Eurasian Ruffe",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "European Eel",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "European Perch",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Grass Carp",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Leather Carp",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Mirror Carp",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Northern Pike",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Round Goby",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Silver Carp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Tench",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Wels Catfish",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Zander",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Crucian Carp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EU_GB_WheepingWillow",
+   "name": "Weeping Willow, UK",
+   "fish": [
+    {
+     "name": "Chub",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Common Bream",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Carp",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Crucian Carp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "European Perch",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Ghost Carp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Golden Tench",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Grass Carp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Hybrid F1 Carp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Leather Carp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Mirror Carp",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Northern Pike",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Tench",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Wels Catfish",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Golden Carp",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EU_CZ_LesniVilaPond",
+   "name": "Lesni Vila Pond, Czech Republic",
+   "fish": [
+    {
+     "name": "Common Carp",
+     "ranks": [
+      "Young"
+     ]
+    },
+    {
+     "name": "Common Roach",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "European Perch",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "European Weatherfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Mirror Carp",
+     "ranks": [
+      "Young"
+     ]
+    },
+    {
+     "name": "Northern Pike",
+     "ranks": [
+      "Young",
+      "Common"
+     ]
+    },
+    {
+     "name": "Silver Bream",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Tench",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Ide",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Crucian Carp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Bleak",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Common Rudd",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Gudgeon",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Round Goby",
+     "ranks": [
+      "Common"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EU_RU_Volga",
+   "name": "Volga River, Russia",
+   "fish": [
+    {
+     "name": "Beluga Sturgeon",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Blue Bream",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Caspian Kutum",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Don Sturgeon",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Russian Sturgeon",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Ship Sturgeon",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Silver Carp",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Volga Zander",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Wels Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EU_UA_Kherson",
+   "name": "Dnieper River, Ukraine",
+   "fish": [
+    {
+     "name": "Asp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Azov Shad",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Beluga",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Black Sea Roach",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Blue Bream",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Chinese Sleeper",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Chub",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Bleak",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Common Bream",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Carp",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Nase",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Rudd",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Crucian Carp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Eurasian Ruffe",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "European Perch",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "European Weatherfish",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Grass Carp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Gudgeon",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Ide",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Monkey Goby",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Northern Pike",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Round Goby",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Silver Bream",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Silver Carp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Sterlet",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Tench",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Wels Catfish",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "White-Eye Bream",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Zander",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Ziege",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Roach",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Golden Carp",
+     "ranks": [
+      "Trophy",
+      "Unique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EU_NL_Zeekanaal",
+   "name": "Ghent-Terneuzen Canal, Netherlands",
+   "fish": [
+    {
+     "name": "Common Bream",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Roach",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "European Eel",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "European Flounder",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "European Perch",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Ide",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Northern Pike",
+     "ranks": [
+      "Young",
+      "Common"
+     ]
+    },
+    {
+     "name": "Round Goby",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Thicklip Grey Mullet",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Zander",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Rudd",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Ruffe",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Tench",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Wels Catfish",
+     "ranks": [
+      "Young"
+     ]
+    },
+    {
+     "name": "Asp",
+     "ranks": [
+      "Common"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EU_IT_Tiber",
+   "name": "Tiber River, Italy",
+   "fish": [
+    {
+     "name": "Asp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Chub",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Barbel",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Carp",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Common Roach",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Creek Brown Trout",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "European Bitterling",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "European Brown Trout",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "European Eel",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "European Grayling",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "European Perch",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Marble Trout",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Wels Catfish",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Golden Carp",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "AF_CD_CongoRiver",
+   "name": "Congo River, Africa",
+   "fish": [
+    {
+     "name": "African Big Eye Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "African Pike",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "African Sharptooth Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "African Tigerfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Banded Tilapia",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Bulldog Fish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Congo Yellowfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Cornish Jack",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Elephant Fish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Giraffe Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Goliath Tigerfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Kamba Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Nile Perch",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Nile Tilapia",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Purple Labeo",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Rednose Labeo",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Vundu Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SA_BO_BiataRiver",
+   "name": "Marron River, Bolivia",
+   "fish": [
+    {
+     "name": "Apapa",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Biara",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Brycon",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Butterfly Peacock Bass",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Flatwhiskered Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Gilded Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Jacunda",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Oscar",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Payara",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Red Peacock Bass",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Red Tail Barracuda",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Red-Bellied Piranha",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Redeye Piranha",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Redtail Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Ripsaw Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Silver Croaker",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Sorubim Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Spotted Aracu",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Tambaqui",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Trahira",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SA_BR_RioNegro",
+   "name": "Amazon Maze, Brazil",
+   "fish": [
+    {
+     "name": "Apapa",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Arapaima",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Banded Aracu",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Biara",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Bicuda",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Bull Shark",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Butterfly Peacock Bass",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Electric Eel",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Flag-Tailed Prochilodus",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Flatwhiskered Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Jacunda",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Orinoco Peacock Bass",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Oscar",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Piraiba",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Red Tail Barracuda",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Red-Bellied Piranha",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Redeye Piranha",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Ripsaw Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Silver Arowana",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Silver Croaker",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Sorubim Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Speckled Peacock Bass",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Spotted Aracu",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Trahira",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SA_PE_MakuMakuLake",
+   "name": "Maku Maku Lake, Peru",
+   "fish": [
+    {
+     "name": "Arapaima",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Biara",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Brycon",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Butterfly Peacock Bass",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Flag-Tailed Prochilodus",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Flatwhiskered Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Gilded Catfish",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Jacunda",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Oscar",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Payara",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Red Tail Barracuda",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Red-Bellied Piranha",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Redeye Piranha",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Ripsaw Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Silver Arowana",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Silver Croaker",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Sorubim Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Spotted Aracu",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SW_Norway",
+   "name": "Norway",
+   "fish": [
+    {
+     "name": "Greenland Shark",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "European Sea Sturgeon",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Atlantic Halibut",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Porbeagle Shark",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Meagre",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "European Angler",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Norwegian Atlantic Salmon",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Greenland Halibut",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Atlantic Cod",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Ling",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Coalfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Atlantic Wolffish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Cusk",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Sea Trout",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Haddock",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Norway Sea Perch",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Arctic Char",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "European Hake",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Spiny Dogfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Brill",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Whiting",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Atlantic Mackerel",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Atlantic Horse Mackerel",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Atlantic Herring",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Atlantic Saury",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SW_Mongolia",
+   "name": "Mongolia",
+   "fish": [
+    {
+     "name": "Amur Bitterling",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Amur Pike",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Baikal Omul",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Golden Carp",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Lenok",
+     "ranks": [
+      "Common",
+      "Trophy"
+     ]
+    },
+    {
+     "name": "Mongolian Grayling",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Skygazer",
+     "ranks": [
+      "Common"
+     ]
+    },
+    {
+     "name": "Taimen",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Yellowtail Catfish",
+     "ranks": [
+      "Common"
+     ]
+    }
+   ]
+  }
+ ]
+}

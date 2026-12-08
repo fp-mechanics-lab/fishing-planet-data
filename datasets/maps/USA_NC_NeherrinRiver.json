@@ -1,0 +1,662 @@
+{
+ "pond_name": "Neherrin River",
+ "pond_name_cn": "内赫林河 北卡",
+ "zones": [
+  {
+   "name": "attr_SMBass_FishJumping",
+   "x": 48.0,
+   "z": 23.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_SMBass",
+   "color": "#9933cc",
+   "label": "小口黑鲈活跃区",
+   "serverId": 1
+  },
+  {
+   "name": "attr_SMBass_FishJumping (1)",
+   "x": 44.3,
+   "z": 2.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_SMBass",
+   "color": "#9933cc",
+   "label": "小口黑鲈活跃区",
+   "serverId": 2
+  },
+  {
+   "name": "attr_SMBass_FishJumping (2)",
+   "x": 22.5,
+   "z": -18.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_SMBass",
+   "color": "#9933cc",
+   "label": "小口黑鲈活跃区",
+   "serverId": 3
+  },
+  {
+   "name": "attr_SMBass_FishJumping (3)",
+   "x": 1.6,
+   "z": -18.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_SMBass",
+   "color": "#9933cc",
+   "label": "小口黑鲈活跃区",
+   "serverId": 4
+  },
+  {
+   "name": "attr_SMBass_FishJumping (4)",
+   "x": 43.7,
+   "z": -13,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_SMBass",
+   "color": "#9933cc",
+   "label": "小口黑鲈活跃区",
+   "serverId": 5
+  },
+  {
+   "name": "attr_SMBass_FishJumping (5)",
+   "x": 82.7,
+   "z": 70.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_SMBass",
+   "color": "#9933cc",
+   "label": "小口黑鲈活跃区",
+   "serverId": 6
+  },
+  {
+   "name": "attr_Bass_FishJumping",
+   "x": 26.3,
+   "z": 6.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Bass",
+   "color": "#cc44ff",
+   "label": "鲈鱼活跃区",
+   "serverId": 7
+  },
+  {
+   "name": "attr_Bass_FishJumping (1)",
+   "x": 42.3,
+   "z": 21.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Bass",
+   "color": "#cc44ff",
+   "label": "鲈鱼活跃区",
+   "serverId": 8
+  },
+  {
+   "name": "attr_Bass_FishJumping (2)",
+   "x": 46.0,
+   "z": 2.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Bass",
+   "color": "#cc44ff",
+   "label": "鲈鱼活跃区",
+   "serverId": 9
+  },
+  {
+   "name": "attr_Bass_FishJumping (3)",
+   "x": -10.6,
+   "z": -38.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Bass",
+   "color": "#cc44ff",
+   "label": "鲈鱼活跃区",
+   "serverId": 10
+  },
+  {
+   "name": "attr_Bass_FishJumping (4)",
+   "x": -43.6,
+   "z": -28.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Bass",
+   "color": "#cc44ff",
+   "label": "鲈鱼活跃区",
+   "serverId": 11
+  },
+  {
+   "name": "attr_Bass_FishJumping (5)",
+   "x": 29.8,
+   "z": -11.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Bass",
+   "color": "#cc44ff",
+   "label": "鲈鱼活跃区",
+   "serverId": 12
+  },
+  {
+   "name": "attr_Bass_FishJumping (6)",
+   "x": 73.1,
+   "z": 63.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Bass",
+   "color": "#cc44ff",
+   "label": "鲈鱼活跃区",
+   "serverId": 13
+  },
+  {
+   "name": "attr_Bass_FishJumping (7)",
+   "x": 66.6,
+   "z": -2.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Bass",
+   "color": "#cc44ff",
+   "label": "鲈鱼活跃区",
+   "serverId": 14
+  },
+  {
+   "name": "attr_Bass_FishJumping (8)",
+   "x": 48.4,
+   "z": 43.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Bass",
+   "color": "#cc44ff",
+   "label": "鲈鱼活跃区",
+   "serverId": 15
+  },
+  {
+   "name": "attr_distributedBubbles",
+   "x": 53.5,
+   "z": 12.4,
+   "w": 14.5,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 16
+  },
+  {
+   "name": "attr_smallFishJumping",
+   "x": 53.5,
+   "z": 12.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "baitfish",
+   "color": "#ffff44",
+   "label": "饵鱼活跃区",
+   "serverId": 17
+  },
+  {
+   "name": "attr_distributedBubbles (1)",
+   "x": 40.3,
+   "z": -15.2,
+   "w": 14.5,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 18
+  },
+  {
+   "name": "attr_smallFishJumping (1)",
+   "x": 40.3,
+   "z": -15.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "baitfish",
+   "color": "#ffff44",
+   "label": "饵鱼活跃区",
+   "serverId": 19
+  },
+  {
+   "name": "attr_distributedBubbles (2)",
+   "x": -18.3,
+   "z": -12.8,
+   "w": 14.5,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 20
+  },
+  {
+   "name": "attr_smallFishJumping (2)",
+   "x": -18.3,
+   "z": -12.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "baitfish",
+   "color": "#ffff44",
+   "label": "饵鱼活跃区",
+   "serverId": 21
+  },
+  {
+   "name": "attr_distributedBubbles (3)",
+   "x": -40.5,
+   "z": -30.7,
+   "w": 14.5,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 22
+  },
+  {
+   "name": "attr_smallFishJumping (3)",
+   "x": -40.5,
+   "z": -30.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "baitfish",
+   "color": "#ffff44",
+   "label": "饵鱼活跃区",
+   "serverId": 23
+  },
+  {
+   "name": "attr_distributedBubbles (4)",
+   "x": -0.1,
+   "z": -10.0,
+   "w": 14.5,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 24
+  },
+  {
+   "name": "attr_smallFishJumping (4)",
+   "x": 82.3,
+   "z": 69.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "baitfish",
+   "color": "#ffff44",
+   "label": "饵鱼活跃区",
+   "serverId": 25
+  },
+  {
+   "name": "attr_distributedBubbles (5)",
+   "x": 43.6,
+   "z": -0.1,
+   "w": 14.5,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 26
+  },
+  {
+   "name": "attr_smallFishJumping (5)",
+   "x": 43.6,
+   "z": -0.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "baitfish",
+   "color": "#ffff44",
+   "label": "饵鱼活跃区",
+   "serverId": 27
+  },
+  {
+   "name": "attr_distributedBubbles (6)",
+   "x": -51.1,
+   "z": -22.8,
+   "w": 14.5,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 28
+  },
+  {
+   "name": "attr_smallFishJumping (6)",
+   "x": -51.1,
+   "z": -22.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "baitfish",
+   "color": "#ffff44",
+   "label": "饵鱼活跃区",
+   "serverId": 29
+  },
+  {
+   "name": "attr_distributedBubbles_catfish",
+   "x": 48.3,
+   "z": 21.3,
+   "w": 14.3,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 30
+  },
+  {
+   "name": "attr_distributedBubbles_catfish (1)",
+   "x": 46.0,
+   "z": -9.2,
+   "w": 14.3,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 31
+  },
+  {
+   "name": "attr_distributedBubbles_catfish (2)",
+   "x": -10.6,
+   "z": -24.1,
+   "w": 14.3,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 32
+  },
+  {
+   "name": "attr_distributedBubbles_catfish (3)",
+   "x": -43.6,
+   "z": -28.1,
+   "w": 14.3,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 33
+  },
+  {
+   "name": "attr_distributedBubbles_catfish (4)",
+   "x": 17.5,
+   "z": -19.8,
+   "w": 14.3,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 34
+  },
+  {
+   "name": "attr_distributedBubbles_catfish (5)",
+   "x": 73.1,
+   "z": 56.4,
+   "w": 14.3,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 35
+  },
+  {
+   "name": "attr_distributedBubbles_catfish (6)",
+   "x": 66.6,
+   "z": -22.6,
+   "w": 14.3,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 36
+  },
+  {
+   "name": "attr_distributedBubbles_catfish (7)",
+   "x": 39.2,
+   "z": 54.6,
+   "w": 14.3,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 37
+  },
+  {
+   "name": "attr_distributedBubbles_catfish (8)",
+   "x": 21.5,
+   "z": 9.7,
+   "w": 14.3,
+   "h": 8.0,
+   "type": "dist_active",
+   "color": "#44aaff",
+   "label": "散布活跃区",
+   "serverId": 38
+  }
+ ],
+ "fish": [
+  {
+   "name": "American Shad",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Black Crappie",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Bluegill",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Common Carp",
+   "ranks": [
+    "Young",
+    "Common"
+   ]
+  },
+  {
+   "name": "Flathead Catfish",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Golden Shiner",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Largemouth Bass",
+   "ranks": [
+    "Young",
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Longnose Gar",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Pumpkinseed",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Redear Sunfish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Redfin Pickerel",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Smallmouth Bass",
+   "ranks": [
+    "Young",
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "White Crappie",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  }
+ ],
+ "typeOrder": [
+  "sp_Bass",
+  "sp_SMBass",
+  "dist_active",
+  "baitfish",
+  "landing_spot",
+  "fishing_zone",
+  "exit_zone",
+  "teleport_point"
+ ],
+ "teleportPoints": [
+  {
+   "name": "LocationTreeArc",
+   "x": 11.8,
+   "z": -46.2
+  },
+  {
+   "name": "LocationTheCar",
+   "x": 28.4,
+   "z": -42.5
+  },
+  {
+   "name": "LocationRocks",
+   "x": 58.2,
+   "z": 33.6
+  },
+  {
+   "name": "LocationBigTree",
+   "x": 5.3,
+   "z": 33.5
+  }
+ ],
+ "waterThreshold": 0.16666666666666666,
+ "terrainGridRes": 1024,
+ "terrainOrigin": [
+  -150,
+  -150
+ ],
+ "terrainSize": 300,
+ "landingSpots": [
+  {
+   "name": "Landing Spot",
+   "x": 35.12,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.68,
+   "z": -22.19
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.24,
+   "z": -22.22
+  },
+  {
+   "name": "Landing Spot",
+   "x": -25.39,
+   "z": 44.6
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -22.63
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.49,
+   "z": -21.68
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -22.19
+  },
+  {
+   "name": "Landing Spot",
+   "x": 33.8,
+   "z": -22.8
+  },
+  {
+   "name": "Landing Spot",
+   "x": -21.89,
+   "z": 44.3
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.49,
+   "z": -22.22
+  },
+  {
+   "name": "Landing Spot",
+   "x": -26.59,
+   "z": 44.6
+  },
+  {
+   "name": "Landing Spot",
+   "x": 36.06,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.52,
+   "z": -21.56
+  },
+  {
+   "name": "Landing Spot",
+   "x": 35.13,
+   "z": -22.68
+  },
+  {
+   "name": "Landing Spot",
+   "x": -23.49,
+   "z": 44.6
+  },
+  {
+   "name": "Landing Spot",
+   "x": -22.79,
+   "z": 44.6
+  }
+ ],
+ "fishingZones": [
+  {
+   "name": "fishing-zone",
+   "x": 0.22,
+   "z": -40.36,
+   "w": 3.81,
+   "h": 15.0
+  }
+ ],
+ "exitZones": [
+  {
+   "name": "exit-zone",
+   "x": 3.12,
+   "z": -61.27,
+   "w": 3.44,
+   "h": 12.13
+  }
+ ],
+ "zoneSource": "runtime_registry_v1"
+}

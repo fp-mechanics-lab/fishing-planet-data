@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>饵料数据库 - Fishing Planet</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --bg: #0f0f1a; --card: #1a1a2e; --border: #2a2a3e;
+  --text: #e0e0e0; --muted: #888; --accent: #4fc3f7;
+  --success: #00cc66; --warn: #ff9800;
+}
+body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; }
+
+.nav { position:fixed; top:0; left:0; right:0; z-index:100; background:var(--card); border-bottom:1px solid var(--border); display:flex; align-items:center; padding:0 24px; height:56px; gap:24px; }
+.nav h1 { font-size:18px; color:var(--accent); white-space:nowrap; }
+.nav-links { display:flex; gap:4px; }
+.nav-links a { color:var(--muted); text-decoration:none; padding:6px 14px; border-radius:6px; font-size:13px; transition:all .2s; }
+.nav-links a:hover { color:var(--accent); background:rgba(79,195,247,.08); }
+.nav-links a.active { color:var(--accent); background:rgba(79,195,247,.15); }
+
+.main { max-width: 1200px; margin: 0 auto; padding: 70px 24px 40px; }
+
+.stats-row {
+  display: flex; gap: 12px; margin-bottom: 20px; flex-wrap: wrap;
+}
+.stat-box {
+  flex: 1; min-width: 120px; background: var(--card); border: 1px solid var(--border);
+  border-radius: 10px; padding: 14px 18px; text-align: center;
+}
+.stat-box .num { font-size: 28px; font-weight: 700; color: var(--accent); }
+.stat-box .label { font-size: 11px; color: var(--muted); margin-top: 4px; }
+
+.toolbar {
+  display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; align-items: center;
+}
+.toolbar input {
+  flex: 1; min-width: 200px; padding: 10px 16px; background: var(--card);
+  border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-size: 14px;
+}
+.toolbar input:focus { outline: none; border-color: var(--accent); }
+.toolbar select {
+  padding: 10px 14px; background: var(--card); border: 1px solid var(--border);
+  border-radius: 8px; color: var(--text); font-size: 13px; cursor: pointer;
+}
+.toolbar select:focus { outline: none; border-color: var(--accent); }
+
+.filter-pills { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 16px; }
+.pill {
+  padding: 6px 14px; border-radius: 20px; font-size: 12px; cursor: pointer;
+  border: 1px solid var(--border); background: transparent; color: var(--muted); transition: all .2s;
+}
+.pill:hover { border-color: var(--accent); color: var(--accent); }
+.pill.active { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+
+.sort-bar {
+  display: flex; gap: 8px; margin-bottom: 16px; font-size: 12px; color: var(--muted); align-items: center;
+}
+.sort-btn {
+  padding: 4px 10px; border-radius: 4px; cursor: pointer; font-size: 11px;
+  background: transparent; border: 1px solid var(--border); color: var(--muted); transition: all .2s;
+}
+.sort-btn:hover { border-color: var(--accent); color: var(--accent); }
+.sort-btn.active { background: rgba(79,195,247,.15); border-color: var(--accent); color: var(--accent); }
+
+.bait-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 10px;
+}
+
+.bait-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+  padding: 14px; transition: border-color .2s;
+}
+.bait-card:hover { border-color: rgba(79,195,247,.3); }
+.bait-card.variant-card { grid-column: span 2; }
+
+.bait-header {
+  display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px;
+}
+.bait-name { font-size: 14px; font-weight: 600; color: var(--text); }
+.bait-meta { font-size: 11px; color: var(--muted); display: flex; gap: 8px; align-items: center; }
+
+.color-badge {
+  display: inline-flex; align-items: center; gap: 3px; padding: 2px 8px;
+  border-radius: 4px; font-size: 10px; background: rgba(255,255,255,.05); color: var(--muted);
+}
+
+.fish-tags { display: flex; gap: 4px; flex-wrap: wrap; }
+.fish-tag {
+  display: inline-flex; align-items: center; gap: 3px; padding: 2px 8px;
+  border-radius: 5px; font-size: 11px;
+}
+.fish-tag.high { background: rgba(76,175,80,.12); color: #4caf50; }
+.fish-tag.mid { background: rgba(66,165,245,.08); color: #42a5f5; }
+.fish-tag.low { background: rgba(255,152,0,.08); color: #ff9800; }
+.fish-tag.zero { background: rgba(100,100,100,.08); color: #666; }
+
+.variant-block {
+  margin-bottom: 8px; padding: 8px 10px; background: rgba(255,255,255,.03); border-radius: 8px;
+}
+.variant-label { font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+.divergent-badge {
+  font-size: 10px; padding: 1px 6px; border-radius: 3px;
+  background: rgba(255,152,0,.15); color: #ff9800; margin-left: 6px;
+}
+
+details summary { cursor: pointer; user-select: none; }
+details summary::-webkit-details-marker { display: none; }
+details summary::before { content: '▸ '; color: var(--accent); font-size: 12px; }
+details[open] summary::before { content: '▾ '; }
+
+.legend {
+  display: flex; gap: 16px; margin-bottom: 16px; font-size: 12px; color: var(--muted);
+  padding: 10px 16px; background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+}
+.legend span { display: flex; align-items: center; gap: 4px; }
+.legend .dot { width: 8px; height: 8px; border-radius: 50%; }
+
+.empty { text-align: center; padding: 48px; color: var(--muted); font-size: 14px; }
+
+.fish-search-hint { background: rgba(33,150,243,.1); border:1px solid rgba(33,150,243,.3); border-radius:8px; padding:8px 14px; margin-bottom:16px; font-size:13px; color:#1565c0; }
+.fish-attr-badge { display:inline-block; font-size:11px; padding:1px 6px; border-radius:4px; margin-left:4px; vertical-align:middle; }
+.fish-attr-badge.high { background:rgba(76,175,80,.15); color:#2e7d32; }
+.fish-attr-badge.mid { background:rgba(66,165,245,.15); color:#1565c0; }
+.fish-attr-badge.low { background:rgba(255,152,0,.15); color:#e65100; }
+.fish-attr-badge.zero { background:rgba(100,100,100,.1); color:#666; }
+
+.expand-btn {
+  display: block; width: 100%; padding: 6px 0; margin-top: 6px;
+  background: rgba(79,195,247,.06); border: 1px dashed rgba(79,195,247,.2);
+  border-radius: 6px; color: var(--accent); font-size: 11px; cursor: pointer;
+  transition: all .2s;
+}
+.expand-btn:hover { background: rgba(79,195,247,.12); border-color: var(--accent); }
+.expand-btn.open { border-style: solid; }
+
+.fish-hidden { display: none; }
+.fish-hidden.show { display: flex; gap: 4px; flex-wrap: wrap; padding-top: 4px; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <h1>🎣 Fishing Planet</h1>
+  <div class="nav-links">
+    <a href="index.html">🏠 主页</a>
+    <a href="maps.html">🗺️ 地图集</a>
+    <a href="baitdb.html" class="active">饵料数据库</a>
+    <a href="recommender.html">饵料推荐器</a>
+    <a href="tackle.html">物品数据库</a>
+  </div>
+</nav>
+
+<div class="main">
+  <div class="stats-row" id="statsRow"></div>
+
+  <div class="toolbar">
+    <input type="text" id="search" placeholder="🔍 搜索饵料名称、鱼种名称...">
+    <select id="colorFilter">
+      <option value="">全部颜色</option>
+      <option value="Glow">✨ 夜光</option>
+      <option value="Elite">💎 精英</option>
+      <option value="Natural">🌿 自然色</option>
+      <option value="Dark">🌑 暗色</option>
+      <option value="Light">☀️ 亮色</option>
+      <option value="IrritantLight">⚡ 刺激亮</option>
+      <option value="IrritantDark">🖤 刺激暗</option>
+      <option value="FantasyLight">🌈 幻彩亮</option>
+      <option value="FantasyDark">🔮 幻彩暗</option>
+      <option value="Other">⬜ 其他</option>
+    </select>
+    <select id="typeFilter">
+      <option value="">全部类型</option>
+      <option value="ball">⚪ 钓鱼球/颗粒</option>
+      <option value="lure">🎣 路亚饵料</option>
+      <option value="traditional">🐟 传统饵料</option>
+      <option value="variant">🎨 有颜色变体</option>
+    </select>
+  </div>
+
+  <div class="filter-pills" id="categoryPills"></div>
+
+  <div class="sort-bar">
+    排序：
+    <button class="sort-btn active" data-sort="name">名称</button>
+    <button class="sort-btn" data-sort="total">吸引力鱼种数↓</button>
+    <button class="sort-btn" data-sort="maxAttr">最高吸引力↓</button>
+    <button class="sort-btn" data-sort="avgAttr">平均吸引力↓</button>
+  </div>
+
+  <div class="legend">
+    <span><span class="dot" style="background:#4caf50"></span> 高吸引力 (6-8)</span>
+    <span><span class="dot" style="background:#42a5f5"></span> 中吸引力 (4-5)</span>
+    <span><span class="dot" style="background:#ff9800"></span> 低吸引力 (1-3)</span>
+    <span><span class="dot" style="background:#666"></span> 无吸引力 (0)</span>
+  </div>
+
+  <div class="bait-grid" id="grid"></div>
+</div>
+
+<script src="data/attr_profiles.js"></script>
+<script src="data/fish_names.js"></script>
+<script>
+(function() {
+  var COLOR_MAP = {
+    'Dark':'🌑 暗色','Light':'☀️ 亮色','Natural':'🌿 自然色','Glow':'✨ 夜光','Elite':'💎 精英',
+    'IrritantLight':'⚡ 刺激亮','IrritantDark':'🖤 刺激暗','FantasyLight':'🌈 幻彩亮','FantasyDark':'🔮 幻彩暗','Other':'⬜ 其他'
+  };
+
+  var sortMode = 'name';
+  var activeCategory = '';
+
+  // Type lookup: cls → type
+  var TYPE_MAP = {
+    Lure: 'lure', JigBait: 'lure', JigHead: 'lure',
+    BoilBait: 'ball',
+    Bait: 'traditional', SaltwaterSkirt: 'traditional', SquidChain: 'traditional', Tail: 'traditional',
+    Hook: 'lure', InventoryItem: 'lure'
+  };
+
+  function getType(p) {
+    var cls = p.cls || '';
+    if (TYPE_MAP[cls]) return TYPE_MAP[cls];
+    if (p.name && (p.name.indexOf('钓鱼球') >= 0 || p.name.indexOf('颗粒') >= 0)) return 'ball';
+    return 'lure';
+  }
+
+  function fishTagClass(a) {
+    if (a >= 6) return 'high';
+    if (a >= 4) return 'mid';
+    if (a >= 1) return 'low';
+    return 'zero';
+  }
+
+  function fishName(code) { return FISH_NAMES[code] || code; }
+
+  function renderFishTags(list, max) {
+    var h = '<div class="fish-tags">';
+    var show = max ? list.slice(0, max) : list;
+    var hidden = max && list.length > max ? list.length - max : 0;
+    for (var i = 0; i < show.length; i++) {
+      h += '<span class="fish-tag ' + fishTagClass(show[i].a) + '"><b>' + show[i].a + '</b> ' + fishName(show[i].c) + '</span>';
+    }
+    if (hidden > 0) {
+      var uid = 'more_' + Math.random().toString(36).substr(2,8);
+      h += '</div><button class="expand-btn" data-target="' + uid + '" data-count="' + hidden + '">展开全部 ' + hidden + ' 种鱼 ▾</button>';
+      h += '<div class="fish-tags fish-hidden" id="' + uid + '">';
+      for (var i = max; i < list.length; i++) {
+        h += '<span class="fish-tag ' + fishTagClass(list[i].a) + '"><b>' + list[i].a + '</b> ' + fishName(list[i].c) + '</span>';
+      }
+    }
+    h += '</div>';
+    return h;
+  }
+
+  function getVariantFishList(v) {
+    return (v && v.top ? v.top : []).slice().sort(function(a,b){ return b.a - a.a; });
+  }
+
+  function hasData(p) {
+    for (var i = 0; i < p.variants.length; i++) {
+      if (p.variants[i].top && p.variants[i].top.length > 0) return true;
+    }
+    return false;
+  }
+
+  function countAttr(p) {
+    var fish = {}, sum = 0, cnt = 0, mx = 0;
+    for (var i = 0; i < p.variants.length; i++) {
+      var t = p.variants[i].top || [];
+      for (var j = 0; j < t.length; j++) {
+        if (t[j].a > 0) fish[t[j].c] = 1;
+        sum += t[j].a; cnt++;
+        if (t[j].a > mx) mx = t[j].a;
+      }
+    }
+    return {total: Object.keys(fish).length, avg: cnt ? sum/cnt : 0, max: mx};
+  }
+
+  function getParamsStr(p) {
+    if (!p.params) return '';
+    if (typeof p.params === 'string') return p.params;
+    for (var k in p.params) return p.params[k];
+    return '';
+  }
+
+  function renderParams(p) {
+    var s = getParamsStr(p);
+    if (!s) return '';
+    var parts = [];
+    s.split(/[；;]/).forEach(function(seg) {
+      var idx = seg.search(/[：:]/);
+      if (idx < 0) return;
+      var k = seg.substring(0, idx).trim();
+      var v = seg.substring(idx + 1).trim();
+      if (k === '颜色' || k === '长度' || k === '重量' || k === '适合鱼钩' || k === '浮力' || k === '目标鱼' || k === '味道') {
+        parts.push(k + ':' + v);
+      }
+    });
+    return parts.length ? '<div style="margin:4px 0 2px;font-size:11px;color:#999">' + parts.join(' | ') + '</div>' : '';
+  }
+
+  function colorLabel(v) {
+    if (v.cn) return v.cn;
+    if (v.color && COLOR_MAP[v.color]) return COLOR_MAP[v.color];
+    return v.color || '';
+  }
+
+  function itemIdTag(v) {
+    if (v.itemId == null) return '';
+    return ' <span style="color:#555;font-size:10px">ID:' + v.itemId + '</span>';
+  }
+
+  function renderHiddenStats(p) {
+    if (!p.hidden) return '';
+    var hd = p.hidden;
+    var items = [];
+    if (hd.workingDepth != null) items.push('工作深度:<b>' + hd.workingDepth + 'm</b>');
+    if (hd.sinkRate != null) items.push('下沉速度:<b>' + hd.sinkRate + '</b>');
+    if (hd.hookingMultiplier != null) items.push('中鱼率:<b>×</b>' + hd.hookingMultiplier);
+    if (hd.hitchChance != null && hd.hitchChance !== 1.0 && hd.hitchChance !== 0) {
+      var hitchPct = Math.round(hd.hitchChance * 100);
+      items.push('挂底率:<b>' + hitchPct + '%</b>');
+    }
+    if (hd.trollingAttraction != null && hd.trollingAttraction > 0) {
+      items.push('拖钓吸引力:<b>' + hd.trollingAttraction + '</b>');
+      if (hd.trollingLoseChance != null && hd.trollingLoseChance > 0) {
+        items.push('拖钓丢失率:<b>' + Math.round(hd.trollingLoseChance * 100) + '%</b>');
+      }
+    }
+    if (hd.buoyancy != null) {
+      var bLabel = hd.buoyancy > 0 ? '浮水' : hd.buoyancy < 0 ? '沉水' : '悬浮';
+      items.push('浮力:<b>' + bLabel + '</b>(' + hd.buoyancy + ')');
+    }
+    if (hd.windage != null) items.push('受风:<b>' + hd.windage + '</b>');
+    if (hd.isSelfAnimated) items.push('<span style="color:#4fc3f7">自主游动</span>');
+    if (hd.walkingFactor != null && hd.walkingFactor !== 0) items.push('横移:<b>' + hd.walkingFactor + '</b>');
+    if (!items.length) return '';
+    return '<div style="margin:4px 0 2px;font-size:11px;color:#aaa;background:rgba(79,195,247,.06);padding:4px 8px;border-radius:4px">' +
+      '<span style="color:#4fc3f7;font-size:10px">⚡隐藏属性</span> ' + items.join(' | ') + '</div>';
+  }
+
+  function renderCard(p, fishCodes) {
+    var multi = p.variants.length > 1;
+    var data = hasData(p);
+    var fishMode = fishCodes && fishCodes.length > 0;
+    var cls = 'bait-card' + (multi ? ' variant-card' : '') + (fishMode ? ' fish-mode' : '');
+    var h = '<div class="' + cls + '"' + (!data ? ' style="opacity:.55"' : '') + '>';
+
+    h += '<div class="bait-header"><div>';
+    h += '<div class="bait-name">' + p.name;
+
+    if (multi) {
+      h += ' <span class="color-badge">' + p.variants.length + '色可选</span> <span class="divergent-badge">颜色影响吸引力</span>';
+    } else if (!fishMode) {
+      var fl = getVariantFishList(p.variants[0]);
+      var nz = 0, z = 0;
+      for (var i = 0; i < fl.length; i++) { if (fl[i].a === 0) z++; else nz++; }
+      h += '</div><div class="bait-meta">';
+      if (data) {
+        h += '<span>' + nz + '种鱼</span>';
+        if (z > 0) h += '<span style="font-size:10px;color:#666">（另有' + z + '种0）</span>';
+      } else {
+        h += '<span style="color:#ff9800;font-size:11px">⏳ 暂无吸引力数据</span>';
+      }
+      var c = p.variants[0].color;
+      if (c && c !== 'Other' && typeof c === 'string' && !c.startsWith('?')) {
+        h += '<span class="color-badge">' + (COLOR_MAP[c]||c) + '</span>';
+      }
+    }
+
+    if (!multi && fishMode) {
+      var fl = getVariantFishList(p.variants[0]);
+      for (var i = 0; i < fl.length; i++) {
+        if (fishCodes.indexOf(fl[i].c) >= 0) {
+          h += ' <span class="fish-attr-badge ' + fishTagClass(fl[i].a) + '">' + fishName(fl[i].c) + '=<b>' + fl[i].a + '</b></span>';
+        }
+      }
+    }
+
+    h += '</div></div></div>';
+    h += renderParams(p);
+    h += renderHiddenStats(p);
+
+    for (var vi = 0; vi < p.variants.length; vi++) {
+      var v = p.variants[vi];
+      var fl = getVariantFishList(v);
+      var vd = fl.length > 0;
+
+      if (multi) {
+        h += '<div class="variant-block">';
+        h += '<div class="variant-label">' + (colorLabel(v) || '未知') + itemIdTag(v);
+        if (fishMode) {
+          for (var fi = 0; fi < fl.length; fi++) {
+            if (fishCodes.indexOf(fl[fi].c) >= 0) {
+              h += ' <span class="fish-attr-badge ' + fishTagClass(fl[fi].a) + '">' + fishName(fl[fi].c) + '=<b>' + fl[fi].a + '</b></span>';
+            }
+          }
+        } else if (vd) {
+          var nz = 0, z = 0;
+          for (var fi = 0; fi < fl.length; fi++) { if (fl[fi].a === 0) z++; else nz++; }
+          h += ' <span style="color:#666">' + nz + '种鱼</span>';
+          if (z > 0) h += '<span style="font-size:10px;color:#999"> (+' + z + '种0)</span>';
+        } else {
+          h += ' <span style="color:#ff9800;font-size:11px">⏳ 暂无数据</span>';
+        }
+        h += '</div>';
+      }
+
+      if (vd && (multi || data)) {
+        h += renderFishTags(fl, 20);
+      }
+
+      if (multi) h += '</div>';
+    }
+
+    h += '</div>';
+    return h;
+  }
+
+  function findFishCodes(q) {
+    var codes = [];
+    for (var code in FISH_NAMES) {
+      if (FISH_NAMES[code].toLowerCase().indexOf(q) >= 0 || code.toLowerCase().indexOf(q) >= 0) {
+        codes.push(code);
+      }
+    }
+    return codes;
+  }
+
+  function matchAttrForFish(p, fishCodes) {
+    var best = 0;
+    for (var i = 0; i < p.variants.length; i++) {
+      var t = p.variants[i].top || [];
+      for (var j = 0; j < t.length; j++) {
+        if (fishCodes.indexOf(t[j].c) >= 0 && t[j].a > best) best = t[j].a;
+      }
+    }
+    return best;
+  }
+
+  function render() {
+    var q = document.getElementById('search').value.trim().toLowerCase();
+    var colorFilter = document.getElementById('colorFilter').value;
+    var typeFilter = document.getElementById('typeFilter').value;
+
+    var fishCodes = [];
+    var isNameMatch = false;
+    if (q) {
+      fishCodes = findFishCodes(q);
+      for (var i = 0; i < ATTR_PROFILES.length; i++) {
+        if (ATTR_PROFILES[i].name.toLowerCase().indexOf(q) >= 0) { isNameMatch = true; break; }
+      }
+    }
+    var fishMode = q && !isNameMatch && fishCodes.length > 0;
+
+    var list = [];
+    for (var i = 0; i < ATTR_PROFILES.length; i++) {
+      var p = ATTR_PROFILES[i];
+      var type = getType(p);
+
+      if (activeCategory === 'variant') { if (p.variants.length <= 1) continue; }
+      else if (activeCategory && type !== activeCategory) continue;
+
+      if (typeFilter === 'variant' && p.variants.length <= 1) continue;
+      if (typeFilter === 'ball' && type !== 'ball') continue;
+      if (typeFilter === 'lure' && type !== 'lure') continue;
+      if (typeFilter === 'traditional' && type !== 'traditional') continue;
+
+      if (colorFilter) {
+        var found = false;
+        for (var vi = 0; vi < p.variants.length; vi++) {
+          if (p.variants[vi].color === colorFilter) { found = true; break; }
+        }
+        if (!found) continue;
+      }
+
+      if (q) {
+        var nm = p.name.toLowerCase().indexOf(q) >= 0;
+        var fm = false;
+        if (!nm) {
+          for (var vi = 0; vi < p.variants.length; vi++) {
+            var t = p.variants[vi].top || [];
+            for (var ti = 0; ti < t.length; ti++) {
+              if (fishName(t[ti].c).toLowerCase().indexOf(q) >= 0 || t[ti].c.toLowerCase().indexOf(q) >= 0) { fm = true; break; }
+            }
+            if (fm) break;
+          }
+        }
+        if (!nm && !fm) continue;
+      }
+
+      list.push(p);
+    }
+
+    if (fishMode) {
+      list.sort(function(a, b) { return matchAttrForFish(b, fishCodes) - matchAttrForFish(a, fishCodes); });
+    } else {
+      list.sort(function(a, b) {
+        if (sortMode === 'name') return a.name.localeCompare(b.name, 'zh');
+        var ca = countAttr(a), cb = countAttr(b);
+        if (sortMode === 'total') return cb.total - ca.total;
+        if (sortMode === 'maxAttr') return cb.max - ca.max;
+        if (sortMode === 'avgAttr') return cb.avg - ca.avg;
+        return 0;
+      });
+    }
+
+    var grid = document.getElementById('grid');
+    if (!list.length) { grid.innerHTML = '<div class="empty">未找到匹配的饵料</div>'; return; }
+
+    var html = '';
+    if (fishMode) {
+      var names = fishCodes.map(fishName);
+      var d = names.length <= 5 ? names.join('、') : names.slice(0,5).join('、') + ' 等' + names.length + '种';
+      html += '<div class="fish-search-hint">🐟 按鱼找饵模式：匹配到 <b>' + d + '</b>，已按吸引力排序</div>';
+    }
+
+    for (var i = 0; i < list.length; i++) {
+      html += renderCard(list[i], fishMode ? fishCodes : null);
+    }
+    grid.innerHTML = html;
+  }
+
+  function renderStats() {
+    var t = {lure:0, traditional:0, ball:0}, mv = 0, nd = 0, colors = {};
+    for (var i = 0; i < ATTR_PROFILES.length; i++) {
+      var p = ATTR_PROFILES[i];
+      var tp = getType(p);
+      t[tp] = (t[tp]||0) + 1;
+      if (p.variants.length > 1) mv++;
+      if (!hasData(p)) nd++;
+      for (var j = 0; j < p.variants.length; j++) {
+        if (p.variants[j].color) colors[p.variants[j].color] = 1;
+      }
+    }
+    var s = '';
+    s += '<div class="stat-box"><div class="num">' + ATTR_PROFILES.length + '</div><div class="label">种饵料</div></div>';
+    s += '<div class="stat-box"><div class="num">' + t.lure + '</div><div class="label">路亚</div></div>';
+    s += '<div class="stat-box"><div class="num">' + t.traditional + '</div><div class="label">传统饵料</div></div>';
+    s += '<div class="stat-box"><div class="num">' + t.ball + '</div><div class="label">钓鱼球/颗粒</div></div>';
+    s += '<div class="stat-box"><div class="num">' + mv + '</div><div class="label">颜色变体</div></div>';
+    s += '<div class="stat-box"><div class="num">' + nd + '</div><div class="label">待补数据</div></div>';
+    s += '<div class="stat-box"><div class="num">' + Object.keys(colors).length + '</div><div class="label">颜色类型</div></div>';
+    document.getElementById('statsRow').innerHTML = s;
+  }
+
+  function renderPills() {
+    var cats = {};
+    for (var i = 0; i < ATTR_PROFILES.length; i++) {
+      var tp = getType(ATTR_PROFILES[i]);
+      cats[tp] = tp === 'ball' ? '⚪ 钓鱼球/颗粒' : tp === 'traditional' ? '🐟 传统饵料' : '🎣 路亚饵料';
+      if (ATTR_PROFILES[i].variants.length > 1) cats['variant'] = '🎨 颜色变体';
+    }
+    var h = '<button class="pill' + (!activeCategory ? ' active' : '') + '" data-cat="">全部</button>';
+    for (var k in cats) {
+      h += '<button class="pill' + (activeCategory===k ? ' active' : '') + '" data-cat="' + k + '">' + cats[k] + '</button>';
+    }
+    document.getElementById('categoryPills').innerHTML = h;
+    document.querySelectorAll('.pill').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        activeCategory = this.getAttribute('data-cat');
+        renderPills();
+        render();
+      });
+    });
+  }
+
+  document.getElementById('grid').addEventListener('click', function(e) {
+    var btn = e.target.closest('.expand-btn');
+    if (!btn) return;
+    var el = document.getElementById(btn.getAttribute('data-target'));
+    if (!el) return;
+    var open = el.classList.contains('show');
+    el.classList.toggle('show');
+    btn.classList.toggle('open');
+    btn.textContent = open ? '展开全部 ' + btn.getAttribute('data-count') + ' 种鱼 ▾' : '收起 ▴';
+  });
+
+  document.getElementById('search').addEventListener('input', render);
+  document.getElementById('colorFilter').addEventListener('change', render);
+  document.getElementById('typeFilter').addEventListener('change', render);
+  document.querySelectorAll('.sort-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('.sort-btn').forEach(function(b){b.classList.remove('active');});
+      this.classList.add('active');
+      sortMode = this.getAttribute('data-sort');
+      render();
+    });
+  });
+
+  renderStats();
+  renderPills();
+  render();
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fishing Planet 热点地图集</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #1a1a2e; color: #eee; font-family: 'Segoe UI', system-ui, sans-serif; }
+
+.nav { position:fixed; top:0; left:0; right:0; z-index:100; background:#16213e; border-bottom:1px solid #333; display:flex; align-items:center; padding:0 24px; height:56px; gap:24px; }
+.nav h1 { font-size:18px; color:#4fc3f7; white-space:nowrap; }
+.nav-links { display:flex; gap:4px; }
+.nav-links a { color:#888; text-decoration:none; padding:6px 14px; border-radius:6px; font-size:13px; transition:all .2s; }
+.nav-links a:hover { color:#4fc3f7; background:rgba(79,195,247,.08); }
+.nav-links a.active { color:#4fc3f7; background:rgba(79,195,247,.15); }
+
+#app { display: flex; margin-top: 56px; height: calc(100vh - 56px); }
+
+#sidebar {
+    width: 340px; min-width: 340px; background: #16213e;
+    overflow-y: auto; border-right: 1px solid #333;
+    display: flex; flex-direction: column;
+}
+
+.sidebar-header {
+    padding: 20px 16px 12px; border-bottom: 1px solid #333;
+    position: sticky; top: 0; background: #16213e; z-index: 10;
+}
+.sidebar-header h1 { font-size: 20px; color: #4fc3f7; margin-bottom: 4px; }
+.sidebar-header p { font-size: 12px; color: #888; }
+
+#search {
+    width: 100%; padding: 8px 12px; background: #1a1a2e; border: 1px solid #333;
+    border-radius: 6px; color: #eee; font-size: 13px; margin-top: 10px;
+}
+#search:focus { outline: none; border-color: #4fc3f7; }
+
+.filters {
+    display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap;
+}
+.filter-btn {
+    padding: 4px 10px; border-radius: 12px; font-size: 11px; cursor: pointer;
+    border: 1px solid #444; background: transparent; color: #aaa; transition: all 0.2s;
+}
+.filter-btn:hover { border-color: #4fc3f7; color: #4fc3f7; }
+.filter-btn.active { background: #4fc3f7; color: #1a1a2e; border-color: #4fc3f7; }
+
+.region-filters {
+    display: flex; gap: 5px; margin-top: 6px; flex-wrap: wrap;
+}
+.region-btn {
+    padding: 3px 8px; border-radius: 10px; font-size: 10px; cursor: pointer;
+    border: 1px solid #444; background: transparent; color: #aaa; transition: all 0.2s;
+}
+.region-btn:hover { border-color: #4fc3f7; color: #4fc3f7; }
+.region-btn.active { color: #fff; font-weight: 600; }
+.region-btn[data-region="all"].active { border-color: #4fc3f7; background: rgba(79,195,247,0.2); color: #4fc3f7; }
+.region-btn[data-region="USA"].active { border-color: #4fc3f7; background: rgba(59,130,246,0.2); color: #4fc3f7; }
+.region-btn[data-region="CANADA"].active { border-color: #b0c4de; background: rgba(200,220,255,0.12); color: #b0c4de; }
+.region-btn[data-region="EU"].active { border-color: #5c6bc0; background: rgba(92,107,192,0.2); color: #7986cb; }
+.region-btn[data-region="AS"].active { border-color: #ffa726; background: rgba(255,167,38,0.15); color: #ffa726; }
+.region-btn[data-region="AF"].active { border-color: #a1887f; background: rgba(161,136,127,0.2); color: #bcaaa4; }
+.region-btn[data-region="SA"].active { border-color: #66bb6a; background: rgba(102,187,106,0.15); color: #66bb6a; }
+.region-btn[data-region="SW"].active { border-color: #00bcd4; background: rgba(0,188,212,0.15); color: #00bcd4; }
+
+.map-list { flex: 1; overflow-y: auto; padding: 8px; }
+
+.map-card {
+    padding: 12px; border-radius: 8px; margin-bottom: 6px;
+    cursor: pointer; transition: all 0.2s; border: 1px solid transparent;
+}
+.map-card:hover { background: rgba(79,195,247,0.08); border-color: #4fc3f7; }
+.map-card.active { background: rgba(79,195,247,0.15); border-color: #4fc3f7; }
+
+.map-card .card-header { display: flex; justify-content: space-between; align-items: center; }
+.map-card .card-name { font-size: 14px; font-weight: 600; color: #4fc3f7; }
+.map-card .card-region { font-size: 11px; color: #888; margin-top: 2px; }
+
+.map-card .card-stats {
+    display: flex; gap: 12px; margin-top: 8px; font-size: 11px; color: #aaa;
+}
+.map-card .stat { display: flex; align-items: center; gap: 3px; }
+
+.badge {
+    display: inline-block; padding: 1px 6px; border-radius: 8px;
+    font-size: 10px; font-weight: 600;
+}
+.badge-ok { background: rgba(0,200,100,0.2); color: #00cc66; }
+.badge-partial { background: rgba(255,165,0,0.2); color: #ffa500; }
+.badge-empty { background: rgba(255,50,50,0.2); color: #ff5555; }
+
+.no-map-card { opacity: 0.5; cursor: default; }
+.no-map-card:hover { background: transparent; border-color: transparent; }
+
+#content {
+    flex: 1; display: flex; flex-direction: column; position: relative;
+}
+
+#welcome {
+    flex: 1; display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 12px; padding: 40px;
+}
+#welcome h2 { font-size: 22px; color: #4fc3f7; }
+#welcome p { font-size: 14px; color: #888; max-width: 400px; text-align: center; line-height: 1.6; }
+
+/* ===== MAP VIEW (embedded canvas) ===== */
+#map-view {
+    display: none; flex: 1; position: relative; overflow: hidden;
+}
+#map-view.active { display: flex; }
+
+#map-sidebar {
+    width: 300px; min-width: 300px; background: #16213e; padding: 16px;
+    overflow-y: auto; border-right: 1px solid #333; flex-shrink: 0;
+}
+#map-sidebar h1 { font-size: 18px; margin-bottom: 4px; color: #4fc3f7; }
+#map-sidebar h2 { font-size: 14px; color: #aaa; margin-bottom: 12px; font-weight: normal; }
+
+.legend { margin-bottom: 16px; }
+.legend h3 { font-size: 13px; color: #4fc3f7; margin-bottom: 6px; }
+.legend-item {
+    display: flex; align-items: center; gap: 8px; padding: 3px 0;
+    font-size: 12px; cursor: pointer; user-select: none;
+}
+.legend-item input { accent-color: #4fc3f7; }
+.legend-color { width: 14px; height: 14px; border-radius: 3px; flex-shrink: 0; }
+.legend-count { color: #888; margin-left: auto; }
+
+.fish-list { margin-bottom: 16px; }
+.fish-list h3 { font-size: 13px; color: #4fc3f7; margin-bottom: 6px; }
+.fish-item {
+    font-size: 11px; padding: 3px 0; display: flex; justify-content: space-between;
+    border-bottom: 1px solid #1a1a2e;
+}
+.fish-unique { color: #ffd700; }
+.fish-trophy { color: #c0c0c0; }
+.fish-ranks { color: #888; }
+
+#coord-search {
+    margin-top: 12px; padding: 8px; background: #1a1a2e; border-radius: 4px;
+    font-size: 11px;
+}
+#coord-search h3 { font-size: 13px; color: #ff9800; margin-bottom: 6px; }
+#coord-search .cs-row {
+    display: flex; gap: 4px; margin-bottom: 4px; align-items: center;
+}
+#coord-search input[type="number"] {
+    width: 70px; padding: 3px 6px; background: #0d1b2a; border: 1px solid #333;
+    border-radius: 3px; color: #eee; font-size: 12px; font-family: monospace;
+    text-align: center;
+}
+#coord-search input[type="number"]:focus { outline: none; border-color: #ff9800; }
+#coord-search button {
+    padding: 3px 10px; background: #ff9800; color: #1a1a2e; border: none;
+    border-radius: 3px; cursor: pointer; font-size: 11px; font-weight: bold;
+}
+#coord-search button:hover { background: #ffb74d; }
+#coord-search .cs-clear {
+    background: #555; color: #eee; font-weight: normal; margin-left: 2px;
+}
+#coord-search .cs-clear:hover { background: #777; }
+#coord-search .cs-hint { color: #888; font-size: 10px; margin-top: 4px; }
+#pin-list { margin-top: 6px; max-height: 120px; overflow-y: auto; }
+#pin-list .pin-item {
+    display: flex; align-items: center; gap: 4px; padding: 2px 0;
+    cursor: pointer; font-size: 11px; font-family: monospace;
+}
+#pin-list .pin-item:hover { color: #ff9800; }
+#pin-list .pin-dot {
+    width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
+}
+#pin-list .pin-del {
+    margin-left: auto; color: #c00; cursor: pointer; font-size: 10px;
+}
+
+.density-info {
+    margin-top: 12px; padding: 8px; background: #1a1a2e; border-radius: 4px;
+    font-size: 11px;
+}
+.density-info h3 { font-size: 13px; color: #ffd700; margin-bottom: 4px; }
+
+.back-btn {
+    display: block; margin-bottom: 12px; padding: 6px 12px;
+    background: rgba(79,195,247,0.1); border: 1px solid #4fc3f7; color: #4fc3f7;
+    border-radius: 4px; cursor: pointer; font-size: 12px; width: 100%;
+}
+.back-btn:hover { background: #4fc3f7; color: #1a1a2e; }
+
+#canvas-wrap { flex: 1; position: relative; overflow: hidden; }
+canvas { display: block; cursor: grab; }
+canvas:active { cursor: grabbing; }
+
+#coords {
+    position: absolute; bottom: 8px; right: 8px; background: rgba(22,33,62,0.9);
+    border: 1px solid #333; border-radius: 4px; padding: 4px 8px; font-size: 11px;
+    color: #4fc3f7; font-family: monospace;
+}
+#controls {
+    position: absolute; top: 8px; right: 8px; display: flex; gap: 4px;
+}
+#controls button {
+    background: rgba(22,33,62,0.9); border: 1px solid #333; color: #eee;
+    border-radius: 4px; padding: 4px 10px; cursor: pointer; font-size: 12px;
+}
+#controls button:hover { background: #4fc3f7; color: #1a1a2e; }
+
+#search-box {
+    width: 100%; padding: 6px 10px; background: #1a1a2e; border: 1px solid #333;
+    border-radius: 4px; color: #eee; font-size: 12px; margin-bottom: 8px;
+}
+#search-box:focus { outline: none; border-color: #4fc3f7; }
+
+#tooltip {
+    position: fixed; background: rgba(22,33,62,0.95); border: 1px solid #4fc3f7;
+    border-radius: 6px; padding: 8px 12px; font-size: 12px; pointer-events: none;
+    display: none; z-index: 1000; max-width: 300px;
+}
+#tooltip .tt-name { color: #4fc3f7; font-weight: bold; margin-bottom: 4px; }
+#tooltip .tt-type { font-size: 11px; color: #aaa; }
+#tooltip .tt-pos { font-size: 11px; color: #888; }
+#tooltip .tt-size { font-size: 11px; color: #888; }
+
+.stats-bar {
+    padding: 12px 16px; border-top: 1px solid #333; background: #16213e;
+    font-size: 11px; color: #666; display: flex; gap: 16px;
+}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <h1>🎣 Fishing Planet</h1>
+  <div class="nav-links">
+    <a href="index.html">🏠 主页</a>
+    <a href="maps.html" class="active">🗺️ 地图集</a>
+    <a href="baitdb.html">饵料数据库</a>
+    <a href="recommender.html">饵料推荐器</a>
+    <a href="tackle.html">物品数据库</a>
+  </div>
+</nav>
+<div id="app">
+<div id="sidebar">
+    <div class="sidebar-header">
+        <h1>🗺️ 热点地图集</h1>
+        <p>27 水域 | 交互式热点地图</p>
+        <input type="text" id="search" placeholder="搜索水域名称...">
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">全部</button>
+            <button class="filter-btn" data-filter="ok">完整地图</button>
+            <button class="filter-btn" data-filter="partial">仅热点</button>
+            <button class="filter-btn" data-filter="has-shore">有岸线</button>
+            <button class="filter-btn" data-filter="has-tp">有传送点</button>
+        </div>
+        <div class="region-filters">
+            <button class="region-btn active" data-region="all">🌍 全部</button>
+            <button class="region-btn" data-region="USA">🇺🇸 美国</button>
+            <button class="region-btn" data-region="CANADA">🇨🇦 加拿大</button>
+            <button class="region-btn" data-region="EU">🇪🇺 欧洲</button>
+            <button class="region-btn" data-region="AS">🇲🇳 亚洲</button>
+            <button class="region-btn" data-region="AF">🇨🇩 非洲</button>
+            <button class="region-btn" data-region="SA">🇧🇷 南美</button>
+            <button class="region-btn" data-region="SW">🌊 海水</button>
+        </div>
+    </div>
+    <div class="map-list" id="map-list"></div>
+    <div class="stats-bar" id="stats-bar"></div>
+</div>
+<div id="content">
+    <div id="welcome">
+        <h2>🗺️ 热点地图集</h2>
+        <p>从左侧列表选择水域，在此处查看交互式热点地图。<br>支持搜索、按地区和状态筛选。</p>
+    </div>
+    <div id="map-view">
+        <div id="map-sidebar">
+            <button class="back-btn" onclick="closeMap()">← 返回地图列表</button>
+            <h1 id="map-title">加载中...</h1>
+            <h2 id="map-subtitle"></h2>
+            <input type="text" id="search-box" placeholder="搜索区域名称...">
+            <div class="legend" id="legend"></div>
+            <div class="fish-list" id="fish-list"></div>
+            <div id="coord-search">
+                <h3>坐标跳转</h3>
+                <div class="cs-row">X <input type="number" id="goto-x" placeholder="0"> Z <input type="number" id="goto-z" placeholder="0"><button onclick="gotoCoord()">跳转</button><button class="cs-clear" onclick="clearPins()">清除</button></div>
+                <div class="cs-hint">输入游戏坐标，跳转并标记位置</div>
+                <div id="pin-list"></div>
+            </div>
+            <div class="density-info">
+                <h3>操作说明</h3>
+                <div>🖱 滚轮缩放 | 拖拽平移</div>
+                <div>↻↺ 按钮旋转地图 | 与游戏对齐</div>
+                <div>📍 悬停查看详情 | 🔍 搜索定位</div>
+                <div>☑️ 勾选/取消图层显示</div>
+            </div>
+        </div>
+        <div id="canvas-wrap">
+            <canvas id="map"></canvas>
+            <div id="coords">X: 0 Z: 0</div>
+            <div id="controls">
+                <button onclick="zoomIn()">+</button>
+                <button onclick="zoomOut()">-</button>
+                <button onclick="rotateMap(-45)">↻ 45°</button>
+                <button onclick="rotateMap(45)">↺ 45°</button>
+                <button onclick="resetView()">重置</button>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+<div id="tooltip">
+    <div class="tt-name"></div>
+    <div class="tt-type"></div>
+    <div class="tt-pos"></div>
+    <div class="tt-size"></div>
+</div>
+
+<script src="data/maps_meta.js"></script>
+<script src="data/fish_en_cn.js"></script>
+<script src="maps/map.js"></script>
+<script>
+var MAPS = MAPS_META;
+var currentMap = null;
+var currentFilter = 'all';
+var currentRegion = 'all';
+var searchTerm = '';
+
+var mapList = document.getElementById('map-list');
+var welcome = document.getElementById('welcome');
+var mapView = document.getElementById('map-view');
+
+function getRegion(id) {
+    if (id.startsWith('USA_')) return 'USA';
+    if (id.startsWith('CANADA_')) return 'CANADA';
+    if (id.startsWith('EU_')) return 'EU';
+    if (id.startsWith('AS_')) return 'AS';
+    if (id.startsWith('AF_')) return 'AF';
+    if (id.startsWith('SA_')) return 'SA';
+    if (id.startsWith('SW_')) return 'SW';
+    return 'other';
+}
+
+function getStatus(m) {
+    if (!m.has_map) return 'empty';
+    if (m.shore > 0) return 'ok';
+    return 'partial';
+}
+
+function matchesFilter(m) {
+    if (currentFilter === 'all') return true;
+    var s = getStatus(m);
+    if (currentFilter === 'ok') return s === 'ok';
+    if (currentFilter === 'partial') return s === 'partial';
+    if (currentFilter === 'has-shore') return m.shore > 0;
+    if (currentFilter === 'has-tp') return m.teleports > 0;
+    return true;
+}
+
+function matchesRegion(m) {
+    if (currentRegion === 'all') return true;
+    return getRegion(m.id) === currentRegion;
+}
+
+function matchesSearch(m) {
+    if (!searchTerm) return true;
+    var q = searchTerm.toLowerCase();
+    return m.id.toLowerCase().includes(q) ||
+           m.name_en.toLowerCase().includes(q) ||
+           m.name_cn.includes(q);
+}
+
+function renderList() {
+    var filtered = MAPS.filter(function(m) { return matchesFilter(m) && matchesRegion(m) && matchesSearch(m); });
+    mapList.innerHTML = '';
+
+    var ok = filtered.filter(function(m) { return getStatus(m) === 'ok'; });
+    var partial = filtered.filter(function(m) { return getStatus(m) === 'partial'; });
+    var empty = filtered.filter(function(m) { return getStatus(m) === 'empty'; });
+
+    var order = ok.concat(partial).concat(empty);
+    for (var i = 0; i < order.length; i++) {
+        var m = order[i];
+        var s = getStatus(m);
+        var card = document.createElement('div');
+        card.className = 'map-card' + (s === 'empty' ? ' no-map-card' : '') + (currentMap === m.id ? ' active' : '');
+        if (s !== 'empty') {
+            card.dataset.mapId = m.id;
+            card.addEventListener('click', (function(mapData) {
+                return function() { openMap(mapData); };
+            })(m));
+        }
+
+        var badgeClass = s === 'ok' ? 'badge-ok' : s === 'partial' ? 'badge-partial' : 'badge-empty';
+        var badgeText = s === 'ok' ? '完整' : s === 'partial' ? '仅热点' : '无数据';
+
+        card.innerHTML =
+            '<div class="card-header">' +
+                '<div>' +
+                    '<div class="card-name">' + m.name_cn + '</div>' +
+                    '<div class="card-region">' + m.name_en + '</div>' +
+                '</div>' +
+                '<span class="badge ' + badgeClass + '">' + badgeText + '</span>' +
+            '</div>' +
+            '<div class="card-stats">' +
+                (m.shore > 0 ? '<span class="stat">🌊 ' + m.shore + '</span>' : '') +
+                (m.fish_zones > 0 ? '<span class="stat">🎣 ' + m.fish_zones + '</span>' : '') +
+                (m.teleports > 0 ? '<span class="stat">📍 ' + m.teleports + '</span>' : '') +
+                (m.fish_species > 0 ? '<span class="stat">🐟 ' + m.fish_species + '</span>' : '') +
+                (m.unique_species > 0 ? '<span class="stat">⭐ ' + m.unique_species + '</span>' : '') +
+            '</div>';
+
+        mapList.appendChild(card);
+    }
+
+    var statsBar = document.getElementById('stats-bar');
+    statsBar.textContent = '显示 ' + order.length + ' / ' + MAPS.length + ' 个水域 | 完整 ' + ok.length + ' | 仅热点 ' + partial.length + ' | 无数据 ' + empty.length;
+}
+
+function openMap(m) {
+    currentMap = m.id;
+    welcome.style.display = 'none';
+    mapView.classList.add('active');
+    renderList();
+    loadMap(m.id);
+}
+
+function closeMap() {
+    currentMap = null;
+    welcome.style.display = 'flex';
+    mapView.classList.remove('active');
+    MAP_DATA = null;
+    renderList();
+}
+
+document.getElementById('search').addEventListener('input', function(e) {
+    searchTerm = e.target.value;
+    renderList();
+});
+
+document.querySelectorAll('.filter-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+        document.querySelectorAll('.filter-btn').forEach(function(b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        currentFilter = btn.dataset.filter;
+        renderList();
+    });
+});
+
+document.querySelectorAll('.region-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+        document.querySelectorAll('.region-btn').forEach(function(b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        currentRegion = btn.dataset.region;
+        renderList();
+    });
+});
+
+renderList();
+</script>
+</body>
+</html>

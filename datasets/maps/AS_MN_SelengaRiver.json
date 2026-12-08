@@ -1,0 +1,550 @@
+{
+ "pond_name": "Selenga River",
+ "pond_name_cn": "色楞格河 蒙古",
+ "zones": [
+  {
+   "name": "ArcGrayling_FishJumping_Attr (1)",
+   "x": -404.8,
+   "z": -469.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 1
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (2)",
+   "x": -391.5,
+   "z": -413.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 2
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (3)",
+   "x": -361.0,
+   "z": -381.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 3
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (4)",
+   "x": -434.2,
+   "z": -175.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 4
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (5)",
+   "x": -238.3,
+   "z": -128.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 5
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (6)",
+   "x": -201.7,
+   "z": -124.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 6
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (7)",
+   "x": -220.4,
+   "z": -146.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 7
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (8)",
+   "x": -200.4,
+   "z": -186.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 8
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (9)",
+   "x": -88.8,
+   "z": 4.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 9
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (10)",
+   "x": -45.2,
+   "z": -20.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 10
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (11)",
+   "x": 1.0,
+   "z": -54.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 11
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (12)",
+   "x": -0.7,
+   "z": 30.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 12
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (13)",
+   "x": 165.9,
+   "z": 92.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 13
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (14)",
+   "x": 218.4,
+   "z": 169.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 14
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (15)",
+   "x": 265.1,
+   "z": 287.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 15
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (16)",
+   "x": 356.7,
+   "z": 363.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 16
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (17)",
+   "x": 327.7,
+   "z": 404.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 17
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (18)",
+   "x": 348.0,
+   "z": 421.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 18
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (19)",
+   "x": 419.8,
+   "z": 414.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 19
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (20)",
+   "x": 284.2,
+   "z": 139.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 20
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (21)",
+   "x": 317.9,
+   "z": 142.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 21
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (22)",
+   "x": 411.3,
+   "z": 100.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 22
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (23)",
+   "x": -172.0,
+   "z": -226.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 23
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (24)",
+   "x": -177.3,
+   "z": -260.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 24
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (25)",
+   "x": -200.1,
+   "z": -278.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 25
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (26)",
+   "x": -289.4,
+   "z": -272.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 26
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (27)",
+   "x": 85.3,
+   "z": -164.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 27
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (28)",
+   "x": -36.4,
+   "z": -223.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 28
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (29)",
+   "x": -107.2,
+   "z": -343.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 29
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (30)",
+   "x": -198.9,
+   "z": -373.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 30
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (31)",
+   "x": -214.1,
+   "z": -401.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 31
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (32)",
+   "x": -126.4,
+   "z": -348.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 32
+  },
+  {
+   "name": "ArcGrayling_FishJumping_Attr (33)",
+   "x": -207.0,
+   "z": -140.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_ArcGrayling",
+   "color": "#ccffcc",
+   "label": "北极茴鱼活跃区",
+   "serverId": 33
+  }
+ ],
+ "fish": [
+  {
+   "name": "Amur Bitterling",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Arctic Grayling",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Baikal Omul",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Burbot",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Common Dace",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Common Minnow",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Common Roach",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "European Perch",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Humpback Whitefish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Ide",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Lenok",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Northern Pike",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Siberian Taimen",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  }
+ ],
+ "typeOrder": [
+  "sp_ArcGrayling",
+  "fishing_zone",
+  "teleport_point"
+ ],
+ "teleportPoints": [
+  {
+   "name": "Loc_1",
+   "x": -305.0,
+   "z": -323.0
+  },
+  {
+   "name": "Loc_2",
+   "x": -260.0,
+   "z": -105.0
+  },
+  {
+   "name": "Loc_3",
+   "x": 201.7,
+   "z": 193.3
+  },
+  {
+   "name": "Loc_4",
+   "x": 57.4,
+   "z": 33.0
+  },
+  {
+   "name": "dock",
+   "x": 51.2,
+   "z": 39.5
+  }
+ ],
+ "waterThreshold": 0.3,
+ "terrainGridRes": 1024,
+ "terrainOrigin": [
+  -500,
+  -500
+ ],
+ "terrainSize": 1000,
+ "landingSpots": [],
+ "fishingZones": [
+  {
+   "name": "zone 1",
+   "x": -308.52,
+   "z": 113.85,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 5",
+   "x": -291.33,
+   "z": 158.2,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 4",
+   "x": -308.51,
+   "z": 161.13,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 2",
+   "x": -313.85,
+   "z": 107.79,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 3",
+   "x": -313.94,
+   "z": 127.92,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "exitZones": [],
+ "zoneSource": "runtime_registry_v1"
+}

@@ -1,0 +1,974 @@
+{
+ "pond_name": "Lesni Vila Pond",
+ "pond_name_cn": "莱斯尼维拉池塘 捷克",
+ "zones": [
+  {
+   "name": "GrassPike_Jumping",
+   "x": 65.8,
+   "z": 9.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 1
+  },
+  {
+   "name": "GrassPike_Jumping (16)",
+   "x": 81.8,
+   "z": -4.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 2
+  },
+  {
+   "name": "GrassPike_Jumping (11)",
+   "x": 57.4,
+   "z": 18.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 3
+  },
+  {
+   "name": "GrassPike_Jumping (12)",
+   "x": 79.4,
+   "z": 39.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 4
+  },
+  {
+   "name": "GrassPike_Jumping (1)",
+   "x": 68.9,
+   "z": -9.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 5
+  },
+  {
+   "name": "GrassPike_Jumping (2)",
+   "x": 77.0,
+   "z": 22.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 6
+  },
+  {
+   "name": "GrassPike_Jumping (3)",
+   "x": 120.5,
+   "z": 85.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 7
+  },
+  {
+   "name": "GrassPike_Jumping (4)",
+   "x": -62.2,
+   "z": -47.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 8
+  },
+  {
+   "name": "GrassPike_Jumping (5)",
+   "x": -63.3,
+   "z": -67.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 9
+  },
+  {
+   "name": "GrassPike_Jumping (6)",
+   "x": -67.1,
+   "z": -55.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 10
+  },
+  {
+   "name": "GrassPike_Jumping (7)",
+   "x": -72.3,
+   "z": -64.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 11
+  },
+  {
+   "name": "GrassPike_Jumping (8)",
+   "x": 101.3,
+   "z": 65.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 12
+  },
+  {
+   "name": "GrassPike_Jumping (9)",
+   "x": 114.0,
+   "z": 83.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 13
+  },
+  {
+   "name": "GrassPike_Jumping (10)",
+   "x": 46.4,
+   "z": -29.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 14
+  },
+  {
+   "name": "GrassPike_Jumping (13)",
+   "x": 24.5,
+   "z": -23.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 15
+  },
+  {
+   "name": "GrassPike_Jumping (14)",
+   "x": 0.7,
+   "z": -21.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 16
+  },
+  {
+   "name": "GrassPike_Jumping (15)",
+   "x": 24.4,
+   "z": -3.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 17
+  },
+  {
+   "name": "GrassPike_Jumping (17)",
+   "x": 109.5,
+   "z": 25.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 18
+  },
+  {
+   "name": "GrassPike_Jumping (18)",
+   "x": 13.8,
+   "z": -52.9,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 19
+  },
+  {
+   "name": "GrassPike_Jumping (19)",
+   "x": -6.3,
+   "z": -58.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 20
+  },
+  {
+   "name": "GrassPike_Jumping (20)",
+   "x": -8.3,
+   "z": -73.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 21
+  },
+  {
+   "name": "GrassPike_Jumping (21)",
+   "x": -28.6,
+   "z": -76.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_GrassPike",
+   "color": "#aa6600",
+   "label": "带纹狗鱼活跃区",
+   "serverId": 22
+  },
+  {
+   "name": "FAZ_Jump_Shad_Perch",
+   "x": -64.5,
+   "z": -51.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 30
+  },
+  {
+   "name": "FAZ_Jump_Shad_Perch (1)",
+   "x": -54.2,
+   "z": -70.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 31
+  },
+  {
+   "name": "FAZ_Jump_Shad_Perch (2)",
+   "x": 84.0,
+   "z": -5.0,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 32
+  },
+  {
+   "name": "FAZ_Jump_Shad_Perch (3)",
+   "x": 81.6,
+   "z": 29.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 33
+  },
+  {
+   "name": "FAZ_Jump_Shad_Perch (4)",
+   "x": 101.2,
+   "z": 66.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 34
+  },
+  {
+   "name": "FAZ_Jump_Shad_Perch (5)",
+   "x": 116.3,
+   "z": 83.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 35
+  },
+  {
+   "name": "FAZ_Jump_Shad_Perch (6)",
+   "x": 110.7,
+   "z": 26.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 36
+  },
+  {
+   "name": "FAZ_Jump_Shad_Perch (7)",
+   "x": 59.9,
+   "z": 3.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 37
+  },
+  {
+   "name": "FAZ_Jump_Shad_Perch (8)",
+   "x": -4.7,
+   "z": -41.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 38
+  },
+  {
+   "name": "FAZ_Jump_Shad_Perch (9)",
+   "x": -12.7,
+   "z": -74.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 39
+  },
+  {
+   "name": "FAZ_Jump_Shad_Perch (10)",
+   "x": -50.8,
+   "z": -41.1,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 40
+  },
+  {
+   "name": "FAZ_Jump_Shad_Perch (11)",
+   "x": -3.4,
+   "z": -23.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 41
+  },
+  {
+   "name": "FAZ_Jump_Shad_Perch (12)",
+   "x": 22.3,
+   "z": -11.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 42
+  },
+  {
+   "name": "FAZ_Jump_Shad_Perch (13)",
+   "x": 118.2,
+   "z": 61.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "sp_Shad",
+   "color": "#00ff88",
+   "label": "鲱鱼活跃区",
+   "serverId": 43
+  }
+ ],
+ "fish": [
+  {
+   "name": "Common Carp",
+   "ranks": [
+    "Young"
+   ]
+  },
+  {
+   "name": "Common Roach",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "European Perch",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "European Weatherfish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Mirror Carp",
+   "ranks": [
+    "Young"
+   ]
+  },
+  {
+   "name": "Northern Pike",
+   "ranks": [
+    "Young",
+    "Common"
+   ]
+  },
+  {
+   "name": "Silver Bream",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Tench",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Ide",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Crucian Carp",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Common Bleak",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Common Rudd",
+   "ranks": [
+    "Common",
+    "Trophy"
+   ]
+  },
+  {
+   "name": "Gudgeon",
+   "ranks": [
+    "Common"
+   ]
+  },
+  {
+   "name": "Round Goby",
+   "ranks": [
+    "Common"
+   ]
+  }
+ ],
+ "typeOrder": [
+  "sp_GrassPike",
+  "sp_Shad",
+  "landing_spot",
+  "fishing_zone",
+  "teleport_point"
+ ],
+ "teleportPoints": [
+  {
+   "name": "Loc1LesniVila_RybDomov",
+   "x": 33.5,
+   "z": -88.1
+  },
+  {
+   "name": "Loc2LesniVila_Gazebo",
+   "x": 103.2,
+   "z": -33.2
+  },
+  {
+   "name": "Loc3LesniVila_OtherSide",
+   "x": 60.5,
+   "z": 45.9
+  },
+  {
+   "name": "Location2",
+   "x": 86.0,
+   "z": 52.2
+  },
+  {
+   "name": "Location1",
+   "x": 64.6,
+   "z": -5.7
+  }
+ ],
+ "waterThreshold": 0.5,
+ "terrainGridRes": 1024,
+ "terrainOrigin": [
+  -350,
+  -350
+ ],
+ "terrainSize": 700,
+ "landingSpots": [
+  {
+   "name": "Landing Spot",
+   "x": -65.43,
+   "z": -136.58
+  },
+  {
+   "name": "Landing Spot",
+   "x": -69.39,
+   "z": -135.49
+  },
+  {
+   "name": "Landing Spot",
+   "x": -73.42,
+   "z": -136.58
+  },
+  {
+   "name": "Landing Spot",
+   "x": -69.39,
+   "z": -136.28
+  },
+  {
+   "name": "Landing Spot",
+   "x": -68.62,
+   "z": -134.58
+  },
+  {
+   "name": "Landing Spot",
+   "x": -70.85,
+   "z": -135.55
+  },
+  {
+   "name": "Landing Spot",
+   "x": -70.07,
+   "z": -136.58
+  },
+  {
+   "name": "Landing Spot",
+   "x": -71.06,
+   "z": -134.37
+  },
+  {
+   "name": "Landing Spot",
+   "x": -70.06,
+   "z": -135.5
+  },
+  {
+   "name": "Landing Spot",
+   "x": -71.04,
+   "z": -136.37
+  },
+  {
+   "name": "Landing Spot",
+   "x": -66.63,
+   "z": -136.58
+  },
+  {
+   "name": "Landing Spot",
+   "x": -70.35,
+   "z": -134.37
+  },
+  {
+   "name": "Landing Spot",
+   "x": -72.21,
+   "z": -136.58
+  },
+  {
+   "name": "Landing Spot",
+   "x": -69.39,
+   "z": -134.37
+  },
+  {
+   "name": "Landing Spot",
+   "x": -63.8,
+   "z": -137.12
+  },
+  {
+   "name": "Landing Spot",
+   "x": -68.62,
+   "z": -135.56
+  }
+ ],
+ "fishingZones": [
+  {
+   "name": "zone 7",
+   "x": -47.68,
+   "z": -83.09,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 35",
+   "x": 134.85,
+   "z": 63.85,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 3",
+   "x": 5.63,
+   "z": -85.65,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 14",
+   "x": -52.82,
+   "z": -26.05,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 42",
+   "x": 111.22,
+   "z": -10.13,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 5",
+   "x": -22.75,
+   "z": -87.76,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 12",
+   "x": -66.64,
+   "z": -34.63,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 9",
+   "x": -70.4,
+   "z": -77.17,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 4",
+   "x": -7.34,
+   "z": -88.0,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 16",
+   "x": -30.45,
+   "z": -17.82,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 38",
+   "x": 126.16,
+   "z": 37.47,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 23",
+   "x": 62.82,
+   "z": 43.01,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 41",
+   "x": 114.39,
+   "z": -3.12,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 49",
+   "x": 48.48,
+   "z": -71.0,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 32",
+   "x": 144.14,
+   "z": 99.43,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 30",
+   "x": 128.31,
+   "z": 102.32,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 21",
+   "x": 40.92,
+   "z": 23.84,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 22",
+   "x": 48.93,
+   "z": 31.34,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 1",
+   "x": 19.14,
+   "z": -83.07,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 26",
+   "x": 92.11,
+   "z": 73.88,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 10",
+   "x": -81.01,
+   "z": -59.12,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 45",
+   "x": 86.32,
+   "z": -47.55,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 40",
+   "x": 117.18,
+   "z": 4.28,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 8",
+   "x": -59.14,
+   "z": -80.61,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 33",
+   "x": 141.33,
+   "z": 90.86,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 18",
+   "x": -3.46,
+   "z": -5.55,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 11",
+   "x": -75.19,
+   "z": -45.24,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 27",
+   "x": 100.59,
+   "z": 82.76,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 43",
+   "x": 107.7,
+   "z": -16.38,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 2",
+   "x": 12.09,
+   "z": -84.57,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 36",
+   "x": 131.56,
+   "z": 56.01,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 6",
+   "x": -33.73,
+   "z": -85.93,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 15",
+   "x": -36.69,
+   "z": -21.19,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 17",
+   "x": -11.25,
+   "z": -8.61,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 28",
+   "x": 108.55,
+   "z": 90.09,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 24",
+   "x": 71.82,
+   "z": 53.49,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 29",
+   "x": 115.41,
+   "z": 95.58,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 39",
+   "x": 121.69,
+   "z": 20.65,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 44",
+   "x": 100.78,
+   "z": -29.49,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 48",
+   "x": 58.43,
+   "z": -65.78,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 37",
+   "x": 128.36,
+   "z": 45.99,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 20",
+   "x": 35.98,
+   "z": 19.13,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 31",
+   "x": 133.98,
+   "z": 105.56,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 19",
+   "x": 19.74,
+   "z": 6.98,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 46",
+   "x": 79.29,
+   "z": -53.37,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 47",
+   "x": 69.47,
+   "z": -59.7,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 50",
+   "x": 38.5,
+   "z": -75.7,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 34",
+   "x": 138.49,
+   "z": 75.13,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 25",
+   "x": 76.75,
+   "z": 58.13,
+   "w": 1.0,
+   "h": 1.0
+  },
+  {
+   "name": "zone 13",
+   "x": -59.32,
+   "z": -28.29,
+   "w": 1.0,
+   "h": 1.0
+  }
+ ],
+ "exitZones": [],
+ "zoneSource": "runtime_registry_v1"
+}

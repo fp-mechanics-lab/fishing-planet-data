@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fishing Planet - 热点地图</title>
+<link rel="stylesheet" href="map.css">
+</head>
+<body>
+<div id="app">
+<div id="sidebar">
+    <h1 id="map-title">加载中...</h1>
+    <h2 id="map-subtitle"></h2>
+    
+    <input type="text" id="search-box" placeholder="搜索区域名称...">
+
+    <div class="legend" id="legend"></div>
+    
+    <div class="fish-list" id="fish-list"></div>
+
+    <div id="coord-search">
+        <h3>坐标跳转</h3>
+        <div class="cs-row">
+            X <input type="number" id="goto-x" placeholder="0">
+            Z <input type="number" id="goto-z" placeholder="0">
+            <button onclick="gotoCoord()">跳转</button>
+            <button class="cs-clear" onclick="clearPins()">清除</button>
+        </div>
+        <div class="cs-hint">输入游戏坐标，跳转并标记位置</div>
+        <div id="pin-list"></div>
+    </div>
+
+    <div class="density-info">
+        <h3>操作说明</h3>
+        <div>🖱 滚轮缩放 | 拖拽平移</div>
+        <div>↻↺ 按钮旋转地图 | 与游戏对齐</div>
+        <div>📍 悬停查看详情 | 🔍 搜索定位</div>
+        <div>☑️ 勾选/取消图层显示</div>
+    </div>
+</div>
+<div id="canvas-wrap">
+    <canvas id="map"></canvas>
+    <div id="coords">X: 0 Z: 0</div>
+    <div id="controls">
+        <button onclick="window.history.back()">← 返回</button>
+        <button onclick="zoomIn()">+</button>
+        <button onclick="zoomOut()">-</button>
+        <button onclick="rotateMap(-45)">↻ 45°</button>
+        <button onclick="rotateMap(45)">↺ 45°</button>
+        <button onclick="resetView()">重置</button>
+    </div>
+</div>
+</div>
+<div id="tooltip">
+    <div class="tt-name"></div>
+    <div class="tt-type"></div>
+    <div class="tt-pos"></div>
+    <div class="tt-size"></div>
+</div>
+
+<script src="../data/fish_en_cn.js"></script>
+<script src="map.js"></script>
+</body>
+</html>
