@@ -34,6 +34,8 @@
 
 ## 使用
 
+不用 git 也行：点页面右上角绿色 **Code** 按钮 → **Download ZIP**，解压后双击 `index.html`。
+
 ```bash
 git clone https://github.com/fp-mechanics-lab/fishing-planet-data.git
 open fishing-planet-data/index.html
