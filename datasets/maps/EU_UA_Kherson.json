@@ -1812,9 +1812,9 @@
    "z": 89.7,
    "w": 8.0,
    "h": 8.0,
-   "type": "other",
-   "color": "#888",
-   "label": "attr_Asp",
+   "type": "sp_Asp",
+   "color": "#77bbee",
+   "label": "赤梢鱼活跃区",
    "serverId": 706
   },
   {
@@ -2431,10 +2431,10 @@
  "typeOrder": [
   "sp_Pike",
   "sp_Carp",
+  "sp_Asp",
   "active",
   "dist_active",
   "baitfish",
-  "other",
   "teleport_point"
  ],
  "teleportPoints": [
