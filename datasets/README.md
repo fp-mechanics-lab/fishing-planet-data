@@ -8,7 +8,7 @@
 |---|---|---|---|
 | `chum/` | `chum.json`、`chum_items.csv`、`chum_attract_long.csv`、`chum_bite_influence_long.csv`、`chum_tables.csv`、`fish_names.csv` | 75 款窝料；32 款有鱼种分表（去重 24 张）、6 款添加剂有 WeightMod（6 张） | 2026-11-15 |
 | `tackle/` | `tackle.json`、`tackle_items.csv` | 1823 件 / 20 类 | 2026-11 |
-| `bait/` | `attr_profiles.json`、`bait_hook_map.json` | 974 个 profile / 1372 个 variant / 1301 个带 itemId；240 条鱼钩号 | 2026-12 |
+| `bait/` | `attr_profiles.json`、`bait_hook_map.json` | 976 个 profile / 1375 个 variant / 1304 个带 itemId；240 条鱼钩号 | 2026-12 |
 | `lures/` | `lure_physics.json` | 361 条物理条目 / 839 个 ItemId / 244 个物理签名 | 2026-11-18 |
 | `fish/` | `fish_id_map.json`、`fish_names.json`、`fish_en_cn.json`、`fish_real.json` | 875 / 826 / 271 / 390 | 2026-12 |
 | `ponds/` | `maps_meta.json`、`map_fish.json`、`pond_fish.json` | 27 个水域 | 2026-11 |
