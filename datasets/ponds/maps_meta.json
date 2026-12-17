@@ -39,8 +39,8 @@
   "shore": 0,
   "fish_zones": 28,
   "teleports": 5,
-  "fish_species": 9,
-  "unique_species": 0,
+  "fish_species": 14,
+  "unique_species": 2,
   "has_map": true
  },
  {
@@ -83,8 +83,8 @@
   "shore": 0,
   "fish_zones": 15,
   "teleports": 2,
-  "fish_species": 10,
-  "unique_species": 7,
+  "fish_species": 15,
+  "unique_species": 8,
   "has_map": true
  },
  {
@@ -94,8 +94,8 @@
   "shore": 0,
   "fish_zones": 178,
   "teleports": 5,
-  "fish_species": 31,
-  "unique_species": 22,
+  "fish_species": 32,
+  "unique_species": 23,
   "has_map": true
  },
  {
@@ -106,7 +106,7 @@
   "fish_zones": 125,
   "teleports": 7,
   "fish_species": 20,
-  "unique_species": 18,
+  "unique_species": 19,
   "has_map": true
  },
  {
@@ -149,8 +149,8 @@
   "shore": 0,
   "fish_zones": 0,
   "teleports": 4,
-  "fish_species": 0,
-  "unique_species": 0,
+  "fish_species": 28,
+  "unique_species": 26,
   "has_map": false
  },
  {
@@ -160,8 +160,19 @@
   "shore": 0,
   "fish_zones": 5,
   "teleports": 4,
-  "fish_species": 0,
-  "unique_species": 0,
+  "fish_species": 25,
+  "unique_species": 25,
+  "has_map": true
+ },
+ {
+  "id": "SW_AU",
+  "name_en": "Cassowary Coast",
+  "name_cn": "食火鸡海岸 澳大利亚",
+  "shore": 0,
+  "fish_zones": 260,
+  "teleports": 4,
+  "fish_species": 35,
+  "unique_species": 35,
   "has_map": true
  },
  {
@@ -193,8 +204,8 @@
   "shore": 7,
   "fish_zones": 19,
   "teleports": 2,
-  "fish_species": 8,
-  "unique_species": 2,
+  "fish_species": 10,
+  "unique_species": 3,
   "has_map": true
  },
  {
@@ -215,8 +226,8 @@
   "shore": 0,
   "fish_zones": 165,
   "teleports": 6,
-  "fish_species": 17,
-  "unique_species": 12,
+  "fish_species": 18,
+  "unique_species": 13,
   "has_map": true
  },
  {
@@ -248,7 +259,7 @@
   "shore": 0,
   "fish_zones": 38,
   "teleports": 3,
-  "fish_species": 15,
+  "fish_species": 16,
   "unique_species": 2,
   "has_map": true
  },
@@ -292,8 +303,8 @@
   "shore": 0,
   "fish_zones": 28,
   "teleports": 4,
-  "fish_species": 10,
-  "unique_species": 0,
+  "fish_species": 15,
+  "unique_species": 1,
   "has_map": true
  }
 ]

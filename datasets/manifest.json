@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-17",
   "files": [
     "baitdb.html",
     "data/attr_profiles.js",
@@ -31,6 +31,7 @@
     "datasets/maps/SA_BO_BiataRiver.json",
     "datasets/maps/SA_BR_RioNegro.json",
     "datasets/maps/SA_PE_MakuMakuLake.json",
+    "datasets/maps/SW_AU.json",
     "datasets/maps/SW_JP.json",
     "datasets/maps/SW_Maldives.json",
     "datasets/maps/SW_Norway.json",
@@ -65,6 +66,7 @@
     "maps/data/SA_BO_BiataRiver.js",
     "maps/data/SA_BR_RioNegro.js",
     "maps/data/SA_PE_MakuMakuLake.js",
+    "maps/data/SW_AU.js",
     "maps/data/SW_JP.js",
     "maps/data/SW_Maldives.js",
     "maps/data/SW_Norway.js",
@@ -130,6 +132,7 @@
       "SA_BO_BiataRiver.json",
       "SA_BR_RioNegro.json",
       "SA_PE_MakuMakuLake.json",
+      "SW_AU.json",
       "SW_JP.json",
       "SW_Maldives.json",
       "SW_Norway.json",

@@ -9,7 +9,7 @@
 | 页面 | 功能 |
 |---|---|
 | `index.html` | 主页：入口 + 数据总览 |
-| `maps.html` | 热点地图集：27 个水域的交互式地图（高度图水域、鱼区 / 热点、上岸点、传送点、坐标跳转） |
+| `maps.html` | 热点地图集：28 个水域的交互式地图（高度图水域、鱼区 / 热点、上岸点、传送点、坐标跳转） |
 | `tackle.html` | 物品数据库：1823 件装备与窝料，含隐藏属性、鱼种吸引力、浓度曲线 |
 | `baitdb.html` | 饵料数据库：路亚 / 传统饵 / 软饵的隐藏属性与按鱼种的吸引力 |
 | `recommender.html` | 饵料推荐器：按目标鱼种或饵料查吸引力匹配与适用鱼钩 |
@@ -22,13 +22,13 @@
 
 | 数据集 | 内容 |
 |---|---|
-| `chum` | 75 款窝料：鱼种吸引力分表（去重后 30 张表）、时间 / 温度 / 浓度参数、添加剂 WeightMod |
+| `chum` | 75 款窝料：鱼种吸引力分表（去重 24 张）、6 张添加剂 WeightMod 表、时间 / 温度 / 浓度参数 |
 | `tackle` | 1823 件装备：商店属性 + 隐藏属性 |
-| `bait` | 976 个饵料 profile（1375 个 variant）的鱼种吸引力表 + 饵 → 鱼钩号映射 |
+| `bait` | 1060 个饵料 profile（1466 个 variant）的鱼种吸引力表 + 饵 → 鱼钩号映射 |
 | `lures` | 361 条路亚水下物理条目（839 个 ItemId） |
 | `fish` | FishId / 代号 / 英文名 ↔ 中文名，含形态 |
-| `ponds` | 27 个水域的元数据与水域 → 鱼种映射 |
-| `maps` | 27 张地图的区划、传送点、上岸点（不含高度图） |
+| `ponds` | 28 个水域的元数据与水域 → 鱼种映射 |
+| `maps` | 28 张地图的区划、传送点、上岸点（不含高度图） |
 
 物品与鱼种名称是游戏的简体中文本地化文本；跨语言请用 ID 对应。各数据集的核对日期见 `datasets/README.md`。
 
@@ -49,4 +49,4 @@ open fishing-planet-data/index.html
 
 ## English
 
-Unofficial Fishing Planet item data and offline lookup pages. Static HTML/JS, no build step: clone and open `index.html`. Pages: hot-spot maps (27 waters), tackle database (1823 items incl. hidden stats), bait database, bait recommender. Machine-readable datasets (JSON / CSV) with field notes live in `datasets/` — see `datasets/README.md`. Item and fish names are the game's Simplified Chinese localization; use IDs to map them to other languages. Everything in this repository (data and page code) is released under the MIT License. Not affiliated with Fishing Planet LLC.
+Unofficial Fishing Planet item data and offline lookup pages. Static HTML/JS, no build step: clone and open `index.html`. Pages: hot-spot maps (28 waters), tackle database (1823 items incl. hidden stats), bait database, bait recommender. Machine-readable datasets (JSON / CSV) with field notes live in `datasets/` — see `datasets/README.md`. Item and fish names are the game's Simplified Chinese localization; use IDs to map them to other languages. Everything in this repository (data and page code) is released under the MIT License. Not affiliated with Fishing Planet LLC.

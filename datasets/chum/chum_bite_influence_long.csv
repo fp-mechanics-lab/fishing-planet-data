@@ -10,9 +10,9 @@
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2204,NakedCarp,裸鲤,normal,1.3
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2205,NakedCarpT,奖杯裸鲤,trophy,1.3
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2206,NakedCarpU,特殊裸鲤,unique,1.3
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2207,GhostCarp,鲤白化症,normal,1.3
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2208,GhostCarpT,奖杯鲤白化症,trophy,1.3
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2209,GhostCarpU,特殊鲤白化症,unique,1.3
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2207,GhostCarp,幽灵鲤鱼,normal,1.3
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2208,GhostCarpT,奖杯幽灵鲤鱼,trophy,1.3
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2209,GhostCarpU,特殊幽灵鲤鱼,unique,1.3
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2210,GrassCarp,草鱼,normal,1.3
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2211,GrassCarpT,奖杯草鱼,trophy,1.3
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2212,GrassCarpU,特殊草鱼,unique,1.3
@@ -28,9 +28,9 @@
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2401,Bream,欧鳊,normal,1.3
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2402,BreamT,奖杯欧鳊,trophy,1.3
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2403,BreamU,特殊欧鳊,unique,1.3
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2404,SilverBream,银欧鯿,normal,1.3
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2405,SilverBreamT,奖杯银欧鯿,trophy,1.3
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2406,SilverBreamU,特殊银欧鯿,unique,1.3
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2404,SilverBream,粗鳞鳊,normal,1.3
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2405,SilverBreamT,奖杯粗鳞鳊,trophy,1.3
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2406,SilverBreamU,特殊粗鳞鳊,unique,1.3
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2407,BlueBream,上口欧鳊,normal,1.3
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2408,BlueBreamT,奖杯上口欧鳊,trophy,1.3
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2409,BlueBreamU,特殊上口欧鳊,unique,1.3
@@ -73,21 +73,21 @@
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2500,EurChub,欧鲢,normal,1.1
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2501,EurChubT,奖杯欧鲢,trophy,1.1
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2502,EurChubU,特殊欧鲢,unique,1.1
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2503,Asp,赤梢鱼,normal,1.1
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2504,AspT,奖杯赤梢鱼,trophy,1.1
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2505,AspU,特殊赤梢鱼,unique,1.1
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2503,Asp,赤稍雅罗鱼,normal,1.1
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2504,AspT,奖杯赤稍雅罗鱼,trophy,1.1
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2505,AspU,特殊赤稍雅罗鱼,unique,1.1
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2506,Ide,高体雅罗鱼,normal,1.1
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2507,IdeT,奖杯高体雅罗鱼,trophy,1.1
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2508,IdeU,特殊高体雅罗鱼,unique,1.1
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2509,Dace,雅罗鱼,normal,1.1
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2510,DaceT,奖杯雅罗鱼,trophy,1.1
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2511,DaceU,特殊雅罗鱼,unique,1.1
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2700,NSBwnTrout,欧洲褐鳟,normal,1.1
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2701,NSBwnTroutT,奖杯欧洲褐鳟,trophy,1.1
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2702,NSBwnTroutU,特殊欧洲褐鳟,unique,1.1
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2703,CreekBwnTrout,溪褐鳟,normal,1.1
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2704,CreekBwnTroutT,奖杯溪褐鳟,trophy,1.1
-4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2705,CreekBwnTroutU,特殊溪褐鳟,unique,1.1
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2700,NSBwnTrout,欧洲河鳟,normal,1.1
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2701,NSBwnTroutT,奖杯欧洲河鳟,trophy,1.1
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2702,NSBwnTroutU,特殊欧洲河鳟,unique,1.1
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2703,CreekBwnTrout,湖鳟,normal,1.1
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2704,CreekBwnTroutT,奖杯湖鳟,trophy,1.1
+4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2705,CreekBwnTroutU,特殊湖鳟,unique,1.1
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2710,MarbleTrout,斑鳟,normal,1.1
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2711,MarbleTroutT,奖杯斑鳟,trophy,1.1
 4050,喂诱饵粒子 Oilcake-Pea,particle,particle-01,2712,MarbleTroutU,特殊斑鳟,unique,1.1
@@ -146,9 +146,9 @@
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2204,NakedCarp,裸鲤,normal,1.3
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2205,NakedCarpT,奖杯裸鲤,trophy,1.3
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2206,NakedCarpU,特殊裸鲤,unique,1.3
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2207,GhostCarp,鲤白化症,normal,1.3
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2208,GhostCarpT,奖杯鲤白化症,trophy,1.3
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2209,GhostCarpU,特殊鲤白化症,unique,1.3
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2207,GhostCarp,幽灵鲤鱼,normal,1.3
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2208,GhostCarpT,奖杯幽灵鲤鱼,trophy,1.3
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2209,GhostCarpU,特殊幽灵鲤鱼,unique,1.3
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2210,GrassCarp,草鱼,normal,1.3
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2211,GrassCarpT,奖杯草鱼,trophy,1.3
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2212,GrassCarpU,特殊草鱼,unique,1.3
@@ -164,9 +164,9 @@
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2401,Bream,欧鳊,normal,1.3
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2402,BreamT,奖杯欧鳊,trophy,1.3
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2403,BreamU,特殊欧鳊,unique,1.3
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2404,SilverBream,银欧鯿,normal,1.3
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2405,SilverBreamT,奖杯银欧鯿,trophy,1.3
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2406,SilverBreamU,特殊银欧鯿,unique,1.3
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2404,SilverBream,粗鳞鳊,normal,1.3
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2405,SilverBreamT,奖杯粗鳞鳊,trophy,1.3
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2406,SilverBreamU,特殊粗鳞鳊,unique,1.3
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2407,BlueBream,上口欧鳊,normal,1.3
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2408,BlueBreamT,奖杯上口欧鳊,trophy,1.3
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2409,BlueBreamU,特殊上口欧鳊,unique,1.3
@@ -212,21 +212,21 @@
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2500,EurChub,欧鲢,normal,1.1
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2501,EurChubT,奖杯欧鲢,trophy,1.1
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2502,EurChubU,特殊欧鲢,unique,1.1
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2503,Asp,赤梢鱼,normal,1.1
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2504,AspT,奖杯赤梢鱼,trophy,1.1
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2505,AspU,特殊赤梢鱼,unique,1.1
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2503,Asp,赤稍雅罗鱼,normal,1.1
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2504,AspT,奖杯赤稍雅罗鱼,trophy,1.1
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2505,AspU,特殊赤稍雅罗鱼,unique,1.1
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2506,Ide,高体雅罗鱼,normal,1.1
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2507,IdeT,奖杯高体雅罗鱼,trophy,1.1
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2508,IdeU,特殊高体雅罗鱼,unique,1.1
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2509,Dace,雅罗鱼,normal,1.1
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2510,DaceT,奖杯雅罗鱼,trophy,1.1
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2511,DaceU,特殊雅罗鱼,unique,1.1
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2700,NSBwnTrout,欧洲褐鳟,normal,1.1
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2701,NSBwnTroutT,奖杯欧洲褐鳟,trophy,1.1
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2702,NSBwnTroutU,特殊欧洲褐鳟,unique,1.1
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2703,CreekBwnTrout,溪褐鳟,normal,1.1
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2704,CreekBwnTroutT,奖杯溪褐鳟,trophy,1.1
-4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2705,CreekBwnTroutU,特殊溪褐鳟,unique,1.1
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2700,NSBwnTrout,欧洲河鳟,normal,1.1
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2701,NSBwnTroutT,奖杯欧洲河鳟,trophy,1.1
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2702,NSBwnTroutU,特殊欧洲河鳟,unique,1.1
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2703,CreekBwnTrout,湖鳟,normal,1.1
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2704,CreekBwnTroutT,奖杯湖鳟,trophy,1.1
+4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2705,CreekBwnTroutU,特殊湖鳟,unique,1.1
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2710,MarbleTrout,斑鳟,normal,1.1
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2711,MarbleTroutT,奖杯斑鳟,trophy,1.1
 4060,喂诱饵粒子 Hemp-Corn,particle,particle-02,2712,MarbleTroutU,特殊斑鳟,unique,1.1
@@ -277,9 +277,9 @@
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2500,,欧鲢,normal,1.25
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2501,,奖杯欧鲢,trophy,1.25
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2502,,特殊欧鲢,unique,1.25
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2503,,赤梢鱼,normal,1.25
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2504,,奖杯赤梢鱼,trophy,1.25
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2505,,特殊赤梢鱼,unique,1.25
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2503,,赤稍雅罗鱼,normal,1.25
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2504,,奖杯赤稍雅罗鱼,trophy,1.25
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2505,,特殊赤稍雅罗鱼,unique,1.25
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2506,,高体雅罗鱼,normal,1.25
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2507,,奖杯高体雅罗鱼,trophy,1.25
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2508,,特殊高体雅罗鱼,unique,1.25
@@ -301,9 +301,9 @@
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2204,,裸鲤,normal,1.2
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2205,,奖杯裸鲤,trophy,1.2
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2206,,特殊裸鲤,unique,1.2
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2207,,鲤白化症,normal,1.2
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2208,,奖杯鲤白化症,trophy,1.2
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2209,,特殊鲤白化症,unique,1.2
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2207,,幽灵鲤鱼,normal,1.2
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2208,,奖杯幽灵鲤鱼,trophy,1.2
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2209,,特殊幽灵鲤鱼,unique,1.2
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2210,,草鱼,normal,1.2
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2211,,奖杯草鱼,trophy,1.2
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2212,,特殊草鱼,unique,1.2
@@ -319,9 +319,9 @@
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2401,,欧鳊,normal,1.2
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2402,,奖杯欧鳊,trophy,1.2
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2403,,特殊欧鳊,unique,1.2
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2404,,银欧鯿,normal,1.2
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2405,,奖杯银欧鯿,trophy,1.2
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2406,,特殊银欧鯿,unique,1.2
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2404,,粗鳞鳊,normal,1.2
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2405,,奖杯粗鳞鳊,trophy,1.2
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2406,,特殊粗鳞鳊,unique,1.2
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2407,,上口欧鳊,normal,1.2
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2408,,奖杯上口欧鳊,trophy,1.2
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2409,,特殊上口欧鳊,unique,1.2
@@ -356,12 +356,12 @@
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2004,,奖杯白梭吻鲈,trophy,1.15
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2005,,独特的白梭吻鲈,unique,1.15
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2006,,梅花鲈,normal,1.15
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2700,,欧洲褐鳟,normal,1.15
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2701,,奖杯欧洲褐鳟,trophy,1.15
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2702,,特殊欧洲褐鳟,unique,1.15
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2703,,溪褐鳟,normal,1.15
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2704,,奖杯溪褐鳟,trophy,1.15
-4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2705,,特殊溪褐鳟,unique,1.15
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2700,,欧洲河鳟,normal,1.15
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2701,,奖杯欧洲河鳟,trophy,1.15
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2702,,特殊欧洲河鳟,unique,1.15
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2703,,湖鳟,normal,1.15
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2704,,奖杯湖鳟,trophy,1.15
+4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2705,,特殊湖鳟,unique,1.15
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2710,,斑鳟,normal,1.15
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2711,,奖杯斑鳟,trophy,1.15
 4070,喂诱饵粒子 Pastonchino mix,particle,particle-03,2712,,特殊斑鳟,unique,1.15
@@ -407,9 +407,9 @@
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2401,,欧鳊,normal,1.25
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2402,,奖杯欧鳊,trophy,1.25
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2403,,特殊欧鳊,unique,1.25
-31177,喂诱饵粒子小米和大麻,particle,particle-04,2404,,银欧鯿,normal,1.25
-31177,喂诱饵粒子小米和大麻,particle,particle-04,2405,,奖杯银欧鯿,trophy,1.25
-31177,喂诱饵粒子小米和大麻,particle,particle-04,2406,,特殊银欧鯿,unique,1.25
+31177,喂诱饵粒子小米和大麻,particle,particle-04,2404,,粗鳞鳊,normal,1.25
+31177,喂诱饵粒子小米和大麻,particle,particle-04,2405,,奖杯粗鳞鳊,trophy,1.25
+31177,喂诱饵粒子小米和大麻,particle,particle-04,2406,,特殊粗鳞鳊,unique,1.25
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2407,,上口欧鳊,normal,1.25
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2408,,奖杯上口欧鳊,trophy,1.25
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2409,,特殊上口欧鳊,unique,1.25
@@ -419,9 +419,9 @@
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2500,,欧鲢,normal,1.25
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2501,,奖杯欧鲢,trophy,1.25
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2502,,特殊欧鲢,unique,1.25
-31177,喂诱饵粒子小米和大麻,particle,particle-04,2503,,赤梢鱼,normal,1.25
-31177,喂诱饵粒子小米和大麻,particle,particle-04,2504,,奖杯赤梢鱼,trophy,1.25
-31177,喂诱饵粒子小米和大麻,particle,particle-04,2505,,特殊赤梢鱼,unique,1.25
+31177,喂诱饵粒子小米和大麻,particle,particle-04,2503,,赤稍雅罗鱼,normal,1.25
+31177,喂诱饵粒子小米和大麻,particle,particle-04,2504,,奖杯赤稍雅罗鱼,trophy,1.25
+31177,喂诱饵粒子小米和大麻,particle,particle-04,2505,,特殊赤稍雅罗鱼,unique,1.25
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2506,,高体雅罗鱼,normal,1.25
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2507,,奖杯高体雅罗鱼,trophy,1.25
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2508,,特殊高体雅罗鱼,unique,1.25
@@ -441,9 +441,9 @@
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2204,,裸鲤,normal,1.2
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2205,,奖杯裸鲤,trophy,1.2
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2206,,特殊裸鲤,unique,1.2
-31177,喂诱饵粒子小米和大麻,particle,particle-04,2207,,鲤白化症,normal,1.2
-31177,喂诱饵粒子小米和大麻,particle,particle-04,2208,,奖杯鲤白化症,trophy,1.2
-31177,喂诱饵粒子小米和大麻,particle,particle-04,2209,,特殊鲤白化症,unique,1.2
+31177,喂诱饵粒子小米和大麻,particle,particle-04,2207,,幽灵鲤鱼,normal,1.2
+31177,喂诱饵粒子小米和大麻,particle,particle-04,2208,,奖杯幽灵鲤鱼,trophy,1.2
+31177,喂诱饵粒子小米和大麻,particle,particle-04,2209,,特殊幽灵鲤鱼,unique,1.2
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2213,,鲃鱼,normal,1.2
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2214,,奖杯鲃鱼,trophy,1.2
 31177,喂诱饵粒子小米和大麻,particle,particle-04,2215,,特殊鲃鱼,unique,1.2
@@ -474,7 +474,7 @@
 31183,粉碎的谷物和种子,particle,particle-05,2200,,年轻镜鲤,young,1.25
 31183,粉碎的谷物和种子,particle,particle-05,2201,,镜鲤,normal,1.25
 31183,粉碎的谷物和种子,particle,particle-05,2204,,裸鲤,normal,1.25
-31183,粉碎的谷物和种子,particle,particle-05,2207,,鲤白化症,normal,1.25
+31183,粉碎的谷物和种子,particle,particle-05,2207,,幽灵鲤鱼,normal,1.25
 31183,粉碎的谷物和种子,particle,particle-05,2210,,草鱼,normal,1.25
 31183,粉碎的谷物和种子,particle,particle-05,2211,,奖杯草鱼,trophy,1.25
 31183,粉碎的谷物和种子,particle,particle-05,2212,,特殊草鱼,unique,1.25
@@ -486,9 +486,9 @@
 31183,粉碎的谷物和种子,particle,particle-05,2500,,欧鲢,normal,1.25
 31183,粉碎的谷物和种子,particle,particle-05,2501,,奖杯欧鲢,trophy,1.25
 31183,粉碎的谷物和种子,particle,particle-05,2502,,特殊欧鲢,unique,1.25
-31183,粉碎的谷物和种子,particle,particle-05,2503,,赤梢鱼,normal,1.25
-31183,粉碎的谷物和种子,particle,particle-05,2504,,奖杯赤梢鱼,trophy,1.25
-31183,粉碎的谷物和种子,particle,particle-05,2505,,特殊赤梢鱼,unique,1.25
+31183,粉碎的谷物和种子,particle,particle-05,2503,,赤稍雅罗鱼,normal,1.25
+31183,粉碎的谷物和种子,particle,particle-05,2504,,奖杯赤稍雅罗鱼,trophy,1.25
+31183,粉碎的谷物和种子,particle,particle-05,2505,,特殊赤稍雅罗鱼,unique,1.25
 31183,粉碎的谷物和种子,particle,particle-05,2506,,高体雅罗鱼,normal,1.25
 31183,粉碎的谷物和种子,particle,particle-05,2507,,奖杯高体雅罗鱼,trophy,1.25
 31183,粉碎的谷物和种子,particle,particle-05,2508,,特殊高体雅罗鱼,unique,1.25
@@ -506,8 +506,8 @@
 31183,粉碎的谷物和种子,particle,particle-05,2203,,特殊镜鲤,unique,1.2
 31183,粉碎的谷物和种子,particle,particle-05,2205,,奖杯裸鲤,trophy,1.2
 31183,粉碎的谷物和种子,particle,particle-05,2206,,特殊裸鲤,unique,1.2
-31183,粉碎的谷物和种子,particle,particle-05,2208,,奖杯鲤白化症,trophy,1.2
-31183,粉碎的谷物和种子,particle,particle-05,2209,,特殊鲤白化症,unique,1.2
+31183,粉碎的谷物和种子,particle,particle-05,2208,,奖杯幽灵鲤鱼,trophy,1.2
+31183,粉碎的谷物和种子,particle,particle-05,2209,,特殊幽灵鲤鱼,unique,1.2
 31183,粉碎的谷物和种子,particle,particle-05,2214,,奖杯鲃鱼,trophy,1.2
 31183,粉碎的谷物和种子,particle,particle-05,2215,,特殊鲃鱼,unique,1.2
 31183,粉碎的谷物和种子,particle,particle-05,2217,,奖杯白鲢,trophy,1.2
@@ -531,9 +531,9 @@
 31183,粉碎的谷物和种子,particle,particle-05,2401,,欧鳊,normal,1.1
 31183,粉碎的谷物和种子,particle,particle-05,2402,,奖杯欧鳊,trophy,1.1
 31183,粉碎的谷物和种子,particle,particle-05,2403,,特殊欧鳊,unique,1.1
-31183,粉碎的谷物和种子,particle,particle-05,2404,,银欧鯿,normal,1.1
-31183,粉碎的谷物和种子,particle,particle-05,2405,,奖杯银欧鯿,trophy,1.1
-31183,粉碎的谷物和种子,particle,particle-05,2406,,特殊银欧鯿,unique,1.1
+31183,粉碎的谷物和种子,particle,particle-05,2404,,粗鳞鳊,normal,1.1
+31183,粉碎的谷物和种子,particle,particle-05,2405,,奖杯粗鳞鳊,trophy,1.1
+31183,粉碎的谷物和种子,particle,particle-05,2406,,特殊粗鳞鳊,unique,1.1
 31183,粉碎的谷物和种子,particle,particle-05,2407,,上口欧鳊,normal,1.1
 31183,粉碎的谷物和种子,particle,particle-05,2408,,奖杯上口欧鳊,trophy,1.1
 31183,粉碎的谷物和种子,particle,particle-05,2409,,特殊上口欧鳊,unique,1.1
@@ -546,8 +546,8 @@
 31184,血虫饲料,particle,particle-06,2202,,奖杯镜鲤,trophy,1.25
 31184,血虫饲料,particle,particle-06,2204,,裸鲤,normal,1.25
 31184,血虫饲料,particle,particle-06,2205,,奖杯裸鲤,trophy,1.25
-31184,血虫饲料,particle,particle-06,2207,,鲤白化症,normal,1.25
-31184,血虫饲料,particle,particle-06,2208,,奖杯鲤白化症,trophy,1.25
+31184,血虫饲料,particle,particle-06,2207,,幽灵鲤鱼,normal,1.25
+31184,血虫饲料,particle,particle-06,2208,,奖杯幽灵鲤鱼,trophy,1.25
 31184,血虫饲料,particle,particle-06,2210,,草鱼,normal,1.25
 31184,血虫饲料,particle,particle-06,2211,,奖杯草鱼,trophy,1.25
 31184,血虫饲料,particle,particle-06,2213,,鲃鱼,normal,1.25
@@ -560,9 +560,9 @@
 31184,血虫饲料,particle,particle-06,2500,,欧鲢,normal,1.25
 31184,血虫饲料,particle,particle-06,2501,,奖杯欧鲢,trophy,1.25
 31184,血虫饲料,particle,particle-06,2502,,特殊欧鲢,unique,1.25
-31184,血虫饲料,particle,particle-06,2503,,赤梢鱼,normal,1.25
-31184,血虫饲料,particle,particle-06,2504,,奖杯赤梢鱼,trophy,1.25
-31184,血虫饲料,particle,particle-06,2505,,特殊赤梢鱼,unique,1.25
+31184,血虫饲料,particle,particle-06,2503,,赤稍雅罗鱼,normal,1.25
+31184,血虫饲料,particle,particle-06,2504,,奖杯赤稍雅罗鱼,trophy,1.25
+31184,血虫饲料,particle,particle-06,2505,,特殊赤稍雅罗鱼,unique,1.25
 31184,血虫饲料,particle,particle-06,2506,,高体雅罗鱼,normal,1.25
 31184,血虫饲料,particle,particle-06,2507,,奖杯高体雅罗鱼,trophy,1.25
 31184,血虫饲料,particle,particle-06,2508,,特殊高体雅罗鱼,unique,1.25
@@ -581,7 +581,7 @@
 31184,血虫饲料,particle,particle-06,44,,特殊鲤鱼,unique,1.2
 31184,血虫饲料,particle,particle-06,2203,,特殊镜鲤,unique,1.2
 31184,血虫饲料,particle,particle-06,2206,,特殊裸鲤,unique,1.2
-31184,血虫饲料,particle,particle-06,2209,,特殊鲤白化症,unique,1.2
+31184,血虫饲料,particle,particle-06,2209,,特殊幽灵鲤鱼,unique,1.2
 31184,血虫饲料,particle,particle-06,2212,,特殊草鱼,unique,1.2
 31184,血虫饲料,particle,particle-06,2214,,奖杯鲃鱼,trophy,1.2
 31184,血虫饲料,particle,particle-06,2215,,特殊鲃鱼,unique,1.2
@@ -591,9 +591,9 @@
 31184,血虫饲料,particle,particle-06,2401,,欧鳊,normal,1.2
 31184,血虫饲料,particle,particle-06,2402,,奖杯欧鳊,trophy,1.2
 31184,血虫饲料,particle,particle-06,2403,,特殊欧鳊,unique,1.2
-31184,血虫饲料,particle,particle-06,2404,,银欧鯿,normal,1.2
-31184,血虫饲料,particle,particle-06,2405,,奖杯银欧鯿,trophy,1.2
-31184,血虫饲料,particle,particle-06,2406,,特殊银欧鯿,unique,1.2
+31184,血虫饲料,particle,particle-06,2404,,粗鳞鳊,normal,1.2
+31184,血虫饲料,particle,particle-06,2405,,奖杯粗鳞鳊,trophy,1.2
+31184,血虫饲料,particle,particle-06,2406,,特殊粗鳞鳊,unique,1.2
 31184,血虫饲料,particle,particle-06,2407,,上口欧鳊,normal,1.2
 31184,血虫饲料,particle,particle-06,2408,,奖杯上口欧鳊,trophy,1.2
 31184,血虫饲料,particle,particle-06,2409,,特殊上口欧鳊,unique,1.2

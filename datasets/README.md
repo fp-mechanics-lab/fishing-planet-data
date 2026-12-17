@@ -8,11 +8,11 @@
 |---|---|---|---|
 | `chum/` | `chum.json`、`chum_items.csv`、`chum_attract_long.csv`、`chum_bite_influence_long.csv`、`chum_tables.csv`、`fish_names.csv` | 75 款窝料；32 款有鱼种分表（去重 24 张）、6 款添加剂有 WeightMod（6 张） | 2026-11-15 |
 | `tackle/` | `tackle.json`、`tackle_items.csv` | 1823 件 / 20 类 | 2026-11 |
-| `bait/` | `attr_profiles.json`、`bait_hook_map.json` | 976 个 profile / 1375 个 variant / 1304 个带 itemId；240 条鱼钩号 | 2026-12 |
+| `bait/` | `attr_profiles.json`、`bait_hook_map.json` | 1060 个 profile / 1466 个 variant / 1395 个带 itemId；240 条鱼钩号 | 2026-12 |
 | `lures/` | `lure_physics.json` | 361 条物理条目 / 839 个 ItemId / 244 个物理签名 | 2026-11-18 |
-| `fish/` | `fish_id_map.json`、`fish_names.json`、`fish_en_cn.json`、`fish_real.json` | 875 / 826 / 271 / 390 | 2026-12 |
-| `ponds/` | `maps_meta.json`、`map_fish.json`、`pond_fish.json` | 27 个水域 | 2026-11 |
-| `maps/` | `<水域ID>.json` × 27 | 6300 个区划、561 个上岸点 | 2026-11 |
+| `fish/` | `fish_id_map.json`、`fish_names.json`、`fish_en_cn.json`、`fish_real.json` | 982 / 932 / 306 / 431 | 2026-12 |
+| `ponds/` | `maps_meta.json`、`map_fish.json`、`pond_fish.json` | 28 个水域 | 2026-12 |
+| `maps/` | `<水域ID>.json` × 28 | 6560 个区划、561 个上岸点 | 2026-12 |
 
 游戏更新可能改变数值，用前请核对日期。
 
@@ -60,11 +60,11 @@
 
 ## fish — 鱼种映射
 
-`fish_id_map.json` FishId → 中文名；`fish_names.json` 代号 → 中文名；`fish_en_cn.json` 英文名 → 中文名；`fish_real.json` 390 种（`cn` 代号、`id`、`nm` 中文名、`has` 形态）。代号后缀 Y / T / U = 幼 / 奖杯 / 特殊。
+`fish_id_map.json` FishId → 中文名；`fish_names.json` 代号 → 中文名；`fish_en_cn.json` 英文名 → 中文名；`fish_real.json` 431 种（`cn` 代号、`id`、`nm` 中文名、`has` 形态）。代号后缀 Y / T / U = 幼 / 奖杯 / 特殊。
 
 ## ponds / maps — 水域与地图
 
-`maps_meta.json` 27 个水域（中英名、岸线、鱼区数、传送点数、鱼种数）；`map_fish.json` 与 `pond_fish.json` 是两套口径的水域 → 鱼种列表。
+`maps_meta.json` 28 个水域（中英名、岸线、鱼区数、传送点数、鱼种数）；`map_fish.json` 与 `pond_fish.json` 是两套口径的水域 → 鱼种列表。
 
 `maps/<水域ID>.json`：`zones[]`（`name, x, z, w, h, type, label, serverId`，类型含 `sp_*` 鱼种点、`shoreline`、`baitfish`、`trail`、`active` / `dist_active`、`water_creature` 等）、`landingSpots[]`、`teleportPoints[]`、`fishingZones[]`、`exitZones[]`、地形参数（`terrainGridRes, terrainOrigin, terrainSize, waterThreshold`）、`fish[]`。**`zones` 是某一时刻的鱼情区快照**（`zoneSource` 标明版本），会随游戏内时间变化，不是固定区域。高度图不含在此处（页面用 `maps/data/*.js`）。
 

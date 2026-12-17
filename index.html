@@ -109,20 +109,20 @@ footer .update-info { color: #4caf50; }
         <a class="nav-card maps" href="maps.html">
             <div class="card-icon">🗺️</div>
             <div class="card-title">热点地图集</div>
-            <div class="card-desc">27个水域交互式热点地图，鱼区分布、岸线路径、传送点一目了然。支持地区筛选和鱼种预览。</div>
-            <span class="card-tag" id="tag-maps">27 水域 · 26 完整地图</span>
+            <div class="card-desc">28个水域交互式热点地图，鱼区分布、岸线路径、传送点一目了然。支持地区筛选和鱼种预览。</div>
+            <span class="card-tag" id="tag-maps">28 水域 · 27 完整地图</span>
         </a>
         <a class="nav-card recommender" href="recommender.html">
             <div class="card-icon">🎣</div>
             <div class="card-title">饵料推荐器</div>
             <div class="card-desc">以鱼找饵、以饵找鱼。输入目标鱼种，智能推荐最佳饵料和吸引力排名。</div>
-            <span class="card-tag" id="tag-recommender">902 饵料 · 808 鱼种</span>
+            <span class="card-tag" id="tag-recommender">1060 饵料 · 932 鱼种</span>
         </a>
         <a class="nav-card baitdb" href="baitdb.html">
             <div class="card-icon">🪱</div>
             <div class="card-title">饵料数据库</div>
             <div class="card-desc">全量饵料参数查询：吸引力、适合鱼种、装备等级。浏览和筛选所有可用饵料。</div>
-            <span class="card-tag" id="tag-baitdb">902 种饵料</span>
+            <span class="card-tag" id="tag-baitdb">1060 种饵料</span>
         </a>
         <a class="nav-card tackle" href="tackle.html">
             <div class="card-icon">⚙️</div>
@@ -153,7 +153,7 @@ footer .update-info { color: #4caf50; }
     var pondsCovered = MAPS_META.filter(function(m) {
         return typeof MAP_FISH !== 'undefined' && MAP_FISH.ponds.some(function(p) { return p.id === m.id && p.fish.length > 0; });
     }).length;
-    var totalBait = 902;
+    var totalBait = 1060;
     var totalTackle = 1745;
     var totalChum = 155;
 

@@ -1,0 +1,3208 @@
+{
+ "pond_name": "Cassowary Coast",
+ "pond_name_cn": "食火鸡海岸 澳大利亚",
+ "zones": [
+  {
+   "name": "FAZ_Jump_Cobia_Attr_VAT",
+   "x": -810.4,
+   "z": -946.4,
+   "w": 13.0,
+   "h": 26.0,
+   "type": "sp_Cobia",
+   "color": "#404040",
+   "label": "海鲡活跃区",
+   "serverId": 100
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT",
+   "x": -814.4,
+   "z": -940.4,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 101
+  },
+  {
+   "name": "FAZ_Jump_Cobia_Attr_VAT (1)",
+   "x": -977.7,
+   "z": -1024.7,
+   "w": 13.0,
+   "h": 26.0,
+   "type": "sp_Cobia",
+   "color": "#404040",
+   "label": "海鲡活跃区",
+   "serverId": 102
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (1)",
+   "x": -981.7,
+   "z": -1018.7,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 103
+  },
+  {
+   "name": "FAZ_Jump_Cobia_Attr_VAT (2)",
+   "x": -1167.8,
+   "z": -1006.6,
+   "w": 13.0,
+   "h": 26.0,
+   "type": "sp_Cobia",
+   "color": "#404040",
+   "label": "海鲡活跃区",
+   "serverId": 104
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (2)",
+   "x": -1171.8,
+   "z": -1000.6,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 105
+  },
+  {
+   "name": "FAZ_Jump_Cobia_Attr_VAT (3)",
+   "x": -1414,
+   "z": -861,
+   "w": 13.0,
+   "h": 26.0,
+   "type": "sp_Cobia",
+   "color": "#404040",
+   "label": "海鲡活跃区",
+   "serverId": 106
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (3)",
+   "x": -1418.0,
+   "z": -855.0,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 107
+  },
+  {
+   "name": "FAZ_Jump_Cobia_Attr_VAT (4)",
+   "x": -169,
+   "z": -964,
+   "w": 13.0,
+   "h": 26.0,
+   "type": "sp_Cobia",
+   "color": "#404040",
+   "label": "海鲡活跃区",
+   "serverId": 108
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (4)",
+   "x": -173.0,
+   "z": -958.0,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 109
+  },
+  {
+   "name": "FAZ_Jump_Cobia_Attr_VAT (5)",
+   "x": -8,
+   "z": -1073,
+   "w": 13.0,
+   "h": 26.0,
+   "type": "sp_Cobia",
+   "color": "#404040",
+   "label": "海鲡活跃区",
+   "serverId": 110
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (5)",
+   "x": -12.0,
+   "z": -1067.0,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 111
+  },
+  {
+   "name": "FAZ_Jump_Cobia_Attr_VAT (6)",
+   "x": 882,
+   "z": -1349,
+   "w": 13.0,
+   "h": 26.0,
+   "type": "sp_Cobia",
+   "color": "#404040",
+   "label": "海鲡活跃区",
+   "serverId": 112
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (6)",
+   "x": 878.0,
+   "z": -1343.0,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 113
+  },
+  {
+   "name": "FAZ_Jump_Cobia_Attr_VAT (7)",
+   "x": 1301.7,
+   "z": -1381.1,
+   "w": 13.0,
+   "h": 26.0,
+   "type": "sp_Cobia",
+   "color": "#404040",
+   "label": "海鲡活跃区",
+   "serverId": 114
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (7)",
+   "x": 1297.7,
+   "z": -1375.1,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 115
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (8)",
+   "x": 1497.0,
+   "z": -1344.0,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 117
+  },
+  {
+   "name": "FAZ_Jump_Cobia_Attr_VAT (9)",
+   "x": 1638,
+   "z": -1002,
+   "w": 13.0,
+   "h": 26.0,
+   "type": "sp_Cobia",
+   "color": "#404040",
+   "label": "海鲡活跃区",
+   "serverId": 118
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (9)",
+   "x": 1634.0,
+   "z": -996.0,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 119
+  },
+  {
+   "name": "FAZ_Jump_Cobia_Attr_VAT (10)",
+   "x": 1597.0,
+   "z": -830.0,
+   "w": 13.0,
+   "h": 26.0,
+   "type": "sp_Cobia",
+   "color": "#404040",
+   "label": "海鲡活跃区",
+   "serverId": 120
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (10)",
+   "x": 1593,
+   "z": -824,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 121
+  },
+  {
+   "name": "FAZ_Jump_Cobia_Attr_VAT (11)",
+   "x": 1746.0,
+   "z": -1334.0,
+   "w": 13.0,
+   "h": 26.0,
+   "type": "sp_Cobia",
+   "color": "#404040",
+   "label": "海鲡活跃区",
+   "serverId": 122
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (11)",
+   "x": 1742,
+   "z": -1328,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 123
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (21)",
+   "x": -789,
+   "z": -952,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 124
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (22)",
+   "x": -983,
+   "z": -1025,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 125
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (23)",
+   "x": -1158,
+   "z": -997,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 126
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (24)",
+   "x": -178,
+   "z": -969,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 127
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (25)",
+   "x": 875,
+   "z": -1331,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 128
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (26)",
+   "x": 1302,
+   "z": -1381,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 129
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (27)",
+   "x": 1644,
+   "z": -1003,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 130
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (29)",
+   "x": 1744.3,
+   "z": -1328.7,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 131
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small",
+   "x": 226.7,
+   "z": -1139.1,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 200
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT",
+   "x": 226.7,
+   "z": -1139.1,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 201
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (1)",
+   "x": 13.7,
+   "z": -1100.7,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 202
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (1)",
+   "x": 13.7,
+   "z": -1100.7,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 203
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (2)",
+   "x": 124.5,
+   "z": -1223.9,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 204
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (2)",
+   "x": 124.5,
+   "z": -1223.9,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 205
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (3)",
+   "x": 244,
+   "z": -917,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 206
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (3)",
+   "x": 244,
+   "z": -917,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 207
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (4)",
+   "x": 576,
+   "z": -984,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 208
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (4)",
+   "x": 576,
+   "z": -984,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 209
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (5)",
+   "x": 446,
+   "z": -1289,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 210
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (5)",
+   "x": 446,
+   "z": -1289,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 211
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (6)",
+   "x": 766.3,
+   "z": -1037.5,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 212
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (6)",
+   "x": 766.3,
+   "z": -1037.5,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 213
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (7)",
+   "x": 886,
+   "z": -1206,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 214
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (7)",
+   "x": 886,
+   "z": -1206,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 215
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (8)",
+   "x": 1178,
+   "z": -1392,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 216
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (8)",
+   "x": 1178,
+   "z": -1392,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 217
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (9)",
+   "x": 980.3,
+   "z": -837,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 218
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (9)",
+   "x": 980.3,
+   "z": -837,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 219
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (10)",
+   "x": 1304,
+   "z": -819,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 220
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (10)",
+   "x": 1304,
+   "z": -819,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 221
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (11)",
+   "x": 1571,
+   "z": -754,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 222
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (11)",
+   "x": 1571,
+   "z": -754,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 223
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (12)",
+   "x": 1690.9,
+   "z": -796.8,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 224
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (12)",
+   "x": 1690.9,
+   "z": -796.8,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 225
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (13)",
+   "x": 1733.1,
+   "z": -945.6,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 226
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (13)",
+   "x": 1733.1,
+   "z": -945.6,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 227
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (14)",
+   "x": 1492.3,
+   "z": -938.7,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 228
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (14)",
+   "x": 1492.3,
+   "z": -938.7,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 229
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (15)",
+   "x": 1594.5,
+   "z": -1082.6,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 230
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (15)",
+   "x": 1594.5,
+   "z": -1082.6,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 231
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (16)",
+   "x": 1747.3,
+   "z": -1207.4,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 232
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (16)",
+   "x": 1747.3,
+   "z": -1207.4,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 233
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (17)",
+   "x": 1593,
+   "z": -1260.1,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 234
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (17)",
+   "x": 1593,
+   "z": -1260.1,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 235
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (18)",
+   "x": 1403.6,
+   "z": -1321.7,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 236
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (18)",
+   "x": 1403.6,
+   "z": -1321.7,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 237
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (19)",
+   "x": 1074,
+   "z": -1290,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 238
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (19)",
+   "x": 1074,
+   "z": -1290,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 239
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (20)",
+   "x": -296,
+   "z": -875,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 240
+  },
+  {
+   "name": "FAZ_Jump_Tarpon_Attr_VAT (20)",
+   "x": -296,
+   "z": -875,
+   "w": 11.7,
+   "h": 23.2,
+   "type": "sp_IPTarpon",
+   "color": "#1f6f8b",
+   "label": "大眼海鲢活跃区",
+   "serverId": 241
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT",
+   "x": -400.9,
+   "z": 101.1,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 300
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (1)",
+   "x": -418.6,
+   "z": 225.1,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 301
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (2)",
+   "x": -401.1,
+   "z": 314.7,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 303
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (3)",
+   "x": -316.8,
+   "z": 437.6,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 304
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (4)",
+   "x": -326.9,
+   "z": 615.5,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 305
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (5)",
+   "x": -405.8,
+   "z": 729.3,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 306
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (6)",
+   "x": -653.2,
+   "z": 1103.1,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 307
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (7)",
+   "x": -709.0,
+   "z": 1148.5,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 308
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (8)",
+   "x": -437.1,
+   "z": 135.5,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 309
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small",
+   "x": -395.6,
+   "z": 103.7,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 310
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (2)",
+   "x": -658.1,
+   "z": 1101.1,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 311
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (1)",
+   "x": -418.6,
+   "z": 225.1,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 312
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT",
+   "x": -388.7,
+   "z": 95.9,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 313
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (1)",
+   "x": -321.7,
+   "z": 419.4,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 314
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (2)",
+   "x": -706.1,
+   "z": 1149.3,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 315
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (3)",
+   "x": -438.7,
+   "z": 137.3,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 316
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT",
+   "x": 478.5,
+   "z": -1335.4,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 320
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (1)",
+   "x": 751.1,
+   "z": -1250.7,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 321
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT",
+   "x": 764.4,
+   "z": -1253.4,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 322
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (2)",
+   "x": 966,
+   "z": -1222,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 323
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (1)",
+   "x": 966.3,
+   "z": -1222.9,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 324
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (3)",
+   "x": 1255,
+   "z": -1471,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 325
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (1)",
+   "x": 1254.2,
+   "z": -1468.5,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 326
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (4)",
+   "x": 1646,
+   "z": -1427,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 327
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (2)",
+   "x": 1640.1,
+   "z": -1422.2,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 328
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (5)",
+   "x": 1583.6,
+   "z": -1199.9,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 329
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (3)",
+   "x": 1582.2,
+   "z": -1194.5,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 330
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (6)",
+   "x": 1681.3,
+   "z": -1237.5,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 331
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (7)",
+   "x": 1408.9,
+   "z": -974.8,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 332
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (4)",
+   "x": 1411.1,
+   "z": -974.1,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 333
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (8)",
+   "x": 1644.6,
+   "z": -746.1,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 334
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (5)",
+   "x": 1648.8,
+   "z": -739.5,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 335
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (9)",
+   "x": 1038.5,
+   "z": -804.2,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 336
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (10)",
+   "x": 667,
+   "z": -893,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 337
+  },
+  {
+   "name": "FAZ_Jump_GHerring_Attr_VAT (2)",
+   "x": 667,
+   "z": -893.4,
+   "w": 20.0,
+   "h": 35.1,
+   "type": "sp_GHerring",
+   "color": "#5b9bd5",
+   "label": "夏威夷海鲢活跃区",
+   "serverId": 338
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (11)",
+   "x": 445.9,
+   "z": -673.2,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 339
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (6)",
+   "x": 440,
+   "z": -670,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 340
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (12)",
+   "x": 718.2,
+   "z": -565.8,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 341
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (7)",
+   "x": 717,
+   "z": -563,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 342
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (13)",
+   "x": -357,
+   "z": -359,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 343
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (14)",
+   "x": -478.8,
+   "z": -60.1,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 344
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (15)",
+   "x": -603.2,
+   "z": -190.7,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 345
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (16)",
+   "x": -756,
+   "z": -836,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 346
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (8)",
+   "x": -754.1,
+   "z": -833.5,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 347
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (17)",
+   "x": -197.2,
+   "z": -1019.8,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 348
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small (9)",
+   "x": -830.1,
+   "z": -1017,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 349
+  },
+  {
+   "name": "FAZ_Jump_Barra_Attr_VAT (19)",
+   "x": 660.3,
+   "z": -1370.9,
+   "w": 11.0,
+   "h": 21.0,
+   "type": "sp_Barra",
+   "color": "#e07020",
+   "label": "尖吻鲈活跃区",
+   "serverId": 351
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Big_Attr (62)",
+   "x": -1284.2,
+   "z": -957.3,
+   "w": 85.0,
+   "h": 85.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 401
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Big_Attr (63)",
+   "x": -878.7,
+   "z": -986.5,
+   "w": 85.0,
+   "h": 85.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 402
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Big_Attr (64)",
+   "x": -525.4,
+   "z": -794.1,
+   "w": 85.0,
+   "h": 85.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 403
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Big_Attr (65)",
+   "x": -287.3,
+   "z": -796.4,
+   "w": 85.0,
+   "h": 85.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 404
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Big_Attr (66)",
+   "x": 147,
+   "z": -880.4,
+   "w": 85.0,
+   "h": 85.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 405
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Big_Attr (67)",
+   "x": 127,
+   "z": -1162,
+   "w": 85.0,
+   "h": 85.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 406
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Big_Attr (68)",
+   "x": 253,
+   "z": -1228,
+   "w": 85.0,
+   "h": 85.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 407
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Big_Attr (69)",
+   "x": 403.5,
+   "z": -1220.1,
+   "w": 85.0,
+   "h": 85.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 408
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Big_Attr (70)",
+   "x": 989,
+   "z": -1367,
+   "w": 85.0,
+   "h": 85.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 409
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Big_Attr (71)",
+   "x": 761.4,
+   "z": -902.2,
+   "w": 85.0,
+   "h": 85.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 410
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Big_Attr (72)",
+   "x": 1593,
+   "z": -918,
+   "w": 85.0,
+   "h": 85.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 411
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Big_Attr (73)",
+   "x": 1405.7,
+   "z": -1331.2,
+   "w": 85.0,
+   "h": 85.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 412
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Big_Attr (74)",
+   "x": 1613.2,
+   "z": -1145.1,
+   "w": 85.0,
+   "h": 85.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 413
+  },
+  {
+   "name": "pShark_Big_FAZ_20_20_Attr (1)",
+   "x": 757.6,
+   "z": -931.3,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "saltwater",
+   "color": "#4488cc",
+   "label": "鲨鱼",
+   "serverId": 601
+  },
+  {
+   "name": "pShark_Big_FAZ_20_20_Attr (2)",
+   "x": 968.6,
+   "z": -866.8,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "saltwater",
+   "color": "#4488cc",
+   "label": "鲨鱼",
+   "serverId": 602
+  },
+  {
+   "name": "pShark_Big_FAZ_20_20_Attr (3)",
+   "x": 566.5,
+   "z": -1287.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "saltwater",
+   "color": "#4488cc",
+   "label": "鲨鱼",
+   "serverId": 603
+  },
+  {
+   "name": "pShark_Big_FAZ_20_20_Attr (4)",
+   "x": 876.8,
+   "z": -1387.5,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "saltwater",
+   "color": "#4488cc",
+   "label": "鲨鱼",
+   "serverId": 604
+  },
+  {
+   "name": "pShark_Big_FAZ_20_20_Attr (5)",
+   "x": 1579.4,
+   "z": -1114.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "saltwater",
+   "color": "#4488cc",
+   "label": "鲨鱼",
+   "serverId": 605
+  },
+  {
+   "name": "pShark_Big_FAZ_20_20_Attr (6)",
+   "x": 285,
+   "z": -1200,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "saltwater",
+   "color": "#4488cc",
+   "label": "鲨鱼",
+   "serverId": 606
+  },
+  {
+   "name": "pShark_Big_FAZ_20_20_Attr (7)",
+   "x": -109.1,
+   "z": -1012.7,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "saltwater",
+   "color": "#4488cc",
+   "label": "鲨鱼",
+   "serverId": 607
+  },
+  {
+   "name": "pShark_Big_FAZ_20_20_Attr (8)",
+   "x": -96.7,
+   "z": -798,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "saltwater",
+   "color": "#4488cc",
+   "label": "鲨鱼",
+   "serverId": 608
+  },
+  {
+   "name": "pShark_Big_FAZ_20_20_Attr (9)",
+   "x": -879.1,
+   "z": -995.6,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "saltwater",
+   "color": "#4488cc",
+   "label": "鲨鱼",
+   "serverId": 609
+  },
+  {
+   "name": "pShark_Big_FAZ_20_20_Attr (10)",
+   "x": -751.7,
+   "z": -902.2,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "saltwater",
+   "color": "#4488cc",
+   "label": "鲨鱼",
+   "serverId": 610
+  },
+  {
+   "name": "pShark_Big_FAZ_20_20_Attr (11)",
+   "x": 634.9,
+   "z": -1300.4,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "saltwater",
+   "color": "#4488cc",
+   "label": "鲨鱼",
+   "serverId": 611
+  },
+  {
+   "name": "pShark_Big_FAZ_20_20_Attr (12)",
+   "x": -37.9,
+   "z": -1077,
+   "w": 8.0,
+   "h": 8.0,
+   "type": "saltwater",
+   "color": "#4488cc",
+   "label": "鲨鱼",
+   "serverId": 612
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT",
+   "x": -1148,
+   "z": -903.5,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 700
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (1)",
+   "x": -971.3,
+   "z": -928.5,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 701
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (2)",
+   "x": -850.2,
+   "z": -883.1,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 702
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (3)",
+   "x": -821.7,
+   "z": -818.5,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 703
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (4)",
+   "x": -866.1,
+   "z": -780.7,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 704
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (5)",
+   "x": -781.3,
+   "z": -714.4,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 705
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (6)",
+   "x": -743.3,
+   "z": -641.1,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 706
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (7)",
+   "x": -386.1,
+   "z": -706.5,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 707
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (8)",
+   "x": -341.8,
+   "z": -610.3,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 708
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (9)",
+   "x": -407.2,
+   "z": -613.3,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 709
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (10)",
+   "x": 49.7,
+   "z": -763.4,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 710
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (11)",
+   "x": 507.9,
+   "z": -1019.6,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 711
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (12)",
+   "x": 630,
+   "z": -1073.6,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 712
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (13)",
+   "x": 740.5,
+   "z": -1128.2,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 713
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (14)",
+   "x": 1241.8,
+   "z": -855.9,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 714
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (15)",
+   "x": 1170.8,
+   "z": -1046.3,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 715
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (16)",
+   "x": 1288.4,
+   "z": -1036.6,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 716
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (17)",
+   "x": 1311.5,
+   "z": -1136.9,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 717
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (18)",
+   "x": 1573.5,
+   "z": -1010.4,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 718
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (19)",
+   "x": 843.8,
+   "z": -1663.1,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 719
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (20)",
+   "x": 699.1,
+   "z": -1729.2,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 720
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (21)",
+   "x": 659.9,
+   "z": -1618,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 721
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (22)",
+   "x": 576.7,
+   "z": -1577.2,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 722
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (23)",
+   "x": 241.4,
+   "z": -1454.2,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 723
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (24)",
+   "x": -163.9,
+   "z": -1546.4,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 724
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (25)",
+   "x": 23,
+   "z": -1516.4,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 725
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (26)",
+   "x": -130.6,
+   "z": -1326.7,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 726
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (27)",
+   "x": -455.4,
+   "z": -1148.7,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 727
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (28)",
+   "x": -728.3,
+   "z": -1078.3,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 728
+  },
+  {
+   "name": "FAZ_Jump_Big_Mangrove_Jack_Attr_VAT (29)",
+   "x": -820.9,
+   "z": -1096.6,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 729
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (1)",
+   "x": -1152.7,
+   "z": -899,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 731
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (2)",
+   "x": -977.5,
+   "z": -925.9,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 732
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (3)",
+   "x": -856.4,
+   "z": -880.5,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 733
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (4)",
+   "x": -827.9,
+   "z": -815.9,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 734
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (5)",
+   "x": -872.3,
+   "z": -778.1,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 735
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (6)",
+   "x": -787.5,
+   "z": -711.8,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 736
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (7)",
+   "x": -749.5,
+   "z": -638.5,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 737
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (8)",
+   "x": -392.3,
+   "z": -703.9,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 738
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (9)",
+   "x": -348,
+   "z": -607.7,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 739
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (10)",
+   "x": -413.4,
+   "z": -610.7,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 740
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (11)",
+   "x": 43.5,
+   "z": -760.8,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 741
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (12)",
+   "x": 501.7,
+   "z": -1017,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 742
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (13)",
+   "x": 623.8,
+   "z": -1071,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 743
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (14)",
+   "x": 734.3,
+   "z": -1125.6,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 744
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (15)",
+   "x": 1235.6,
+   "z": -853.3,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 745
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (16)",
+   "x": 1164.6,
+   "z": -1043.7,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 746
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (17)",
+   "x": 1282.2,
+   "z": -1034,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 747
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (18)",
+   "x": 1305.3,
+   "z": -1134.3,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 748
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (19)",
+   "x": 1567.3,
+   "z": -1007.8,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 749
+  },
+  {
+   "name": "Saltwater_BirdsFlock_Small_Attr (20)",
+   "x": 837.6,
+   "z": -1660.5,
+   "w": 35.0,
+   "h": 35.0,
+   "type": "water_creature",
+   "color": "#66cccc",
+   "label": "海鸟群",
+   "serverId": 750
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT",
+   "x": -887.6,
+   "z": 453.7,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 752
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (1)",
+   "x": -769.4,
+   "z": 339.9,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 753
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (2)",
+   "x": -670.6,
+   "z": 283.8,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 754
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (3)",
+   "x": -533.9,
+   "z": 147.9,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 755
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (4)",
+   "x": -297.5,
+   "z": 381.0,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 756
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (5)",
+   "x": -259.2,
+   "z": 497.8,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 757
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (6)",
+   "x": -438.5,
+   "z": 551.4,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 758
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (7)",
+   "x": -465.5,
+   "z": 563.2,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 759
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (8)",
+   "x": -446.4,
+   "z": 716.5,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 760
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (9)",
+   "x": -696.5,
+   "z": 1043.3,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 761
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (10)",
+   "x": -727,
+   "z": 1139.4,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 762
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (11)",
+   "x": -783.8,
+   "z": 792.2,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 763
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (12)",
+   "x": -972.0,
+   "z": 655.0,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 764
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (13)",
+   "x": -497.6,
+   "z": 108.3,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 765
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (14)",
+   "x": -676.1,
+   "z": 785.0,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 766
+  },
+  {
+   "name": "FAZ_Jump_Mangrove_Jack_Attr_VAT (15)",
+   "x": -810.3,
+   "z": 494.4,
+   "w": 11.0,
+   "h": 22.2,
+   "type": "sp_MangroveJack",
+   "color": "#c0504d",
+   "label": "银纹笛鲷活跃区",
+   "serverId": 767
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT",
+   "x": -521.2,
+   "z": 733.6,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 800
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (1)",
+   "x": -583.8,
+   "z": 713.8,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 801
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (2)",
+   "x": -643.4,
+   "z": 774.9,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 802
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (3)",
+   "x": -758.8,
+   "z": 777.8,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 803
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (4)",
+   "x": -920.6,
+   "z": 633.6,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 804
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (5)",
+   "x": -822.8,
+   "z": 506.8,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 805
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (6)",
+   "x": -844.5,
+   "z": 438.5,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 806
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (7)",
+   "x": -745.6,
+   "z": 386.7,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 807
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (8)",
+   "x": -697.6,
+   "z": 304.8,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 808
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (9)",
+   "x": -607.7,
+   "z": 259.0,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 809
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (10)",
+   "x": -592.3,
+   "z": 192.1,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 810
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (11)",
+   "x": -492.6,
+   "z": 103.2,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 811
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (12)",
+   "x": -443.8,
+   "z": 185.1,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 812
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (13)",
+   "x": -363.1,
+   "z": 268.4,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 813
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (14)",
+   "x": -327.7,
+   "z": 331.1,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 814
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (15)",
+   "x": -372.7,
+   "z": 364.6,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 815
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (16)",
+   "x": -248.0,
+   "z": 535.1,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 816
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (17)",
+   "x": -294.5,
+   "z": 612.1,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 817
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (18)",
+   "x": -356.1,
+   "z": 600.5,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 818
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (19)",
+   "x": -400.2,
+   "z": 658.2,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 819
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (20)",
+   "x": -437.3,
+   "z": 795.4,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 820
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (21)",
+   "x": -531.8,
+   "z": 879.1,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 821
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (22)",
+   "x": -559,
+   "z": 936,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 822
+  },
+  {
+   "name": "FAZ_Jump_Saratoga_Attr_VAT (23)",
+   "x": -814.5,
+   "z": 916.5,
+   "w": 12.0,
+   "h": 22.0,
+   "type": "sp_Saratoga",
+   "color": "#7030a0",
+   "label": "珍珠龙鱼活跃区",
+   "serverId": 823
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT",
+   "x": -1359.3,
+   "z": -973.3,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 900
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (1)",
+   "x": -1162.5,
+   "z": -948.2,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 901
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (2)",
+   "x": -1027.1,
+   "z": -1075.8,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 902
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (3)",
+   "x": -884.7,
+   "z": -1050.4,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 903
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (4)",
+   "x": -760.1,
+   "z": -890.6,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 904
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (5)",
+   "x": -406.4,
+   "z": -766.2,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 905
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (6)",
+   "x": -359,
+   "z": -779.9,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 906
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (7)",
+   "x": -192,
+   "z": -744,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 907
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (8)",
+   "x": -252,
+   "z": -861.1,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 908
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (9)",
+   "x": -206.6,
+   "z": -873.5,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 909
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (10)",
+   "x": 152,
+   "z": -1274,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 910
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (11)",
+   "x": 371,
+   "z": -1186,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 911
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (12)",
+   "x": 297.8,
+   "z": -924.6,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 912
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (13)",
+   "x": 391.2,
+   "z": -925.3,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 913
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (14)",
+   "x": 554.4,
+   "z": -936.6,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 914
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (15)",
+   "x": 695,
+   "z": -1335,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 915
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (16)",
+   "x": 904,
+   "z": -1263,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 916
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (17)",
+   "x": 939,
+   "z": -1453,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 917
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (18)",
+   "x": 1231,
+   "z": -1278,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 918
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (19)",
+   "x": 1457.2,
+   "z": -1301.6,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 919
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (20)",
+   "x": 1545.6,
+   "z": -1070,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 920
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (21)",
+   "x": 1446,
+   "z": -918,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 921
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (22)",
+   "x": 1416.3,
+   "z": -805.3,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 922
+  },
+  {
+   "name": "FAZ_Jump_Queenfish_Attr_VAT (23)",
+   "x": 908.5,
+   "z": -830.3,
+   "w": 12.7,
+   "h": 24.8,
+   "type": "sp_Queenfish",
+   "color": "#2e75b6",
+   "label": "康氏似鲹活跃区",
+   "serverId": 923
+  },
+  {
+   "name": "FAZ_Jump_Cobia_Attr_VAT (8)",
+   "x": 1501,
+   "z": -1350,
+   "w": 13.0,
+   "h": 26.0,
+   "type": "sp_Cobia",
+   "color": "#404040",
+   "label": "海鲡活跃区",
+   "serverId": 1116
+  }
+ ],
+ "fish": [
+  {
+   "name": "Bull Shark",
+   "ranks": [
+    "Young",
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Giant Queensland Grouper",
+   "ranks": [
+    "Young",
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Blacktip Shark",
+   "ranks": [
+    "Young",
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Cobia",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Giant Trevally",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Murray Cod",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Black Jewfish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Australian Lungfish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Barramundi",
+   "ranks": [
+    "Young",
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Golden Snapper",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Threadfin Salmon",
+   "ranks": [
+    "Young",
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Estuary Cod",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Bigeye Trevally",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Bluefin Trevally",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Longfin Eel",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Tripletail",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Golden Trevally",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Milkfish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Giant Queenfish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Mangrove Jack",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Giant Herring",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Northern Saratoga",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Bartail Flathead",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Javelin Grunter",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Common Longtom",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Indo-Pacific Tarpon",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Forktailed Catfish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Sooty Grunter",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Australian Bass",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Yellowfin Bream",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Jungle Perch",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Tarwhine",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Striped Scat",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Archerfish",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  },
+  {
+   "name": "Bullrout",
+   "ranks": [
+    "Common",
+    "Trophy",
+    "Unique"
+   ]
+  }
+ ],
+ "typeOrder": [
+  "sp_MangroveJack",
+  "sp_Barra",
+  "sp_Saratoga",
+  "sp_Queenfish",
+  "sp_IPTarpon",
+  "sp_GHerring",
+  "sp_Cobia",
+  "water_creature",
+  "saltwater",
+  "teleport_point"
+ ],
+ "teleportPoints": [
+  {
+   "name": "蒂姆伯班克站",
+   "x": -1032.52,
+   "z": 798.7,
+   "id": "Loc_1"
+  },
+  {
+   "name": "旧栈桥",
+   "x": -494.66,
+   "z": 493.77,
+   "id": "Loc_2"
+  },
+  {
+   "name": "红树林码头",
+   "x": 158.08,
+   "z": -490.54,
+   "id": "Loc_3"
+  },
+  {
+   "name": "旅人湾",
+   "x": 719.07,
+   "z": -1458.62,
+   "id": "Loc_4"
+  }
+ ],
+ "waterThreshold": 0.5737704918032787,
+ "terrainGridRes": 1024,
+ "terrainOrigin": [
+  -2000.0,
+  -2000.0
+ ],
+ "terrainSize": 4000,
+ "landingSpots": [],
+ "fishingZones": [],
+ "exitZones": [],
+ "gridSize": 3.90625,
+ "zoneSource": "runtime_registry_v1",
+ "terrainFrame": "authored",
+ "originShift": [
+  1032.52,
+  -798.7
+ ]
+}

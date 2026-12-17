@@ -2721,6 +2721,297 @@
      ]
     }
    ]
+  },
+  {
+   "id": "SW_AU",
+   "name": "Cassowary Coast",
+   "fish": [
+    {
+     "name": "Bull Shark",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Giant Queensland Grouper",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Blacktip Shark",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Cobia",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Giant Trevally",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Murray Cod",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Black Jewfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Australian Lungfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Barramundi",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Golden Snapper",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Threadfin Salmon",
+     "ranks": [
+      "Young",
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Estuary Cod",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Bigeye Trevally",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Bluefin Trevally",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Longfin Eel",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Tripletail",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Golden Trevally",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Milkfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Giant Queenfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Mangrove Jack",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Giant Herring",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Northern Saratoga",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Bartail Flathead",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Javelin Grunter",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Common Longtom",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Indo-Pacific Tarpon",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Forktailed Catfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Sooty Grunter",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Australian Bass",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Yellowfin Bream",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Jungle Perch",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Tarwhine",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Striped Scat",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Archerfish",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    },
+    {
+     "name": "Bullrout",
+     "ranks": [
+      "Common",
+      "Trophy",
+      "Unique"
+     ]
+    }
+   ]
   }
  ]
 }

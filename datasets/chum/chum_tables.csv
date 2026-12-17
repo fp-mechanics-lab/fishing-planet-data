@@ -10,18 +10,18 @@ base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2804,,奖杯红
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2811,,奖杯软口鱼,trophy,37,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,3003,,特殊欧飘鱼,unique,36,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2401,,欧鳊,normal,35,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2404,,银欧鯿,normal,35,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2404,,粗鳞鳊,normal,35,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2407,,上口欧鳊,normal,35,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2410,,白眼欧鳊,normal,35,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2802,,特殊湖拟鲤,unique,35,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2805,,特殊红眼鱼,unique,35,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2812,,特殊软口鱼,unique,35,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2402,,奖杯欧鳊,trophy,30,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2405,,奖杯银欧鯿,trophy,30,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2405,,奖杯粗鳞鳊,trophy,30,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2408,,奖杯上口欧鳊,trophy,30,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2411,,奖杯白眼欧鳊,trophy,30,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2403,,特殊欧鳊,unique,25,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2406,,特殊银欧鯿,unique,25,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2406,,特殊粗鳞鳊,unique,25,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2409,,特殊上口欧鳊,unique,25,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2412,,特殊白眼欧鳊,unique,25,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,3000,,鮈鱼,normal,25,
@@ -40,7 +40,7 @@ base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,42,,鲤鱼,norm
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2101,,欧鲶,normal,15,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2201,,镜鲤,normal,15,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2204,,裸鲤,normal,15,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2207,,鲤白化症,normal,15,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2207,,幽灵鲤鱼,normal,15,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2210,,草鱼,normal,15,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2213,,鲃鱼,normal,15,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2216,,白鲢,normal,15,
@@ -93,8 +93,8 @@ base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2202,,奖杯镜
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2203,,特殊镜鲤,unique,7,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2205,,奖杯裸鲤,trophy,7,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2206,,特殊裸鲤,unique,7,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2208,,奖杯鲤白化症,trophy,7,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2209,,特殊鲤白化症,unique,7,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2208,,奖杯幽灵鲤鱼,trophy,7,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2209,,特殊幽灵鲤鱼,unique,7,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2211,,奖杯草鱼,trophy,7,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2212,,特殊草鱼,unique,7,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2214,,奖杯鲃鱼,trophy,7,
@@ -104,9 +104,9 @@ base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2218,,特殊白
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2220,,奖杯花鲢鱼,trophy,7,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2221,,特殊花鲢鱼,unique,7,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2301,,奖杯丁鱥,trophy,7,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2503,,赤梢鱼,normal,7,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2504,,奖杯赤梢鱼,trophy,7,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2505,,特殊赤梢鱼,unique,7,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2503,,赤稍雅罗鱼,normal,7,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2504,,奖杯赤稍雅罗鱼,trophy,7,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2505,,特殊赤稍雅罗鱼,unique,7,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2302,,特殊丁鱥,unique,5,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2000,,河鲈,normal,2,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2001,,奖杯河鲈,trophy,2,
@@ -115,12 +115,12 @@ base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2003,,白梭吻
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2004,,奖杯白梭吻鲈,trophy,2,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2005,,独特的白梭吻鲈,unique,2,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2006,,梅花鲈,normal,2,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2700,,欧洲褐鳟,normal,2,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2701,,奖杯欧洲褐鳟,trophy,2,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2702,,特殊欧洲褐鳟,unique,2,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2703,,溪褐鳟,normal,2,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2704,,奖杯溪褐鳟,trophy,2,
-base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2705,,特殊溪褐鳟,unique,2,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2700,,欧洲河鳟,normal,2,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2701,,奖杯欧洲河鳟,trophy,2,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2702,,特殊欧洲河鳟,unique,2,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2703,,湖鳟,normal,2,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2704,,奖杯湖鳟,trophy,2,
+base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2705,,特殊湖鳟,unique,2,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2710,,斑鳟,normal,2,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2711,,奖杯斑鳟,trophy,2,
 base-01,base,fish_attract,1,4020,饲料盐基 Crimson Cold Water,2712,,特殊斑鳟,unique,2,
@@ -142,12 +142,12 @@ base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,42,,鲤鱼,norma
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2200,,年轻镜鲤,young,30,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2201,,镜鲤,normal,30,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2204,,裸鲤,normal,30,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2207,,鲤白化症,normal,30,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2207,,幽灵鲤鱼,normal,30,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2210,,草鱼,normal,30,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2213,,鲃鱼,normal,30,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2222,,F1杂交鲤鱼,normal,30,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2401,,欧鳊,normal,30,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2404,,银欧鯿,normal,30,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2404,,粗鳞鳊,normal,30,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2407,,上口欧鳊,normal,30,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2410,,白眼欧鳊,normal,30,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2600,,银鲫,normal,30,
@@ -155,12 +155,12 @@ base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2603,,黑鲫,nor
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,43,,奖杯鲤鱼,trophy,25,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2202,,奖杯镜鲤,trophy,25,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2205,,奖杯裸鲤,trophy,25,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2208,,奖杯鲤白化症,trophy,25,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2208,,奖杯幽灵鲤鱼,trophy,25,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2211,,奖杯草鱼,trophy,25,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2214,,奖杯鲃鱼,trophy,25,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2223,,奖杯F1杂交鲤鱼,trophy,25,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2402,,奖杯欧鳊,trophy,25,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2405,,奖杯银欧鯿,trophy,25,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2405,,奖杯粗鳞鳊,trophy,25,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2408,,奖杯上口欧鳊,trophy,25,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2411,,奖杯白眼欧鳊,trophy,25,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2601,,奖杯银鲫,trophy,25,
@@ -177,13 +177,13 @@ base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,4890,,刚果黄�
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,44,,特殊鲤鱼,unique,20,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2203,,特殊镜鲤,unique,20,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2206,,特殊裸鲤,unique,20,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2209,,特殊鲤白化症,unique,20,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2209,,特殊幽灵鲤鱼,unique,20,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2212,,特殊草鱼,unique,20,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2215,,特殊鲃鱼,unique,20,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2224,,特殊F1杂交鲤鱼,unique,20,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2300,,丁鱥,normal,20,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2403,,特殊欧鳊,unique,20,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2406,,特殊银欧鯿,unique,20,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2406,,特殊粗鳞鳊,unique,20,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2409,,特殊上口欧鳊,unique,20,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2412,,特殊白眼欧鳊,unique,20,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2500,,欧鲢,normal,20,
@@ -203,7 +203,7 @@ base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,4870,,奖杯尼�
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,4900,,奖杯刚果黄鱼,trophy,20,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2301,,奖杯丁鱥,trophy,15,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2501,,奖杯欧鲢,trophy,15,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2503,,赤梢鱼,normal,15,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2503,,赤稍雅罗鱼,normal,15,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2506,,高体雅罗鱼,normal,15,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2510,,奖杯雅罗鱼,trophy,15,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2606,,苦味鳑鲏,normal,15,
@@ -224,7 +224,7 @@ base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,4760,,特殊紫�
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,4850,,特殊斯氏非鲫,unique,15,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,4880,,特殊尼罗非鱼,unique,15,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,4910,,特殊刚果黄鱼,unique,15,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2504,,奖杯赤梢鱼,trophy,12,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2504,,奖杯赤稍雅罗鱼,trophy,12,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2507,,奖杯高体雅罗鱼,trophy,12,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,3002,,奖杯欧飘鱼,trophy,12,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,3006,,奖杯黑口新虾虎鱼,trophy,12,
@@ -242,7 +242,7 @@ base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2220,,奖杯花�
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2221,,特殊花鲢鱼,unique,10,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2302,,特殊丁鱥,unique,10,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2502,,特殊欧鲢,unique,10,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2505,,特殊赤梢鱼,unique,10,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2505,,特殊赤稍雅罗鱼,unique,10,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2508,,特殊高体雅罗鱼,unique,10,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2511,,特殊雅罗鱼,unique,10,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2900,,小体鲟,normal,10,
@@ -260,12 +260,12 @@ base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2003,,白梭吻�
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2004,,奖杯白梭吻鲈,trophy,5,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2005,,独特的白梭吻鲈,unique,5,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2006,,梅花鲈,normal,5,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2700,,欧洲褐鳟,normal,5,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2701,,奖杯欧洲褐鳟,trophy,5,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2702,,特殊欧洲褐鳟,unique,5,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2703,,溪褐鳟,normal,5,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2704,,奖杯溪褐鳟,trophy,5,
-base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2705,,特殊溪褐鳟,unique,5,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2700,,欧洲河鳟,normal,5,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2701,,奖杯欧洲河鳟,trophy,5,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2702,,特殊欧洲河鳟,unique,5,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2703,,湖鳟,normal,5,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2704,,奖杯湖鳟,trophy,5,
+base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2705,,特殊湖鳟,unique,5,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2710,,斑鳟,normal,5,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2711,,奖杯斑鳟,trophy,5,
 base-02,base,fish_attract,1,4030,饲料盐基 Grand Fish Feeder,2712,,特殊斑鳟,unique,5,
@@ -284,7 +284,7 @@ base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2809,,欧鲌,normal,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2810,,软口鱼,normal,30,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,3001,,欧飘鱼,normal,30,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2401,,欧鳊,normal,25,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2404,,银欧鯿,normal,25,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2404,,粗鳞鳊,normal,25,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2407,,上口欧鳊,normal,25,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2410,,白眼欧鳊,normal,25,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2801,,奖杯湖拟鲤,trophy,25,
@@ -296,7 +296,7 @@ base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,41,,幼鲤鱼,young,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2100,,年轻欧鲶,young,20,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2200,,年轻镜鲤,young,20,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2402,,奖杯欧鳊,trophy,20,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2405,,奖杯银欧鯿,trophy,20,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2405,,奖杯粗鳞鳊,trophy,20,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2408,,奖杯上口欧鳊,trophy,20,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2411,,奖杯白眼欧鳊,trophy,20,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2802,,特殊湖拟鲤,unique,20,
@@ -311,14 +311,14 @@ base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,42,,鲤鱼,normal,15
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2101,,欧鲶,normal,15,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2201,,镜鲤,normal,15,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2204,,裸鲤,normal,15,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2207,,鲤白化症,normal,15,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2207,,幽灵鲤鱼,normal,15,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2210,,草鱼,normal,15,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2213,,鲃鱼,normal,15,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2216,,白鲢,normal,15,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2219,,花鲢鱼,normal,15,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2222,,F1杂交鲤鱼,normal,15,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2403,,特殊欧鳊,unique,15,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2406,,特殊银欧鯿,unique,15,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2406,,特殊粗鳞鳊,unique,15,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2409,,特殊上口欧鳊,unique,15,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2412,,特殊白眼欧鳊,unique,15,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2500,,欧鲢,normal,15,
@@ -367,8 +367,8 @@ base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2202,,奖杯镜鲤,t
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2203,,特殊镜鲤,unique,5,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2205,,奖杯裸鲤,trophy,5,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2206,,特殊裸鲤,unique,5,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2208,,奖杯鲤白化症,trophy,5,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2209,,特殊鲤白化症,unique,5,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2208,,奖杯幽灵鲤鱼,trophy,5,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2209,,特殊幽灵鲤鱼,unique,5,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2211,,奖杯草鱼,trophy,5,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2212,,特殊草鱼,unique,5,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2214,,奖杯鲃鱼,trophy,5,
@@ -378,9 +378,9 @@ base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2218,,特殊白鲢,u
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2220,,奖杯花鲢鱼,trophy,5,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2221,,特殊花鲢鱼,unique,5,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2301,,奖杯丁鱥,trophy,5,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2503,,赤梢鱼,normal,5,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2504,,奖杯赤梢鱼,trophy,5,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2505,,特殊赤梢鱼,unique,5,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2503,,赤稍雅罗鱼,normal,5,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2504,,奖杯赤稍雅罗鱼,trophy,5,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2505,,特殊赤稍雅罗鱼,unique,5,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,3015,,奖杯厚唇灰鲻鱼,trophy,5,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,3018,,奖杯欧川鲽,trophy,5,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2000,,河鲈,normal,1,
@@ -391,12 +391,12 @@ base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2004,,奖杯白梭�
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2005,,独特的白梭吻鲈,unique,1,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2006,,梅花鲈,normal,1,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2302,,特殊丁鱥,unique,1,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2700,,欧洲褐鳟,normal,1,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2701,,奖杯欧洲褐鳟,trophy,1,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2702,,特殊欧洲褐鳟,unique,1,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2703,,溪褐鳟,normal,1,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2704,,奖杯溪褐鳟,trophy,1,
-base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2705,,特殊溪褐鳟,unique,1,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2700,,欧洲河鳟,normal,1,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2701,,奖杯欧洲河鳟,trophy,1,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2702,,特殊欧洲河鳟,unique,1,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2703,,湖鳟,normal,1,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2704,,奖杯湖鳟,trophy,1,
+base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2705,,特殊湖鳟,unique,1,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2710,,斑鳟,normal,1,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2711,,奖杯斑鳟,trophy,1,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,2712,,特殊斑鳟,unique,1,
@@ -417,7 +417,7 @@ base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,3009,,特殊欧洲�
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,3016,,特殊厚唇灰鲻鱼,unique,1,
 base-03,base,fish_attract,1,4040,饲料盐基 Active Feeder,3019,,特殊欧川鲽,unique,1,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2401,,欧鳊,normal,40,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2404,,银欧鯿,normal,40,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2404,,粗鳞鳊,normal,40,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2407,,上口欧鳊,normal,40,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2410,,白眼欧鳊,normal,40,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2800,,湖拟鲤,normal,40,
@@ -433,7 +433,7 @@ base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2811,,奖杯软口�
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2213,,鲃鱼,normal,35,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2214,,奖杯鲃鱼,trophy,35,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2402,,奖杯欧鳊,trophy,35,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2405,,奖杯银欧鯿,trophy,35,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2405,,奖杯粗鳞鳊,trophy,35,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2408,,奖杯上口欧鳊,trophy,35,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2411,,奖杯白眼欧鳊,trophy,35,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2802,,特殊湖拟鲤,unique,35,
@@ -442,7 +442,7 @@ base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2812,,特殊软口�
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2215,,特殊鲃鱼,unique,30,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2200,,年轻镜鲤,young,25,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2403,,特殊欧鳊,unique,25,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2406,,特殊银欧鯿,unique,25,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2406,,特殊粗鳞鳊,unique,25,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2409,,特殊上口欧鳊,unique,25,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2412,,特殊白眼欧鳊,unique,25,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,3000,,鮈鱼,normal,25,
@@ -463,7 +463,7 @@ base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,4860,,尼罗非鱼,n
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,42,,鲤鱼,normal,17,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2201,,镜鲤,normal,17,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2204,,裸鲤,normal,17,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2207,,鲤白化症,normal,17,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2207,,幽灵鲤鱼,normal,17,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2210,,草鱼,normal,17,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2216,,白鲢,normal,17,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2219,,花鲢鱼,normal,17,
@@ -502,8 +502,8 @@ base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2202,,奖杯镜鲤,t
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2203,,特殊镜鲤,unique,10,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2205,,奖杯裸鲤,trophy,10,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2206,,特殊裸鲤,unique,10,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2208,,奖杯鲤白化症,trophy,10,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2209,,特殊鲤白化症,unique,10,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2208,,奖杯幽灵鲤鱼,trophy,10,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2209,,特殊幽灵鲤鱼,unique,10,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2211,,奖杯草鱼,trophy,10,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2212,,特殊草鱼,unique,10,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2217,,奖杯白鲢,trophy,10,
@@ -521,9 +521,9 @@ base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,4760,,特殊紫色�
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,4850,,特殊斯氏非鲫,unique,10,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,4880,,特殊尼罗非鱼,unique,10,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2301,,奖杯丁鱥,trophy,7,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2503,,赤梢鱼,normal,7,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2504,,奖杯赤梢鱼,trophy,7,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2505,,特殊赤梢鱼,unique,7,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2503,,赤稍雅罗鱼,normal,7,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2504,,奖杯赤稍雅罗鱼,trophy,7,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2505,,特殊赤稍雅罗鱼,unique,7,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2302,,特殊丁鱥,unique,5,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2000,,河鲈,normal,2,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2001,,奖杯河鲈,trophy,2,
@@ -532,12 +532,12 @@ base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2003,,白梭吻鲈,n
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2004,,奖杯白梭吻鲈,trophy,2,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2005,,独特的白梭吻鲈,unique,2,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2006,,梅花鲈,normal,2,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2700,,欧洲褐鳟,normal,2,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2701,,奖杯欧洲褐鳟,trophy,2,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2702,,特殊欧洲褐鳟,unique,2,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2703,,溪褐鳟,normal,2,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2704,,奖杯溪褐鳟,trophy,2,
-base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2705,,特殊溪褐鳟,unique,2,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2700,,欧洲河鳟,normal,2,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2701,,奖杯欧洲河鳟,trophy,2,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2702,,特殊欧洲河鳟,unique,2,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2703,,湖鳟,normal,2,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2704,,奖杯湖鳟,trophy,2,
+base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2705,,特殊湖鳟,unique,2,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2710,,斑鳟,normal,2,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2711,,奖杯斑鳟,trophy,2,
 base-04,base,fish_attract,1,4210,饲料盐基 Black Roacher,2712,,特殊斑鳟,unique,2,
@@ -559,12 +559,12 @@ base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,42,,鲤鱼,norma
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2200,,年轻镜鲤,young,40,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2201,,镜鲤,normal,40,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2204,,裸鲤,normal,40,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2207,,鲤白化症,normal,40,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2207,,幽灵鲤鱼,normal,40,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2210,,草鱼,normal,40,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2213,,鲃鱼,normal,40,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2222,,F1杂交鲤鱼,normal,40,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2401,,欧鳊,normal,40,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2404,,银欧鯿,normal,40,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2404,,粗鳞鳊,normal,40,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2407,,上口欧鳊,normal,40,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2410,,白眼欧鳊,normal,40,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2600,,银鲫,normal,40,
@@ -582,7 +582,7 @@ base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2811,,奖杯软�
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2214,,奖杯鲃鱼,trophy,35,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2223,,奖杯F1杂交鲤鱼,trophy,35,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2402,,奖杯欧鳊,trophy,35,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2405,,奖杯银欧鯿,trophy,35,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2405,,奖杯粗鳞鳊,trophy,35,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2408,,奖杯上口欧鳊,trophy,35,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2411,,奖杯白眼欧鳊,trophy,35,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2601,,奖杯银鲫,trophy,35,
@@ -593,7 +593,7 @@ base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2812,,特殊软�
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,43,,奖杯鲤鱼,trophy,30,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2202,,奖杯镜鲤,trophy,30,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2205,,奖杯裸鲤,trophy,30,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2208,,奖杯鲤白化症,trophy,30,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2208,,奖杯幽灵鲤鱼,trophy,30,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2211,,奖杯草鱼,trophy,30,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2215,,特殊鲃鱼,unique,30,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2224,,特殊F1杂交鲤鱼,unique,30,
@@ -605,7 +605,7 @@ base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,4830,,斯氏非�
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,4860,,尼罗非鱼,normal,30,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,4890,,刚果黄鱼,normal,30,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2403,,特殊欧鳊,unique,25,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2406,,特殊银欧鯿,unique,25,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2406,,特殊粗鳞鳊,unique,25,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2409,,特殊上口欧鳊,unique,25,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2412,,特殊白眼欧鳊,unique,25,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,3000,,鮈鱼,normal,25,
@@ -619,7 +619,7 @@ base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,44,,特殊鲤鱼
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2100,,年轻欧鲶,young,20,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2203,,特殊镜鲤,unique,20,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2206,,特殊裸鲤,unique,20,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2209,,特殊鲤白化症,unique,20,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2209,,特殊幽灵鲤鱼,unique,20,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2212,,特殊草鱼,unique,20,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,3005,,黑口新虾虎鱼,normal,20,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,3006,,奖杯黑口新虾虎鱼,trophy,20,
@@ -662,9 +662,9 @@ base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2511,,特殊雅�
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,3016,,特殊厚唇灰鲻鱼,unique,10,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,3019,,特殊欧川鲽,unique,10,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2301,,奖杯丁鱥,trophy,7,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2503,,赤梢鱼,normal,7,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2504,,奖杯赤梢鱼,trophy,7,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2505,,特殊赤梢鱼,unique,7,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2503,,赤稍雅罗鱼,normal,7,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2504,,奖杯赤稍雅罗鱼,trophy,7,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2505,,特殊赤稍雅罗鱼,unique,7,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2302,,特殊丁鱥,unique,5,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2000,,河鲈,normal,2,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2001,,奖杯河鲈,trophy,2,
@@ -673,12 +673,12 @@ base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2003,,白梭吻�
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2004,,奖杯白梭吻鲈,trophy,2,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2005,,独特的白梭吻鲈,unique,2,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2006,,梅花鲈,normal,2,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2700,,欧洲褐鳟,normal,2,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2701,,奖杯欧洲褐鳟,trophy,2,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2702,,特殊欧洲褐鳟,unique,2,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2703,,溪褐鳟,normal,2,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2704,,奖杯溪褐鳟,trophy,2,
-base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2705,,特殊溪褐鳟,unique,2,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2700,,欧洲河鳟,normal,2,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2701,,奖杯欧洲河鳟,trophy,2,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2702,,特殊欧洲河鳟,unique,2,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2703,,湖鳟,normal,2,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2704,,奖杯湖鳟,trophy,2,
+base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2705,,特殊湖鳟,unique,2,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2710,,斑鳟,normal,2,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2711,,奖杯斑鳟,trophy,2,
 base-05,base,fish_attract,1,4220,饲料盐基 Universal Mixture,2712,,特殊斑鳟,unique,2,
@@ -701,7 +701,7 @@ base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,42,Carp,鲤�
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2200,MirCarpY,年轻镜鲤,young,40,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2201,MirCarp,镜鲤,normal,40,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2204,NakedCarp,裸鲤,normal,40,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2207,GhostCarp,鲤白化症,normal,40,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2207,GhostCarp,幽灵鲤鱼,normal,40,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2210,GrassCarp,草鱼,normal,40,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2213,Barbel,鲃鱼,normal,40,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2222,F1Carp,F1杂交鲤鱼,normal,40,
@@ -718,12 +718,12 @@ base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,0,CaspianRoac
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,43,CarpT,奖杯鲤鱼,trophy,35,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2202,MirCarpT,奖杯镜鲤,trophy,35,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2205,NakedCarpT,奖杯裸鲤,trophy,35,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2208,GhostCarpT,奖杯鲤白化症,trophy,35,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2208,GhostCarpT,奖杯幽灵鲤鱼,trophy,35,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2211,GrassCarpT,奖杯草鱼,trophy,35,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2215,BarbelU,特殊鲃鱼,unique,35,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2223,F1CarpT,奖杯F1杂交鲤鱼,trophy,35,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2301,TenchT,奖杯丁鱥,trophy,35,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2405,SilverBreamT,奖杯银欧鯿,trophy,35,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2405,SilverBreamT,奖杯粗鳞鳊,trophy,35,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2408,BlueBreamT,奖杯上口欧鳊,trophy,35,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2411,WhiteEyeBreamT,奖杯白眼欧鳊,trophy,35,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2601,CarassiusT,奖杯银鲫,trophy,35,
@@ -736,11 +736,11 @@ base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,0,CaspianRoac
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,44,CarpU,特殊鲤鱼,unique,30,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2203,MirCarpU,特殊镜鲤,unique,30,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2206,NakedCarpU,特殊裸鲤,unique,30,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2209,GhostCarpU,特殊鲤白化症,unique,30,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2209,GhostCarpU,特殊幽灵鲤鱼,unique,30,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2212,GrassCarpU,特殊草鱼,unique,30,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2224,F1CarpU,特殊F1杂交鲤鱼,unique,30,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2302,TenchU,特殊丁鱥,unique,30,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2406,SilverBreamU,特殊银欧鯿,unique,30,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2406,SilverBreamU,特殊粗鳞鳊,unique,30,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2409,BlueBreamU,特殊上口欧鳊,unique,30,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2412,WhiteEyeBreamU,特殊白眼欧鳊,unique,30,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2602,CarassiusU,特殊银鲫,unique,30,
@@ -755,7 +755,7 @@ base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,4870,NileTila
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,4910,CongoYellowfishU,特殊刚果黄鱼,unique,30,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,0,CaspianRoach,,normal,25,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2300,Tench,丁鱥,normal,25,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2404,SilverBream,银欧鯿,normal,25,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2404,SilverBream,粗鳞鳊,normal,25,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2407,BlueBream,上口欧鳊,normal,25,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2410,WhiteEyeBream,白眼欧鳊,normal,25,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2800,Roach,湖拟鲤,normal,25,
@@ -805,9 +805,9 @@ base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2508,IdeU,特
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2511,DaceU,特殊雅罗鱼,unique,10,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,3016,ThicklipMulletU,特殊厚唇灰鲻鱼,unique,10,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,3019,FlounderU,特殊欧川鲽,unique,10,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2503,Asp,赤梢鱼,normal,7,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2504,AspT,奖杯赤梢鱼,trophy,7,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2505,AspU,特殊赤梢鱼,unique,7,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2503,Asp,赤稍雅罗鱼,normal,7,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2504,AspT,奖杯赤稍雅罗鱼,trophy,7,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2505,AspU,特殊赤稍雅罗鱼,unique,7,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,3010,Weatherfish,纵带泥鳅,normal,4,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,0,Vendace,,normal,3,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,0,VendaceT,,trophy,3,
@@ -825,12 +825,12 @@ base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2003,Zander,�
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2004,ZanderT,奖杯白梭吻鲈,trophy,3,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2005,ZanderU,独特的白梭吻鲈,unique,3,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2006,Ruffe,梅花鲈,normal,3,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2700,NSBwnTrout,欧洲褐鳟,normal,3,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2701,NSBwnTroutT,奖杯欧洲褐鳟,trophy,3,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2702,NSBwnTroutU,特殊欧洲褐鳟,unique,3,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2703,CreekBwnTrout,溪褐鳟,normal,3,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2704,CreekBwnTroutT,奖杯溪褐鳟,trophy,3,
-base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2705,CreekBwnTroutU,特殊溪褐鳟,unique,3,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2700,NSBwnTrout,欧洲河鳟,normal,3,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2701,NSBwnTroutT,奖杯欧洲河鳟,trophy,3,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2702,NSBwnTroutU,特殊欧洲河鳟,unique,3,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2703,CreekBwnTrout,湖鳟,normal,3,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2704,CreekBwnTroutT,奖杯湖鳟,trophy,3,
+base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2705,CreekBwnTroutU,特殊湖鳟,unique,3,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2710,MarbleTrout,斑鳟,normal,3,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2711,MarbleTroutT,奖杯斑鳟,trophy,3,
 base-06,base,fish_attract,1,4230,饲料盐基 Big Riverine Breamer,2712,MarbleTroutU,特殊斑鳟,unique,3,
@@ -854,13 +854,13 @@ base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,42,,鲤鱼,normal,40,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2200,,年轻镜鲤,young,40,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2201,,镜鲤,normal,40,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2204,,裸鲤,normal,40,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2207,,鲤白化症,normal,40,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2207,,幽灵鲤鱼,normal,40,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2210,,草鱼,normal,40,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,4890,,刚果黄鱼,normal,40,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,43,,奖杯鲤鱼,trophy,37,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2202,,奖杯镜鲤,trophy,37,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2205,,奖杯裸鲤,trophy,37,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2208,,奖杯鲤白化症,trophy,37,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2208,,奖杯幽灵鲤鱼,trophy,37,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2211,,奖杯草鱼,trophy,37,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2222,,F1杂交鲤鱼,normal,37,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2223,,奖杯F1杂交鲤鱼,trophy,37,
@@ -871,14 +871,14 @@ base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2604,,奖杯黑鲫,trop
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,44,,特殊鲤鱼,unique,35,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2203,,特殊镜鲤,unique,35,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2206,,特殊裸鲤,unique,35,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2209,,特殊鲤白化症,unique,35,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2209,,特殊幽灵鲤鱼,unique,35,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2212,,特殊草鱼,unique,35,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2224,,特殊F1杂交鲤鱼,unique,35,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2301,,奖杯丁鱥,trophy,35,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2401,,欧鳊,normal,35,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2402,,奖杯欧鳊,trophy,35,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2404,,银欧鯿,normal,35,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2405,,奖杯银欧鯿,trophy,35,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2404,,粗鳞鳊,normal,35,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2405,,奖杯粗鳞鳊,trophy,35,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2407,,上口欧鳊,normal,35,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2408,,奖杯上口欧鳊,trophy,35,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2410,,白眼欧鳊,normal,35,
@@ -888,7 +888,7 @@ base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2605,,特殊黑鲫,uniq
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,4900,,奖杯刚果黄鱼,trophy,35,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2302,,特殊丁鱥,unique,30,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2403,,特殊欧鳊,unique,30,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2406,,特殊银欧鯿,unique,30,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2406,,特殊粗鳞鳊,unique,30,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2409,,特殊上口欧鳊,unique,30,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2412,,特殊白眼欧鳊,unique,30,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,4910,,特殊刚果黄鱼,unique,30,
@@ -958,9 +958,9 @@ base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,4850,,特殊斯氏非�
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,4860,,尼罗非鱼,normal,10,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,4870,,奖杯尼罗非鱼,trophy,10,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,4880,,特殊尼罗非鱼,unique,10,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2503,,赤梢鱼,normal,7,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2504,,奖杯赤梢鱼,trophy,7,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2505,,特殊赤梢鱼,unique,7,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2503,,赤稍雅罗鱼,normal,7,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2504,,奖杯赤稍雅罗鱼,trophy,7,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2505,,特殊赤稍雅罗鱼,unique,7,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2000,,河鲈,normal,3,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2001,,奖杯河鲈,trophy,3,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2002,,独特河鲈,unique,3,
@@ -968,12 +968,12 @@ base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2003,,白梭吻鲈,norm
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2004,,奖杯白梭吻鲈,trophy,3,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2005,,独特的白梭吻鲈,unique,3,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2006,,梅花鲈,normal,3,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2700,,欧洲褐鳟,normal,3,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2701,,奖杯欧洲褐鳟,trophy,3,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2702,,特殊欧洲褐鳟,unique,3,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2703,,溪褐鳟,normal,3,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2704,,奖杯溪褐鳟,trophy,3,
-base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2705,,特殊溪褐鳟,unique,3,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2700,,欧洲河鳟,normal,3,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2701,,奖杯欧洲河鳟,trophy,3,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2702,,特殊欧洲河鳟,unique,3,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2703,,湖鳟,normal,3,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2704,,奖杯湖鳟,trophy,3,
+base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2705,,特殊湖鳟,unique,3,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2710,,斑鳟,normal,3,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2711,,奖杯斑鳟,trophy,3,
 base-07,base,fish_attract,1,4240,饲料盐基 Carp Rival,2712,,特殊斑鳟,unique,3,
@@ -1014,7 +1014,7 @@ base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,42,,鲤鱼,norma
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2200,,年轻镜鲤,young,30,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2201,,镜鲤,normal,30,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2204,,裸鲤,normal,30,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2207,,鲤白化症,normal,30,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2207,,幽灵鲤鱼,normal,30,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2210,,草鱼,normal,30,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,3009,,特殊欧洲鳗鲡,unique,30,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,4400,,尖齿胡鲶,normal,30,
@@ -1025,12 +1025,12 @@ base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,4520,,非洲大�
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,43,,奖杯鲤鱼,trophy,27,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2202,,奖杯镜鲤,trophy,27,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2205,,奖杯裸鲤,trophy,27,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2208,,奖杯鲤白化症,trophy,27,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2208,,奖杯幽灵鲤鱼,trophy,27,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2211,,奖杯草鱼,trophy,27,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,44,,特殊鲤鱼,unique,25,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2203,,特殊镜鲤,unique,25,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2206,,特殊裸鲤,unique,25,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2209,,特殊鲤白化症,unique,25,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2209,,特殊幽灵鲤鱼,unique,25,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2212,,特殊草鱼,unique,25,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2216,,白鲢,normal,25,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2219,,花鲢鱼,normal,25,
@@ -1046,12 +1046,12 @@ base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2218,,特殊白�
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2220,,奖杯花鲢鱼,trophy,20,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2221,,特殊花鲢鱼,unique,20,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2403,,特殊欧鳊,unique,20,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2406,,特殊银欧鯿,unique,20,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2406,,特殊粗鳞鳊,unique,20,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2409,,特殊上口欧鳊,unique,20,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2412,,特殊白眼欧鳊,unique,20,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2503,,赤梢鱼,normal,20,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2504,,奖杯赤梢鱼,trophy,20,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2505,,特殊赤梢鱼,unique,20,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2503,,赤稍雅罗鱼,normal,20,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2504,,奖杯赤稍雅罗鱼,trophy,20,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2505,,特殊赤稍雅罗鱼,unique,20,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2506,,高体雅罗鱼,normal,20,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2507,,奖杯高体雅罗鱼,trophy,20,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2508,,特殊高体雅罗鱼,unique,20,
@@ -1080,8 +1080,8 @@ base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2604,,奖杯黑�
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2224,,特殊F1杂交鲤鱼,unique,15,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2401,,欧鳊,normal,15,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2402,,奖杯欧鳊,trophy,15,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2404,,银欧鯿,normal,15,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2405,,奖杯银欧鯿,trophy,15,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2404,,粗鳞鳊,normal,15,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2405,,奖杯粗鳞鳊,trophy,15,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2407,,上口欧鳊,normal,15,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2408,,奖杯上口欧鳊,trophy,15,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2410,,白眼欧鳊,normal,15,
@@ -1116,12 +1116,12 @@ base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2003,,白梭吻�
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2004,,奖杯白梭吻鲈,trophy,3,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2005,,独特的白梭吻鲈,unique,3,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2006,,梅花鲈,normal,3,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2700,,欧洲褐鳟,normal,3,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2701,,奖杯欧洲褐鳟,trophy,3,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2702,,特殊欧洲褐鳟,unique,3,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2703,,溪褐鳟,normal,3,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2704,,奖杯溪褐鳟,trophy,3,
-base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2705,,特殊溪褐鳟,unique,3,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2700,,欧洲河鳟,normal,3,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2701,,奖杯欧洲河鳟,trophy,3,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2702,,特殊欧洲河鳟,unique,3,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2703,,湖鳟,normal,3,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2704,,奖杯湖鳟,trophy,3,
+base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2705,,特殊湖鳟,unique,3,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2710,,斑鳟,normal,3,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2711,,奖杯斑鳟,trophy,3,
 base-08,base,fish_attract,1,4250,饲料盐基 Catfish Destroyer,2712,,特殊斑鳟,unique,3,
@@ -1141,7 +1141,7 @@ base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2603,,黑鲫,normal,45,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,41,,幼鲤鱼,young,40,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,42,,鲤鱼,normal,40,
-base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2207,,鲤白化症,normal,40,
+base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2207,,幽灵鲤鱼,normal,40,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2210,,草鱼,normal,40,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2217,,奖杯白鲢,trophy,40,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2223,,奖杯F1杂交鲤鱼,trophy,40,
@@ -1150,21 +1150,21 @@ base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2601,,奖杯银鲫,trophy,40,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2604,,奖杯黑鲫,trophy,40,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,43,,奖杯鲤鱼,trophy,37,
-base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2208,,奖杯鲤白化症,trophy,37,
+base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2208,,奖杯幽灵鲤鱼,trophy,37,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2211,,奖杯草鱼,trophy,37,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,44,,特殊鲤鱼,unique,35,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2200,,年轻镜鲤,young,35,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2201,,镜鲤,normal,35,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2202,,奖杯镜鲤,trophy,35,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2204,,裸鲤,normal,35,
-base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2209,,特殊鲤白化症,unique,35,
+base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2209,,特殊幽灵鲤鱼,unique,35,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2212,,特殊草鱼,unique,35,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2224,,特殊F1杂交鲤鱼,unique,35,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2301,,奖杯丁鱥,trophy,35,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2401,,欧鳊,normal,35,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2402,,奖杯欧鳊,trophy,35,
-base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2404,,银欧鯿,normal,35,
-base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2405,,奖杯银欧鯿,trophy,35,
+base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2404,,粗鳞鳊,normal,35,
+base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2405,,奖杯粗鳞鳊,trophy,35,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2407,,上口欧鳊,normal,35,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2408,,奖杯上口欧鳊,trophy,35,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2602,,特殊银鲫,unique,35,
@@ -1175,7 +1175,7 @@ base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2218,,特殊白鲢,unique,30,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2302,,特殊丁鱥,unique,30,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2403,,特殊欧鳊,unique,30,
-base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2406,,特殊银欧鯿,unique,30,
+base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2406,,特殊粗鳞鳊,unique,30,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2409,,特殊上口欧鳊,unique,30,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2412,,特殊白眼欧鳊,unique,30,
 base-09,base,fish_attract,3,31166|31168|31171,饲料盐基「姜饼」|经典马马利加|草莓马马利加,2219,,花鲢鱼,normal,25,
@@ -1225,32 +1225,32 @@ base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2216,SilverCarp
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2222,F1Carp,F1杂交鲤鱼,normal,45,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2401,Bream,欧鳊,normal,45,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2402,BreamT,奖杯欧鳊,trophy,45,
-base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2404,SilverBream,银欧鯿,normal,45,
+base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2404,SilverBream,粗鳞鳊,normal,45,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2407,BlueBream,上口欧鳊,normal,45,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2410,WhiteEyeBream,白眼欧鳊,normal,45,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2600,Carassius,银鲫,normal,45,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2603,GoldenCarassius,黑鲫,normal,45,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,41,CarpY,幼鲤鱼,young,40,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,42,Carp,鲤鱼,normal,40,
-base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2207,GhostCarp,鲤白化症,normal,40,
+base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2207,GhostCarp,幽灵鲤鱼,normal,40,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2210,GrassCarp,草鱼,normal,40,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2217,SilverCarpT,奖杯白鲢,trophy,40,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2223,F1CarpT,奖杯F1杂交鲤鱼,trophy,40,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2300,Tench,丁鱥,normal,40,
-base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2405,SilverBreamT,奖杯银欧鯿,trophy,40,
+base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2405,SilverBreamT,奖杯粗鳞鳊,trophy,40,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2408,BlueBreamT,奖杯上口欧鳊,trophy,40,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2411,WhiteEyeBreamT,奖杯白眼欧鳊,trophy,40,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2601,CarassiusT,奖杯银鲫,trophy,40,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2604,GoldenCarassiusT,奖杯黑鲫,trophy,40,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,43,CarpT,奖杯鲤鱼,trophy,37,
-base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2208,GhostCarpT,奖杯鲤白化症,trophy,37,
+base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2208,GhostCarpT,奖杯幽灵鲤鱼,trophy,37,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2211,GrassCarpT,奖杯草鱼,trophy,37,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,44,CarpU,特殊鲤鱼,unique,35,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2200,MirCarpY,年轻镜鲤,young,35,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2201,MirCarp,镜鲤,normal,35,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2202,MirCarpT,奖杯镜鲤,trophy,35,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2204,NakedCarp,裸鲤,normal,35,
-base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2209,GhostCarpU,特殊鲤白化症,unique,35,
+base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2209,GhostCarpU,特殊幽灵鲤鱼,unique,35,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2212,GrassCarpU,特殊草鱼,unique,35,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2224,F1CarpU,特殊F1杂交鲤鱼,unique,35,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2301,TenchT,奖杯丁鱥,trophy,35,
@@ -1263,7 +1263,7 @@ base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2206,NakedCarpU
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2218,SilverCarpU,特殊白鲢,unique,30,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2302,TenchU,特殊丁鱥,unique,30,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2403,BreamU,特殊欧鳊,unique,30,
-base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2406,SilverBreamU,特殊银欧鯿,unique,30,
+base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2406,SilverBreamU,特殊粗鳞鳊,unique,30,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2409,BlueBreamU,特殊上口欧鳊,unique,30,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2412,WhiteEyeBreamU,特殊白眼欧鳊,unique,30,
 base-10,base,fish_attract,1,31167,饲料盐基「玉米泡芙」,2500,EurChub,欧鲢,normal,30,
@@ -1313,32 +1313,32 @@ base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛�
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2222,,F1杂交鲤鱼,normal,45,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2401,,欧鳊,normal,45,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2402,,奖杯欧鳊,trophy,45,
-base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2404,,银欧鯿,normal,45,
+base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2404,,粗鳞鳊,normal,45,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2407,,上口欧鳊,normal,45,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2410,,白眼欧鳊,normal,45,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2600,,银鲫,normal,45,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2603,,黑鲫,normal,45,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,41,,幼鲤鱼,young,40,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,42,,鲤鱼,normal,40,
-base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2207,,鲤白化症,normal,40,
+base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2207,,幽灵鲤鱼,normal,40,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2210,,草鱼,normal,40,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2217,,奖杯白鲢,trophy,40,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2223,,奖杯F1杂交鲤鱼,trophy,40,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2300,,丁鱥,normal,40,
-base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2405,,奖杯银欧鯿,trophy,40,
+base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2405,,奖杯粗鳞鳊,trophy,40,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2408,,奖杯上口欧鳊,trophy,40,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2411,,奖杯白眼欧鳊,trophy,40,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2601,,奖杯银鲫,trophy,40,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2604,,奖杯黑鲫,trophy,40,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,43,,奖杯鲤鱼,trophy,37,
-base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2208,,奖杯鲤白化症,trophy,37,
+base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2208,,奖杯幽灵鲤鱼,trophy,37,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2211,,奖杯草鱼,trophy,37,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,44,,特殊鲤鱼,unique,35,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2200,,年轻镜鲤,young,35,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2201,,镜鲤,normal,35,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2202,,奖杯镜鲤,trophy,35,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2204,,裸鲤,normal,35,
-base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2209,,特殊鲤白化症,unique,35,
+base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2209,,特殊幽灵鲤鱼,unique,35,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2212,,特殊草鱼,unique,35,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2224,,特殊F1杂交鲤鱼,unique,35,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2301,,奖杯丁鱥,trophy,35,
@@ -1351,7 +1351,7 @@ base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛�
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2218,,特殊白鲢,unique,30,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2302,,特殊丁鱥,unique,30,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2403,,特殊欧鳊,unique,30,
-base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2406,,特殊银欧鯿,unique,30,
+base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2406,,特殊粗鳞鳊,unique,30,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2409,,特殊上口欧鳊,unique,30,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2412,,特殊白眼欧鳊,unique,30,
 base-11,base,fish_attract,2,31172|31173,間歇泉「穆利内克斯」- 烤牛奶|間歇泉「穆利内克斯」- 水蚤,2500,,欧鲢,normal,30,
@@ -1400,32 +1400,32 @@ base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2216,Si
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2222,F1Carp,F1杂交鲤鱼,normal,45,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2401,Bream,欧鳊,normal,45,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2402,BreamT,奖杯欧鳊,trophy,45,
-base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2404,SilverBream,银欧鯿,normal,45,
+base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2404,SilverBream,粗鳞鳊,normal,45,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2407,BlueBream,上口欧鳊,normal,45,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2410,WhiteEyeBream,白眼欧鳊,normal,45,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2600,Carassius,银鲫,normal,45,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2603,GoldenCarassius,黑鲫,normal,45,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,41,CarpY,幼鲤鱼,young,40,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,42,Carp,鲤鱼,normal,40,
-base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2207,GhostCarp,鲤白化症,normal,40,
+base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2207,GhostCarp,幽灵鲤鱼,normal,40,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2210,GrassCarp,草鱼,normal,40,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2217,SilverCarpT,奖杯白鲢,trophy,40,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2223,F1CarpT,奖杯F1杂交鲤鱼,trophy,40,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2300,Tench,丁鱥,normal,40,
-base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2405,SilverBreamT,奖杯银欧鯿,trophy,40,
+base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2405,SilverBreamT,奖杯粗鳞鳊,trophy,40,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2408,BlueBreamT,奖杯上口欧鳊,trophy,40,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2411,WhiteEyeBreamT,奖杯白眼欧鳊,trophy,40,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2601,CarassiusT,奖杯银鲫,trophy,40,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2604,GoldenCarassiusT,奖杯黑鲫,trophy,40,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,43,CarpT,奖杯鲤鱼,trophy,37,
-base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2208,GhostCarpT,奖杯鲤白化症,trophy,37,
+base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2208,GhostCarpT,奖杯幽灵鲤鱼,trophy,37,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2211,GrassCarpT,奖杯草鱼,trophy,37,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,44,CarpU,特殊鲤鱼,unique,35,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2200,MirCarpY,年轻镜鲤,young,35,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2201,MirCarp,镜鲤,normal,35,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2202,MirCarpT,奖杯镜鲤,trophy,35,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2204,NakedCarp,裸鲤,normal,35,
-base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2209,GhostCarpU,特殊鲤白化症,unique,35,
+base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2209,GhostCarpU,特殊幽灵鲤鱼,unique,35,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2212,GrassCarpU,特殊草鱼,unique,35,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2224,F1CarpU,特殊F1杂交鲤鱼,unique,35,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2301,TenchT,奖杯丁鱥,trophy,35,
@@ -1438,7 +1438,7 @@ base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2206,Na
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2218,SilverCarpU,特殊白鲢,unique,30,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2302,TenchU,特殊丁鱥,unique,30,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2403,BreamU,特殊欧鳊,unique,30,
-base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2406,SilverBreamU,特殊银欧鯿,unique,30,
+base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2406,SilverBreamU,特殊粗鳞鳊,unique,30,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2409,BlueBreamU,特殊上口欧鳊,unique,30,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2412,WhiteEyeBreamU,特殊白眼欧鳊,unique,30,
 base-12,base,fish_attract,1,31174,間歇泉「穆利内克斯」- 私酒,2500,EurChub,欧鲢,normal,30,
@@ -1499,12 +1499,12 @@ aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2403,,�
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,44,,特殊鲤鱼,unique,12,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2203,,特殊镜鲤,unique,12,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2206,,特殊裸鲤,unique,12,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2209,,特殊鲤白化症,unique,12,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2209,,特殊幽灵鲤鱼,unique,12,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2212,,特殊草鱼,unique,12,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2215,,特殊鲃鱼,unique,12,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2218,,特殊白鲢,unique,12,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2221,,特殊花鲢鱼,unique,12,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2406,,特殊银欧鯿,unique,12,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2406,,特殊粗鳞鳊,unique,12,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2409,,特殊上口欧鳊,unique,12,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2412,,特殊白眼欧鳊,unique,12,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2802,,特殊湖拟鲤,unique,12,
@@ -1513,12 +1513,12 @@ aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2812,,�
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,43,,奖杯鲤鱼,trophy,11,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2202,,奖杯镜鲤,trophy,11,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2205,,奖杯裸鲤,trophy,11,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2208,,奖杯鲤白化症,trophy,11,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2208,,奖杯幽灵鲤鱼,trophy,11,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2211,,奖杯草鱼,trophy,11,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2214,,奖杯鲃鱼,trophy,11,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2217,,奖杯白鲢,trophy,11,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2220,,奖杯花鲢鱼,trophy,11,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2405,,奖杯银欧鯿,trophy,11,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2405,,奖杯粗鳞鳊,trophy,11,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2408,,奖杯上口欧鳊,trophy,11,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2411,,奖杯白眼欧鳊,trophy,11,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2801,,奖杯湖拟鲤,trophy,11,
@@ -1529,12 +1529,12 @@ aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,42,,鲤�
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2200,,年轻镜鲤,young,10,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2201,,镜鲤,normal,10,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2204,,裸鲤,normal,10,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2207,,鲤白化症,normal,10,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2207,,幽灵鲤鱼,normal,10,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2210,,草鱼,normal,10,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2213,,鲃鱼,normal,10,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2216,,白鲢,normal,10,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2219,,花鲢鱼,normal,10,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2404,,银欧鯿,normal,10,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2404,,粗鳞鳊,normal,10,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2407,,上口欧鳊,normal,10,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2410,,白眼欧鳊,normal,10,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2606,,苦味鳑鲏,normal,10,
@@ -1571,13 +1571,13 @@ aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,3017,,�
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2101,,欧鲶,normal,3,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2302,,特殊丁鱥,unique,3,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2502,,特殊欧鲢,unique,3,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2505,,特殊赤梢鱼,unique,3,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2505,,特殊赤稍雅罗鱼,unique,3,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2508,,特殊高体雅罗鱼,unique,3,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2511,,特殊雅罗鱼,unique,3,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2100,,年轻欧鲶,young,2,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2301,,奖杯丁鱥,trophy,2,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2501,,奖杯欧鲢,trophy,2,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2504,,奖杯赤梢鱼,trophy,2,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2504,,奖杯赤稍雅罗鱼,trophy,2,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2507,,奖杯高体雅罗鱼,trophy,2,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2510,,奖杯雅罗鱼,trophy,2,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2000,,河鲈,normal,1,
@@ -1589,15 +1589,15 @@ aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2005,,�
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2006,,梅花鲈,normal,1,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2300,,丁鱥,normal,1,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2500,,欧鲢,normal,1,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2503,,赤梢鱼,normal,1,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2503,,赤稍雅罗鱼,normal,1,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2506,,高体雅罗鱼,normal,1,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2509,,雅罗鱼,normal,1,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2700,,欧洲褐鳟,normal,1,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2701,,奖杯欧洲褐鳟,trophy,1,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2702,,特殊欧洲褐鳟,unique,1,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2703,,溪褐鳟,normal,1,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2704,,奖杯溪褐鳟,trophy,1,
-aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2705,,特殊溪褐鳟,unique,1,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2700,,欧洲河鳟,normal,1,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2701,,奖杯欧洲河鳟,trophy,1,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2702,,特殊欧洲河鳟,unique,1,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2703,,湖鳟,normal,1,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2704,,奖杯湖鳟,trophy,1,
+aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2705,,特殊湖鳟,unique,1,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2710,,斑鳟,normal,1,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2711,,奖杯斑鳟,trophy,1,
 aroma-01,aroma,fish_attract,1,3990,喂诱饵香味 Molasses Caramelized,2712,,特殊斑鳟,unique,1,
@@ -1622,15 +1622,15 @@ aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2810,,软口鱼,n
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2811,,奖杯软口鱼,trophy,20,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2812,,特殊软口鱼,unique,20,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2403,,特殊欧鳊,unique,12,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2406,,特殊银欧鯿,unique,12,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2406,,特殊粗鳞鳊,unique,12,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2409,,特殊上口欧鳊,unique,12,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2412,,特殊白眼欧鳊,unique,12,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2402,,奖杯欧鳊,trophy,11,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2405,,奖杯银欧鯿,trophy,11,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2405,,奖杯粗鳞鳊,trophy,11,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2408,,奖杯上口欧鳊,trophy,11,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2411,,奖杯白眼欧鳊,trophy,11,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2401,,欧鳊,normal,10,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2404,,银欧鯿,normal,10,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2404,,粗鳞鳊,normal,10,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2407,,上口欧鳊,normal,10,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2410,,白眼欧鳊,normal,10,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2224,,特殊F1杂交鲤鱼,unique,8,
@@ -1643,7 +1643,7 @@ aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2762,,特殊西�
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,44,,特殊鲤鱼,unique,6,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2203,,特殊镜鲤,unique,6,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2206,,特殊裸鲤,unique,6,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2209,,特殊鲤白化症,unique,6,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2209,,特殊幽灵鲤鱼,unique,6,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2212,,特殊草鱼,unique,6,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2215,,特殊鲃鱼,unique,6,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2218,,特殊白鲢,unique,6,
@@ -1661,7 +1661,7 @@ aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,43,,奖杯鲤鱼,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2103,,特殊欧鲶,unique,5,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2202,,奖杯镜鲤,trophy,5,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2205,,奖杯裸鲤,trophy,5,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2208,,奖杯鲤白化症,trophy,5,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2208,,奖杯幽灵鲤鱼,trophy,5,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2211,,奖杯草鱼,trophy,5,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2214,,奖杯鲃鱼,trophy,5,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2217,,奖杯白鲢,trophy,5,
@@ -1681,7 +1681,7 @@ aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2102,,奖杯欧�
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2200,,年轻镜鲤,young,4,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2201,,镜鲤,normal,4,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2204,,裸鲤,normal,4,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2207,,鲤白化症,normal,4,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2207,,幽灵鲤鱼,normal,4,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2210,,草鱼,normal,4,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2213,,鲃鱼,normal,4,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2216,,白鲢,normal,4,
@@ -1698,13 +1698,13 @@ aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,3017,,欧川鲽,n
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2101,,欧鲶,normal,3,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2302,,特殊丁鱥,unique,3,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2502,,特殊欧鲢,unique,3,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2505,,特殊赤梢鱼,unique,3,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2505,,特殊赤稍雅罗鱼,unique,3,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2508,,特殊高体雅罗鱼,unique,3,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2511,,特殊雅罗鱼,unique,3,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2100,,年轻欧鲶,young,2,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2301,,奖杯丁鱥,trophy,2,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2501,,奖杯欧鲢,trophy,2,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2504,,奖杯赤梢鱼,trophy,2,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2504,,奖杯赤稍雅罗鱼,trophy,2,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2507,,奖杯高体雅罗鱼,trophy,2,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2510,,奖杯雅罗鱼,trophy,2,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2000,,河鲈,normal,1,
@@ -1716,15 +1716,15 @@ aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2005,,独特的�
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2006,,梅花鲈,normal,1,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2300,,丁鱥,normal,1,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2500,,欧鲢,normal,1,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2503,,赤梢鱼,normal,1,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2503,,赤稍雅罗鱼,normal,1,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2506,,高体雅罗鱼,normal,1,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2509,,雅罗鱼,normal,1,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2700,,欧洲褐鳟,normal,1,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2701,,奖杯欧洲褐鳟,trophy,1,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2702,,特殊欧洲褐鳟,unique,1,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2703,,溪褐鳟,normal,1,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2704,,奖杯溪褐鳟,trophy,1,
-aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2705,,特殊溪褐鳟,unique,1,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2700,,欧洲河鳟,normal,1,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2701,,奖杯欧洲河鳟,trophy,1,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2702,,特殊欧洲河鳟,unique,1,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2703,,湖鳟,normal,1,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2704,,奖杯湖鳟,trophy,1,
+aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2705,,特殊湖鳟,unique,1,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2710,,斑鳟,normal,1,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2711,,奖杯斑鳟,trophy,1,
 aroma-02,aroma,fish_attract,1,4000,喂诱饵香味 Spicy Roach,2712,,特殊斑鳟,unique,1,
@@ -1752,7 +1752,7 @@ aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,42,,鲤鱼,norm
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2200,,年轻镜鲤,young,15,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2201,,镜鲤,normal,15,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2204,,裸鲤,normal,15,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2207,,鲤白化症,normal,15,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2207,,幽灵鲤鱼,normal,15,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2210,,草鱼,normal,15,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2213,,鲃鱼,normal,15,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2216,,白鲢,normal,15,
@@ -1760,9 +1760,9 @@ aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2219,,花鲢鱼
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2401,,欧鳊,normal,15,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2402,,奖杯欧鳊,trophy,15,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2403,,特殊欧鳊,unique,15,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2404,,银欧鯿,normal,15,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2405,,奖杯银欧鯿,trophy,15,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2406,,特殊银欧鯿,unique,15,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2404,,粗鳞鳊,normal,15,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2405,,奖杯粗鳞鳊,trophy,15,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2406,,特殊粗鳞鳊,unique,15,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2407,,上口欧鳊,normal,15,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2408,,奖杯上口欧鳊,trophy,15,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2409,,特殊上口欧鳊,unique,15,
@@ -1773,7 +1773,7 @@ aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2606,,苦味鳑
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,43,,奖杯鲤鱼,trophy,14,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2202,,奖杯镜鲤,trophy,14,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2205,,奖杯裸鲤,trophy,14,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2208,,奖杯鲤白化症,trophy,14,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2208,,奖杯幽灵鲤鱼,trophy,14,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2211,,奖杯草鱼,trophy,14,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2214,,奖杯鲃鱼,trophy,14,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2217,,奖杯白鲢,trophy,14,
@@ -1781,7 +1781,7 @@ aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2220,,奖杯花
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,44,,特殊鲤鱼,unique,13,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2203,,特殊镜鲤,unique,13,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2206,,特殊裸鲤,unique,13,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2209,,特殊鲤白化症,unique,13,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2209,,特殊幽灵鲤鱼,unique,13,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2212,,特殊草鱼,unique,13,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2215,,特殊鲃鱼,unique,13,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2218,,特殊白鲢,unique,13,
@@ -1800,7 +1800,7 @@ aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,3019,,特殊欧
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2103,,特殊欧鲶,unique,9,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2302,,特殊丁鱥,unique,9,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2502,,特殊欧鲢,unique,9,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2505,,特殊赤梢鱼,unique,9,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2505,,特殊赤稍雅罗鱼,unique,9,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2508,,特殊高体雅罗鱼,unique,9,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2511,,特殊雅罗鱼,unique,9,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,3003,,特殊欧飘鱼,unique,9,
@@ -1812,7 +1812,7 @@ aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2005,,独特的
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2102,,奖杯欧鲶,trophy,8,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2301,,奖杯丁鱥,trophy,8,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2501,,奖杯欧鲢,trophy,8,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2504,,奖杯赤梢鱼,trophy,8,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2504,,奖杯赤稍雅罗鱼,trophy,8,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2507,,奖杯高体雅罗鱼,trophy,8,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2510,,奖杯雅罗鱼,trophy,8,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2902,,特殊小体鲟,unique,8,
@@ -1828,7 +1828,7 @@ aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2004,,奖杯白
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2101,,欧鲶,normal,7,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2300,,丁鱥,normal,7,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2500,,欧鲢,normal,7,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2503,,赤梢鱼,normal,7,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2503,,赤稍雅罗鱼,normal,7,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2506,,高体雅罗鱼,normal,7,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2509,,雅罗鱼,normal,7,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2762,,特殊西伯利亚哲罗鲑,unique,7,
@@ -1848,12 +1848,12 @@ aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2006,,梅花鲈
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2100,,年轻欧鲶,young,6,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2761,,奖杯西伯利亚哲罗鲑,trophy,6,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2900,,小体鲟,normal,6,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2700,,欧洲褐鳟,normal,5,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2701,,奖杯欧洲褐鳟,trophy,5,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2702,,特殊欧洲褐鳟,unique,5,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2703,,溪褐鳟,normal,5,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2704,,奖杯溪褐鳟,trophy,5,
-aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2705,,特殊溪褐鳟,unique,5,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2700,,欧洲河鳟,normal,5,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2701,,奖杯欧洲河鳟,trophy,5,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2702,,特殊欧洲河鳟,unique,5,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2703,,湖鳟,normal,5,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2704,,奖杯湖鳟,trophy,5,
+aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2705,,特殊湖鳟,unique,5,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2710,,斑鳟,normal,5,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2711,,奖杯斑鳟,trophy,5,
 aroma-03,aroma,fish_attract,1,4010,喂诱饵香味 Sweet Crucian,2712,,特殊斑鳟,unique,5,
@@ -1871,7 +1871,7 @@ aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2401,Bream,欧鳊
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2402,BreamT,奖杯欧鳊,trophy,25,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2403,BreamU,特殊欧鳊,unique,25,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,0,CaspianRoach,,normal,20,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2404,SilverBream,银欧鯿,normal,20,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2404,SilverBream,粗鳞鳊,normal,20,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2407,BlueBream,上口欧鳊,normal,20,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2410,WhiteEyeBream,白眼欧鳊,normal,20,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2800,Roach,湖拟鲤,normal,20,
@@ -1884,7 +1884,7 @@ aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,3004,MonkeyGoby,�
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,3005,RoundGoby,黑口新虾虎鱼,normal,20,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,3012,Sleeper,葛氏鲈塘鳢,normal,20,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,0,CaspianRoachT,,trophy,17,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2405,SilverBreamT,奖杯银欧鯿,trophy,17,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2405,SilverBreamT,奖杯粗鳞鳊,trophy,17,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2408,BlueBreamT,奖杯上口欧鳊,trophy,17,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2411,WhiteEyeBreamT,奖杯白眼欧鳊,trophy,17,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2801,RoachT,奖杯湖拟鲤,trophy,17,
@@ -1894,7 +1894,7 @@ aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,3002,ZiegeT,奖�
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,3006,RoundGobyT,奖杯黑口新虾虎鱼,trophy,17,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,3013,SleeperT,奖杯葛氏鲈塘鳢,trophy,17,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,0,CaspianRoachU,,unique,15,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2406,SilverBreamU,特殊银欧鯿,unique,15,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2406,SilverBreamU,特殊粗鳞鳊,unique,15,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2409,BlueBreamU,特殊上口欧鳊,unique,15,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2412,WhiteEyeBreamU,特殊白眼欧鳊,unique,15,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2802,RoachU,特殊湖拟鲤,unique,15,
@@ -1904,7 +1904,7 @@ aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,3003,ZiegeU,特�
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,44,CarpU,特殊鲤鱼,unique,12,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2203,MirCarpU,特殊镜鲤,unique,12,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2206,NakedCarpU,特殊裸鲤,unique,12,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2209,GhostCarpU,特殊鲤白化症,unique,12,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2209,GhostCarpU,特殊幽灵鲤鱼,unique,12,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2212,GrassCarpU,特殊草鱼,unique,12,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2215,BarbelU,特殊鲃鱼,unique,12,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2218,SilverCarpU,特殊白鲢,unique,12,
@@ -1912,7 +1912,7 @@ aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2221,BigheadCarpU
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,43,CarpT,奖杯鲤鱼,trophy,11,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2202,MirCarpT,奖杯镜鲤,trophy,11,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2205,NakedCarpT,奖杯裸鲤,trophy,11,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2208,GhostCarpT,奖杯鲤白化症,trophy,11,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2208,GhostCarpT,奖杯幽灵鲤鱼,trophy,11,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2211,GrassCarpT,奖杯草鱼,trophy,11,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2214,BarbelT,奖杯鲃鱼,trophy,11,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2217,SilverCarpT,奖杯白鲢,trophy,11,
@@ -1922,7 +1922,7 @@ aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,42,Carp,鲤鱼,no
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2200,MirCarpY,年轻镜鲤,young,10,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2201,MirCarp,镜鲤,normal,10,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2204,NakedCarp,裸鲤,normal,10,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2207,GhostCarp,鲤白化症,normal,10,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2207,GhostCarp,幽灵鲤鱼,normal,10,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2210,GrassCarp,草鱼,normal,10,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2213,Barbel,鲃鱼,normal,10,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2216,SilverCarp,白鲢,normal,10,
@@ -1974,21 +1974,21 @@ aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2101,WelsCatfish,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2500,EurChub,欧鲢,normal,3,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2501,EurChubT,奖杯欧鲢,trophy,3,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2502,EurChubU,特殊欧鲢,unique,3,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2503,Asp,赤梢鱼,normal,3,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2504,AspT,奖杯赤梢鱼,trophy,3,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2505,AspU,特殊赤梢鱼,unique,3,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2503,Asp,赤稍雅罗鱼,normal,3,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2504,AspT,奖杯赤稍雅罗鱼,trophy,3,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2505,AspU,特殊赤稍雅罗鱼,unique,3,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2506,Ide,高体雅罗鱼,normal,3,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2507,IdeT,奖杯高体雅罗鱼,trophy,3,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2508,IdeU,特殊高体雅罗鱼,unique,3,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2509,Dace,雅罗鱼,normal,3,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2510,DaceT,奖杯雅罗鱼,trophy,3,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2511,DaceU,特殊雅罗鱼,unique,3,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2700,NSBwnTrout,欧洲褐鳟,normal,3,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2701,NSBwnTroutT,奖杯欧洲褐鳟,trophy,3,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2702,NSBwnTroutU,特殊欧洲褐鳟,unique,3,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2703,CreekBwnTrout,溪褐鳟,normal,3,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2704,CreekBwnTroutT,奖杯溪褐鳟,trophy,3,
-aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2705,CreekBwnTroutU,特殊溪褐鳟,unique,3,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2700,NSBwnTrout,欧洲河鳟,normal,3,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2701,NSBwnTroutT,奖杯欧洲河鳟,trophy,3,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2702,NSBwnTroutU,特殊欧洲河鳟,unique,3,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2703,CreekBwnTrout,湖鳟,normal,3,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2704,CreekBwnTroutT,奖杯湖鳟,trophy,3,
+aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2705,CreekBwnTroutU,特殊湖鳟,unique,3,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2710,MarbleTrout,斑鳟,normal,3,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2711,MarbleTroutT,奖杯斑鳟,trophy,3,
 aroma-04,aroma,fish_attract,1,4430,喂诱饵香味 Spicy Worms,2712,MarbleTroutU,特殊斑鳟,unique,3,
@@ -2014,9 +2014,9 @@ aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2203,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2204,,裸鲤,normal,25,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2205,,奖杯裸鲤,trophy,25,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2206,,特殊裸鲤,unique,25,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2207,,鲤白化症,normal,25,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2208,,奖杯鲤白化症,trophy,25,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2209,,特殊鲤白化症,unique,25,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2207,,幽灵鲤鱼,normal,25,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2208,,奖杯幽灵鲤鱼,trophy,25,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2209,,特殊幽灵鲤鱼,unique,25,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2210,,草鱼,normal,25,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2211,,奖杯草鱼,trophy,25,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2212,,特殊草鱼,unique,25,
@@ -2051,9 +2051,9 @@ aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2219,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2300,,丁鱥,normal,10,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2301,,奖杯丁鱥,trophy,10,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2302,,特殊丁鱥,unique,10,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2404,,银欧鯿,normal,10,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2405,,奖杯银欧鯿,trophy,10,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2406,,特殊银欧鯿,unique,10,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2404,,粗鳞鳊,normal,10,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2405,,奖杯粗鳞鳊,trophy,10,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2406,,特殊粗鳞鳊,unique,10,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2407,,上口欧鳊,normal,10,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2408,,奖杯上口欧鳊,trophy,10,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2409,,特殊上口欧鳊,unique,10,
@@ -2101,21 +2101,21 @@ aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2101,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2500,,欧鲢,normal,3,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2501,,奖杯欧鲢,trophy,3,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2502,,特殊欧鲢,unique,3,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2503,,赤梢鱼,normal,3,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2504,,奖杯赤梢鱼,trophy,3,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2505,,特殊赤梢鱼,unique,3,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2503,,赤稍雅罗鱼,normal,3,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2504,,奖杯赤稍雅罗鱼,trophy,3,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2505,,特殊赤稍雅罗鱼,unique,3,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2506,,高体雅罗鱼,normal,3,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2507,,奖杯高体雅罗鱼,trophy,3,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2508,,特殊高体雅罗鱼,unique,3,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2509,,雅罗鱼,normal,3,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2510,,奖杯雅罗鱼,trophy,3,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2511,,特殊雅罗鱼,unique,3,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2700,,欧洲褐鳟,normal,3,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2701,,奖杯欧洲褐鳟,trophy,3,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2702,,特殊欧洲褐鳟,unique,3,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2703,,溪褐鳟,normal,3,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2704,,奖杯溪褐鳟,trophy,3,
-aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2705,,特殊溪褐鳟,unique,3,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2700,,欧洲河鳟,normal,3,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2701,,奖杯欧洲河鳟,trophy,3,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2702,,特殊欧洲河鳟,unique,3,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2703,,湖鳟,normal,3,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2704,,奖杯湖鳟,trophy,3,
+aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2705,,特殊湖鳟,unique,3,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2710,,斑鳟,normal,3,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2711,,奖杯斑鳟,trophy,3,
 aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2712,,特殊斑鳟,unique,3,
@@ -2133,7 +2133,7 @@ aroma-05,aroma,fish_attract,1,4440,喂诱饵香味 CSL (Corn Steep Liquor),2100,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2401,Bream,欧鳊,normal,30,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2402,BreamT,奖杯欧鳊,trophy,30,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2403,BreamU,特殊欧鳊,unique,30,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2406,SilverBreamU,特殊银欧鯿,unique,21,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2406,SilverBreamU,特殊粗鳞鳊,unique,21,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2409,BlueBreamU,特殊上口欧鳊,unique,21,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2412,WhiteEyeBreamU,特殊白眼欧鳊,unique,21,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,0,CaspianRoachU,,unique,20,
@@ -2142,11 +2142,11 @@ aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,42,Carp,鲤鱼
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2200,MirCarpY,年轻镜鲤,young,20,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2201,MirCarp,镜鲤,normal,20,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2204,NakedCarp,裸鲤,normal,20,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2207,GhostCarp,鲤白化症,normal,20,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2207,GhostCarp,幽灵鲤鱼,normal,20,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2210,GrassCarp,草鱼,normal,20,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2222,F1Carp,F1杂交鲤鱼,normal,20,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2404,SilverBream,银欧鯿,normal,20,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2405,SilverBreamT,奖杯银欧鯿,trophy,20,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2404,SilverBream,粗鳞鳊,normal,20,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2405,SilverBreamT,奖杯粗鳞鳊,trophy,20,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2407,BlueBream,上口欧鳊,normal,20,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2408,BlueBreamT,奖杯上口欧鳊,trophy,20,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2410,WhiteEyeBream,白眼欧鳊,normal,20,
@@ -2159,7 +2159,7 @@ aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2812,NaseU,特
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,43,CarpT,奖杯鲤鱼,trophy,19,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2202,MirCarpT,奖杯镜鲤,trophy,19,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2205,NakedCarpT,奖杯裸鲤,trophy,19,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2208,GhostCarpT,奖杯鲤白化症,trophy,19,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2208,GhostCarpT,奖杯幽灵鲤鱼,trophy,19,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2211,GrassCarpT,奖杯草鱼,trophy,19,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2223,F1CarpT,奖杯F1杂交鲤鱼,trophy,19,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2601,CarassiusT,奖杯银鲫,trophy,19,
@@ -2167,7 +2167,7 @@ aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2604,GoldenCar
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,44,CarpU,特殊鲤鱼,unique,18,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2203,MirCarpU,特殊镜鲤,unique,18,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2206,NakedCarpU,特殊裸鲤,unique,18,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2209,GhostCarpU,特殊鲤白化症,unique,18,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2209,GhostCarpU,特殊幽灵鲤鱼,unique,18,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2212,GrassCarpU,特殊草鱼,unique,18,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2224,F1CarpU,特殊F1杂交鲤鱼,unique,18,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2602,CarassiusU,特殊银鲫,unique,18,
@@ -2240,21 +2240,21 @@ aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2101,WelsCatfi
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2500,EurChub,欧鲢,normal,3,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2501,EurChubT,奖杯欧鲢,trophy,3,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2502,EurChubU,特殊欧鲢,unique,3,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2503,Asp,赤梢鱼,normal,3,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2504,AspT,奖杯赤梢鱼,trophy,3,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2505,AspU,特殊赤梢鱼,unique,3,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2503,Asp,赤稍雅罗鱼,normal,3,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2504,AspT,奖杯赤稍雅罗鱼,trophy,3,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2505,AspU,特殊赤稍雅罗鱼,unique,3,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2506,Ide,高体雅罗鱼,normal,3,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2507,IdeT,奖杯高体雅罗鱼,trophy,3,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2508,IdeU,特殊高体雅罗鱼,unique,3,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2509,Dace,雅罗鱼,normal,3,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2510,DaceT,奖杯雅罗鱼,trophy,3,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2511,DaceU,特殊雅罗鱼,unique,3,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2700,NSBwnTrout,欧洲褐鳟,normal,3,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2701,NSBwnTroutT,奖杯欧洲褐鳟,trophy,3,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2702,NSBwnTroutU,特殊欧洲褐鳟,unique,3,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2703,CreekBwnTrout,溪褐鳟,normal,3,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2704,CreekBwnTroutT,奖杯溪褐鳟,trophy,3,
-aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2705,CreekBwnTroutU,特殊溪褐鳟,unique,3,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2700,NSBwnTrout,欧洲河鳟,normal,3,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2701,NSBwnTroutT,奖杯欧洲河鳟,trophy,3,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2702,NSBwnTroutU,特殊欧洲河鳟,unique,3,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2703,CreekBwnTrout,湖鳟,normal,3,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2704,CreekBwnTroutT,奖杯湖鳟,trophy,3,
+aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2705,CreekBwnTroutU,特殊湖鳟,unique,3,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2710,MarbleTrout,斑鳟,normal,3,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2711,MarbleTroutT,奖杯斑鳟,trophy,3,
 aroma-06,aroma,fish_attract,1,4450,喂诱饵香味 BigBream Spicy,2712,MarbleTroutU,特殊斑鳟,unique,3,
@@ -2280,9 +2280,9 @@ aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2203,,�
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2204,,裸鲤,normal,30,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2205,,奖杯裸鲤,trophy,30,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2206,,特殊裸鲤,unique,30,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2207,,鲤白化症,normal,30,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2208,,奖杯鲤白化症,trophy,30,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2209,,特殊鲤白化症,unique,30,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2207,,幽灵鲤鱼,normal,30,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2208,,奖杯幽灵鲤鱼,trophy,30,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2209,,特殊幽灵鲤鱼,unique,30,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2210,,草鱼,normal,30,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2211,,奖杯草鱼,trophy,30,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2212,,特殊草鱼,unique,30,
@@ -2292,16 +2292,16 @@ aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2403,,�
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2213,,鲃鱼,normal,20,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2214,,奖杯鲃鱼,trophy,20,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2215,,特殊鲃鱼,unique,20,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2404,,银欧鯿,normal,20,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2404,,粗鳞鳊,normal,20,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2407,,上口欧鳊,normal,20,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2410,,白眼欧鳊,normal,20,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2405,,奖杯银欧鯿,trophy,19,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2405,,奖杯粗鳞鳊,trophy,19,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2408,,奖杯上口欧鳊,trophy,19,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2411,,奖杯白眼欧鳊,trophy,19,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2222,,F1杂交鲤鱼,normal,18,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2223,,奖杯F1杂交鲤鱼,trophy,18,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2224,,特殊F1杂交鲤鱼,unique,18,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2406,,特殊银欧鯿,unique,18,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2406,,特殊粗鳞鳊,unique,18,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2409,,特殊上口欧鳊,unique,18,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2412,,特殊白眼欧鳊,unique,18,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2600,,银鲫,normal,18,
@@ -2347,9 +2347,9 @@ aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2103,,�
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2300,,丁鱥,normal,5,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2301,,奖杯丁鱥,trophy,5,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2302,,特殊丁鱥,unique,5,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2503,,赤梢鱼,normal,5,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2504,,奖杯赤梢鱼,trophy,5,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2505,,特殊赤梢鱼,unique,5,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2503,,赤稍雅罗鱼,normal,5,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2504,,奖杯赤稍雅罗鱼,trophy,5,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2505,,特殊赤稍雅罗鱼,unique,5,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2760,,西伯利亚哲罗鲑,normal,5,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2761,,奖杯西伯利亚哲罗鲑,trophy,5,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2762,,特殊西伯利亚哲罗鲑,unique,5,
@@ -2376,12 +2376,12 @@ aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2004,,�
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2005,,独特的白梭吻鲈,unique,3,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2006,,梅花鲈,normal,3,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2101,,欧鲶,normal,3,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2700,,欧洲褐鳟,normal,3,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2701,,奖杯欧洲褐鳟,trophy,3,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2702,,特殊欧洲褐鳟,unique,3,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2703,,溪褐鳟,normal,3,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2704,,奖杯溪褐鳟,trophy,3,
-aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2705,,特殊溪褐鳟,unique,3,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2700,,欧洲河鳟,normal,3,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2701,,奖杯欧洲河鳟,trophy,3,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2702,,特殊欧洲河鳟,unique,3,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2703,,湖鳟,normal,3,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2704,,奖杯湖鳟,trophy,3,
+aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2705,,特殊湖鳟,unique,3,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2710,,斑鳟,normal,3,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2711,,奖杯斑鳟,trophy,3,
 aroma-07,aroma,fish_attract,1,9380,喂诱饵香味 Tutti Frutti Supreme,2712,,特殊斑鳟,unique,3,
@@ -2407,9 +2407,9 @@ aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2203,MirCar
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2204,NakedCarp,裸鲤,normal,30,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2205,NakedCarpT,奖杯裸鲤,trophy,30,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2206,NakedCarpU,特殊裸鲤,unique,30,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2207,GhostCarp,鲤白化症,normal,30,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2208,GhostCarpT,奖杯鲤白化症,trophy,30,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2209,GhostCarpU,特殊鲤白化症,unique,30,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2207,GhostCarp,幽灵鲤鱼,normal,30,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2208,GhostCarpT,奖杯幽灵鲤鱼,trophy,30,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2209,GhostCarpU,特殊幽灵鲤鱼,unique,30,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2210,GrassCarp,草鱼,normal,30,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2211,GrassCarpT,奖杯草鱼,trophy,30,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2212,GrassCarpU,特殊草鱼,unique,30,
@@ -2419,16 +2419,16 @@ aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2215,Barbel
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2401,Bream,欧鳊,normal,25,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2402,BreamT,奖杯欧鳊,trophy,24,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2403,BreamU,特殊欧鳊,unique,23,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2404,SilverBream,银欧鯿,normal,20,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2404,SilverBream,粗鳞鳊,normal,20,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2407,BlueBream,上口欧鳊,normal,20,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2410,WhiteEyeBream,白眼欧鳊,normal,20,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2405,SilverBreamT,奖杯银欧鯿,trophy,19,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2405,SilverBreamT,奖杯粗鳞鳊,trophy,19,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2408,BlueBreamT,奖杯上口欧鳊,trophy,19,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2411,WhiteEyeBreamT,奖杯白眼欧鳊,trophy,19,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2222,F1Carp,F1杂交鲤鱼,normal,18,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2223,F1CarpT,奖杯F1杂交鲤鱼,trophy,18,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2224,F1CarpU,特殊F1杂交鲤鱼,unique,18,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2406,SilverBreamU,特殊银欧鯿,unique,18,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2406,SilverBreamU,特殊粗鳞鳊,unique,18,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2409,BlueBreamU,特殊上口欧鳊,unique,18,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2412,WhiteEyeBreamU,特殊白眼欧鳊,unique,18,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2600,Carassius,银鲫,normal,18,
@@ -2483,9 +2483,9 @@ aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2103,WelsCa
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2300,Tench,丁鱥,normal,5,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2301,TenchT,奖杯丁鱥,trophy,5,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2302,TenchU,特殊丁鱥,unique,5,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2503,Asp,赤梢鱼,normal,5,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2504,AspT,奖杯赤梢鱼,trophy,5,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2505,AspU,特殊赤梢鱼,unique,5,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2503,Asp,赤稍雅罗鱼,normal,5,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2504,AspT,奖杯赤稍雅罗鱼,trophy,5,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2505,AspU,特殊赤稍雅罗鱼,unique,5,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2760,Taimen,西伯利亚哲罗鲑,normal,5,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2761,TaimenT,奖杯西伯利亚哲罗鲑,trophy,5,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2762,TaimenU,特殊西伯利亚哲罗鲑,unique,5,
@@ -2515,12 +2515,12 @@ aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2004,Zander
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2005,ZanderU,独特的白梭吻鲈,unique,3,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2006,Ruffe,梅花鲈,normal,3,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2101,WelsCatfish,欧鲶,normal,3,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2700,NSBwnTrout,欧洲褐鳟,normal,3,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2701,NSBwnTroutT,奖杯欧洲褐鳟,trophy,3,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2702,NSBwnTroutU,特殊欧洲褐鳟,unique,3,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2703,CreekBwnTrout,溪褐鳟,normal,3,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2704,CreekBwnTroutT,奖杯溪褐鳟,trophy,3,
-aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2705,CreekBwnTroutU,特殊溪褐鳟,unique,3,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2700,NSBwnTrout,欧洲河鳟,normal,3,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2701,NSBwnTroutT,奖杯欧洲河鳟,trophy,3,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2702,NSBwnTroutU,特殊欧洲河鳟,unique,3,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2703,CreekBwnTrout,湖鳟,normal,3,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2704,CreekBwnTroutT,奖杯湖鳟,trophy,3,
+aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2705,CreekBwnTroutU,特殊湖鳟,unique,3,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2710,MarbleTrout,斑鳟,normal,3,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2711,MarbleTroutT,奖杯斑鳟,trophy,3,
 aroma-08,aroma,fish_attract,1,9390,喂诱饵香味 X Flavour Supreme,2712,MarbleTroutU,特殊斑鳟,unique,3,
@@ -2546,9 +2546,9 @@ aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|�
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2204,,裸鲤,normal,30,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2205,,奖杯裸鲤,trophy,30,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2206,,特殊裸鲤,unique,30,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2207,,鲤白化症,normal,30,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2208,,奖杯鲤白化症,trophy,30,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2209,,特殊鲤白化症,unique,30,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2207,,幽灵鲤鱼,normal,30,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2208,,奖杯幽灵鲤鱼,trophy,30,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2209,,特殊幽灵鲤鱼,unique,30,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2210,,草鱼,normal,30,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2211,,奖杯草鱼,trophy,30,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2212,,特殊草鱼,unique,30,
@@ -2558,13 +2558,13 @@ aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|�
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2401,,欧鳊,normal,25,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2402,,奖杯欧鳊,trophy,24,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2403,,特殊欧鳊,unique,23,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2404,,银欧鯿,normal,20,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2404,,粗鳞鳊,normal,20,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2407,,上口欧鳊,normal,20,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2410,,白眼欧鳊,normal,20,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2405,,奖杯银欧鯿,trophy,19,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2405,,奖杯粗鳞鳊,trophy,19,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2408,,奖杯上口欧鳊,trophy,19,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2411,,奖杯白眼欧鳊,trophy,19,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2406,,特殊银欧鯿,unique,18,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2406,,特殊粗鳞鳊,unique,18,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2409,,特殊上口欧鳊,unique,18,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2412,,特殊白眼欧鳊,unique,18,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2222,,F1杂交鲤鱼,normal,15,
@@ -2613,9 +2613,9 @@ aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|�
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2300,,丁鱥,normal,5,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2301,,奖杯丁鱥,trophy,5,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2302,,特殊丁鱥,unique,5,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2503,,赤梢鱼,normal,5,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2504,,奖杯赤梢鱼,trophy,5,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2505,,特殊赤梢鱼,unique,5,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2503,,赤稍雅罗鱼,normal,5,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2504,,奖杯赤稍雅罗鱼,trophy,5,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2505,,特殊赤稍雅罗鱼,unique,5,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2760,,西伯利亚哲罗鲑,normal,5,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2761,,奖杯西伯利亚哲罗鲑,trophy,5,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2762,,特殊西伯利亚哲罗鲑,unique,5,
@@ -2642,12 +2642,12 @@ aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|�
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2005,,独特的白梭吻鲈,unique,3,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2006,,梅花鲈,normal,3,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2101,,欧鲶,normal,3,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2700,,欧洲褐鳟,normal,3,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2701,,奖杯欧洲褐鳟,trophy,3,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2702,,特殊欧洲褐鳟,unique,3,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2703,,溪褐鳟,normal,3,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2704,,奖杯溪褐鳟,trophy,3,
-aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2705,,特殊溪褐鳟,unique,3,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2700,,欧洲河鳟,normal,3,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2701,,奖杯欧洲河鳟,trophy,3,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2702,,特殊欧洲河鳟,unique,3,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2703,,湖鳟,normal,3,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2704,,奖杯湖鳟,trophy,3,
+aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2705,,特殊湖鳟,unique,3,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2710,,斑鳟,normal,3,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2711,,奖杯斑鳟,trophy,3,
 aroma-09,aroma,fish_attract,2,9400|31175,喂诱饵香味 Giant Octopus Supreme|磷虾油,2712,,特殊斑鳟,unique,3,
@@ -2673,9 +2673,9 @@ aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2203,,特殊镜鲤,unique,2
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2204,,裸鲤,normal,25,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2205,,奖杯裸鲤,trophy,25,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2206,,特殊裸鲤,unique,25,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2207,,鲤白化症,normal,25,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2208,,奖杯鲤白化症,trophy,25,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2209,,特殊鲤白化症,unique,25,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2207,,幽灵鲤鱼,normal,25,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2208,,奖杯幽灵鲤鱼,trophy,25,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2209,,特殊幽灵鲤鱼,unique,25,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2210,,草鱼,normal,25,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2211,,奖杯草鱼,trophy,25,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2212,,特殊草鱼,unique,25,
@@ -2690,8 +2690,8 @@ aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2224,,特殊F1杂交鲤鱼,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2401,,欧鳊,normal,15,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2402,,奖杯欧鳊,trophy,15,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2403,,特殊欧鳊,unique,15,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2404,,银欧鯿,normal,15,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2405,,奖杯银欧鯿,trophy,15,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2404,,粗鳞鳊,normal,15,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2405,,奖杯粗鳞鳊,trophy,15,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2407,,上口欧鳊,normal,15,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2408,,奖杯上口欧鳊,trophy,15,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2410,,白眼欧鳊,normal,15,
@@ -2716,7 +2716,7 @@ aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2219,,花鲢鱼,normal,10,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2300,,丁鱥,normal,10,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2301,,奖杯丁鱥,trophy,10,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2302,,特殊丁鱥,unique,10,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2406,,特殊银欧鯿,unique,10,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2406,,特殊粗鳞鳊,unique,10,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2409,,特殊上口欧鳊,unique,10,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2412,,特殊白眼欧鳊,unique,10,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2800,,湖拟鲤,normal,10,
@@ -2759,20 +2759,20 @@ aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,5336,,特殊纵带泥鳅,un
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,3003,,特殊欧飘鱼,unique,5,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2501,,奖杯欧鲢,trophy,3,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2502,,特殊欧鲢,unique,3,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2503,,赤梢鱼,normal,3,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2504,,奖杯赤梢鱼,trophy,3,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2505,,特殊赤梢鱼,unique,3,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2503,,赤稍雅罗鱼,normal,3,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2504,,奖杯赤稍雅罗鱼,trophy,3,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2505,,特殊赤稍雅罗鱼,unique,3,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2507,,奖杯高体雅罗鱼,trophy,3,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2508,,特殊高体雅罗鱼,unique,3,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2509,,雅罗鱼,normal,3,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2510,,奖杯雅罗鱼,trophy,3,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2511,,特殊雅罗鱼,unique,3,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2700,,欧洲褐鳟,normal,3,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2701,,奖杯欧洲褐鳟,trophy,3,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2702,,特殊欧洲褐鳟,unique,3,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2703,,溪褐鳟,normal,3,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2704,,奖杯溪褐鳟,trophy,3,
-aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2705,,特殊溪褐鳟,unique,3,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2700,,欧洲河鳟,normal,3,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2701,,奖杯欧洲河鳟,trophy,3,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2702,,特殊欧洲河鳟,unique,3,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2703,,湖鳟,normal,3,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2704,,奖杯湖鳟,trophy,3,
+aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2705,,特殊湖鳟,unique,3,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2710,,斑鳟,normal,3,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2711,,奖杯斑鳟,trophy,3,
 aroma-10,aroma,fish_attract,1,31165,Delta 蒜-鯽屬,2712,,特殊斑鳟,unique,3,
@@ -2790,9 +2790,9 @@ particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2203,MirC
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2204,NakedCarp,裸鲤,normal,,1.3
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2205,NakedCarpT,奖杯裸鲤,trophy,,1.3
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2206,NakedCarpU,特殊裸鲤,unique,,1.3
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2207,GhostCarp,鲤白化症,normal,,1.3
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2208,GhostCarpT,奖杯鲤白化症,trophy,,1.3
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2209,GhostCarpU,特殊鲤白化症,unique,,1.3
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2207,GhostCarp,幽灵鲤鱼,normal,,1.3
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2208,GhostCarpT,奖杯幽灵鲤鱼,trophy,,1.3
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2209,GhostCarpU,特殊幽灵鲤鱼,unique,,1.3
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2210,GrassCarp,草鱼,normal,,1.3
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2211,GrassCarpT,奖杯草鱼,trophy,,1.3
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2212,GrassCarpU,特殊草鱼,unique,,1.3
@@ -2808,9 +2808,9 @@ particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2221,Bigh
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2401,Bream,欧鳊,normal,,1.3
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2402,BreamT,奖杯欧鳊,trophy,,1.3
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2403,BreamU,特殊欧鳊,unique,,1.3
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2404,SilverBream,银欧鯿,normal,,1.3
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2405,SilverBreamT,奖杯银欧鯿,trophy,,1.3
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2406,SilverBreamU,特殊银欧鯿,unique,,1.3
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2404,SilverBream,粗鳞鳊,normal,,1.3
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2405,SilverBreamT,奖杯粗鳞鳊,trophy,,1.3
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2406,SilverBreamU,特殊粗鳞鳊,unique,,1.3
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2407,BlueBream,上口欧鳊,normal,,1.3
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2408,BlueBreamT,奖杯上口欧鳊,trophy,,1.3
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2409,BlueBreamU,特殊上口欧鳊,unique,,1.3
@@ -2853,21 +2853,21 @@ particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2302,Tenc
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2500,EurChub,欧鲢,normal,,1.1
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2501,EurChubT,奖杯欧鲢,trophy,,1.1
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2502,EurChubU,特殊欧鲢,unique,,1.1
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2503,Asp,赤梢鱼,normal,,1.1
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2504,AspT,奖杯赤梢鱼,trophy,,1.1
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2505,AspU,特殊赤梢鱼,unique,,1.1
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2503,Asp,赤稍雅罗鱼,normal,,1.1
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2504,AspT,奖杯赤稍雅罗鱼,trophy,,1.1
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2505,AspU,特殊赤稍雅罗鱼,unique,,1.1
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2506,Ide,高体雅罗鱼,normal,,1.1
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2507,IdeT,奖杯高体雅罗鱼,trophy,,1.1
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2508,IdeU,特殊高体雅罗鱼,unique,,1.1
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2509,Dace,雅罗鱼,normal,,1.1
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2510,DaceT,奖杯雅罗鱼,trophy,,1.1
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2511,DaceU,特殊雅罗鱼,unique,,1.1
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2700,NSBwnTrout,欧洲褐鳟,normal,,1.1
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2701,NSBwnTroutT,奖杯欧洲褐鳟,trophy,,1.1
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2702,NSBwnTroutU,特殊欧洲褐鳟,unique,,1.1
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2703,CreekBwnTrout,溪褐鳟,normal,,1.1
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2704,CreekBwnTroutT,奖杯溪褐鳟,trophy,,1.1
-particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2705,CreekBwnTroutU,特殊溪褐鳟,unique,,1.1
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2700,NSBwnTrout,欧洲河鳟,normal,,1.1
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2701,NSBwnTroutT,奖杯欧洲河鳟,trophy,,1.1
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2702,NSBwnTroutU,特殊欧洲河鳟,unique,,1.1
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2703,CreekBwnTrout,湖鳟,normal,,1.1
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2704,CreekBwnTroutT,奖杯湖鳟,trophy,,1.1
+particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2705,CreekBwnTroutU,特殊湖鳟,unique,,1.1
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2710,MarbleTrout,斑鳟,normal,,1.1
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2711,MarbleTroutT,奖杯斑鳟,trophy,,1.1
 particle-01,particle,bite_influence,1,4050,喂诱饵粒子 Oilcake-Pea,2712,MarbleTroutU,特殊斑鳟,unique,,1.1
@@ -2926,9 +2926,9 @@ particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2203,MirCar
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2204,NakedCarp,裸鲤,normal,,1.3
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2205,NakedCarpT,奖杯裸鲤,trophy,,1.3
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2206,NakedCarpU,特殊裸鲤,unique,,1.3
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2207,GhostCarp,鲤白化症,normal,,1.3
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2208,GhostCarpT,奖杯鲤白化症,trophy,,1.3
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2209,GhostCarpU,特殊鲤白化症,unique,,1.3
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2207,GhostCarp,幽灵鲤鱼,normal,,1.3
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2208,GhostCarpT,奖杯幽灵鲤鱼,trophy,,1.3
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2209,GhostCarpU,特殊幽灵鲤鱼,unique,,1.3
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2210,GrassCarp,草鱼,normal,,1.3
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2211,GrassCarpT,奖杯草鱼,trophy,,1.3
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2212,GrassCarpU,特殊草鱼,unique,,1.3
@@ -2944,9 +2944,9 @@ particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2221,Bighea
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2401,Bream,欧鳊,normal,,1.3
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2402,BreamT,奖杯欧鳊,trophy,,1.3
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2403,BreamU,特殊欧鳊,unique,,1.3
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2404,SilverBream,银欧鯿,normal,,1.3
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2405,SilverBreamT,奖杯银欧鯿,trophy,,1.3
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2406,SilverBreamU,特殊银欧鯿,unique,,1.3
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2404,SilverBream,粗鳞鳊,normal,,1.3
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2405,SilverBreamT,奖杯粗鳞鳊,trophy,,1.3
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2406,SilverBreamU,特殊粗鳞鳊,unique,,1.3
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2407,BlueBream,上口欧鳊,normal,,1.3
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2408,BlueBreamT,奖杯上口欧鳊,trophy,,1.3
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2409,BlueBreamU,特殊上口欧鳊,unique,,1.3
@@ -2992,21 +2992,21 @@ particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2302,TenchU
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2500,EurChub,欧鲢,normal,,1.1
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2501,EurChubT,奖杯欧鲢,trophy,,1.1
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2502,EurChubU,特殊欧鲢,unique,,1.1
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2503,Asp,赤梢鱼,normal,,1.1
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2504,AspT,奖杯赤梢鱼,trophy,,1.1
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2505,AspU,特殊赤梢鱼,unique,,1.1
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2503,Asp,赤稍雅罗鱼,normal,,1.1
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2504,AspT,奖杯赤稍雅罗鱼,trophy,,1.1
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2505,AspU,特殊赤稍雅罗鱼,unique,,1.1
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2506,Ide,高体雅罗鱼,normal,,1.1
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2507,IdeT,奖杯高体雅罗鱼,trophy,,1.1
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2508,IdeU,特殊高体雅罗鱼,unique,,1.1
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2509,Dace,雅罗鱼,normal,,1.1
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2510,DaceT,奖杯雅罗鱼,trophy,,1.1
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2511,DaceU,特殊雅罗鱼,unique,,1.1
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2700,NSBwnTrout,欧洲褐鳟,normal,,1.1
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2701,NSBwnTroutT,奖杯欧洲褐鳟,trophy,,1.1
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2702,NSBwnTroutU,特殊欧洲褐鳟,unique,,1.1
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2703,CreekBwnTrout,溪褐鳟,normal,,1.1
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2704,CreekBwnTroutT,奖杯溪褐鳟,trophy,,1.1
-particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2705,CreekBwnTroutU,特殊溪褐鳟,unique,,1.1
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2700,NSBwnTrout,欧洲河鳟,normal,,1.1
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2701,NSBwnTroutT,奖杯欧洲河鳟,trophy,,1.1
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2702,NSBwnTroutU,特殊欧洲河鳟,unique,,1.1
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2703,CreekBwnTrout,湖鳟,normal,,1.1
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2704,CreekBwnTroutT,奖杯湖鳟,trophy,,1.1
+particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2705,CreekBwnTroutU,特殊湖鳟,unique,,1.1
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2710,MarbleTrout,斑鳟,normal,,1.1
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2711,MarbleTroutT,奖杯斑鳟,trophy,,1.1
 particle-02,particle,bite_influence,1,4060,喂诱饵粒子 Hemp-Corn,2712,MarbleTroutU,特殊斑鳟,unique,,1.1
@@ -3057,9 +3057,9 @@ particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2302,
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2500,,欧鲢,normal,,1.25
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2501,,奖杯欧鲢,trophy,,1.25
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2502,,特殊欧鲢,unique,,1.25
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2503,,赤梢鱼,normal,,1.25
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2504,,奖杯赤梢鱼,trophy,,1.25
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2505,,特殊赤梢鱼,unique,,1.25
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2503,,赤稍雅罗鱼,normal,,1.25
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2504,,奖杯赤稍雅罗鱼,trophy,,1.25
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2505,,特殊赤稍雅罗鱼,unique,,1.25
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2506,,高体雅罗鱼,normal,,1.25
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2507,,奖杯高体雅罗鱼,trophy,,1.25
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2508,,特殊高体雅罗鱼,unique,,1.25
@@ -3081,9 +3081,9 @@ particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2203,
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2204,,裸鲤,normal,,1.2
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2205,,奖杯裸鲤,trophy,,1.2
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2206,,特殊裸鲤,unique,,1.2
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2207,,鲤白化症,normal,,1.2
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2208,,奖杯鲤白化症,trophy,,1.2
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2209,,特殊鲤白化症,unique,,1.2
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2207,,幽灵鲤鱼,normal,,1.2
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2208,,奖杯幽灵鲤鱼,trophy,,1.2
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2209,,特殊幽灵鲤鱼,unique,,1.2
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2210,,草鱼,normal,,1.2
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2211,,奖杯草鱼,trophy,,1.2
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2212,,特殊草鱼,unique,,1.2
@@ -3099,9 +3099,9 @@ particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2221,
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2401,,欧鳊,normal,,1.2
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2402,,奖杯欧鳊,trophy,,1.2
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2403,,特殊欧鳊,unique,,1.2
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2404,,银欧鯿,normal,,1.2
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2405,,奖杯银欧鯿,trophy,,1.2
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2406,,特殊银欧鯿,unique,,1.2
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2404,,粗鳞鳊,normal,,1.2
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2405,,奖杯粗鳞鳊,trophy,,1.2
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2406,,特殊粗鳞鳊,unique,,1.2
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2407,,上口欧鳊,normal,,1.2
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2408,,奖杯上口欧鳊,trophy,,1.2
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2409,,特殊上口欧鳊,unique,,1.2
@@ -3136,12 +3136,12 @@ particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2003,
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2004,,奖杯白梭吻鲈,trophy,,1.15
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2005,,独特的白梭吻鲈,unique,,1.15
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2006,,梅花鲈,normal,,1.15
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2700,,欧洲褐鳟,normal,,1.15
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2701,,奖杯欧洲褐鳟,trophy,,1.15
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2702,,特殊欧洲褐鳟,unique,,1.15
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2703,,溪褐鳟,normal,,1.15
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2704,,奖杯溪褐鳟,trophy,,1.15
-particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2705,,特殊溪褐鳟,unique,,1.15
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2700,,欧洲河鳟,normal,,1.15
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2701,,奖杯欧洲河鳟,trophy,,1.15
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2702,,特殊欧洲河鳟,unique,,1.15
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2703,,湖鳟,normal,,1.15
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2704,,奖杯湖鳟,trophy,,1.15
+particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2705,,特殊湖鳟,unique,,1.15
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2710,,斑鳟,normal,,1.15
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2711,,奖杯斑鳟,trophy,,1.15
 particle-03,particle,bite_influence,1,4070,喂诱饵粒子 Pastonchino mix,2712,,特殊斑鳟,unique,,1.15
@@ -3187,9 +3187,9 @@ particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2302,
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2401,,欧鳊,normal,,1.25
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2402,,奖杯欧鳊,trophy,,1.25
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2403,,特殊欧鳊,unique,,1.25
-particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2404,,银欧鯿,normal,,1.25
-particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2405,,奖杯银欧鯿,trophy,,1.25
-particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2406,,特殊银欧鯿,unique,,1.25
+particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2404,,粗鳞鳊,normal,,1.25
+particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2405,,奖杯粗鳞鳊,trophy,,1.25
+particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2406,,特殊粗鳞鳊,unique,,1.25
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2407,,上口欧鳊,normal,,1.25
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2408,,奖杯上口欧鳊,trophy,,1.25
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2409,,特殊上口欧鳊,unique,,1.25
@@ -3199,9 +3199,9 @@ particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2412,
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2500,,欧鲢,normal,,1.25
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2501,,奖杯欧鲢,trophy,,1.25
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2502,,特殊欧鲢,unique,,1.25
-particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2503,,赤梢鱼,normal,,1.25
-particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2504,,奖杯赤梢鱼,trophy,,1.25
-particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2505,,特殊赤梢鱼,unique,,1.25
+particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2503,,赤稍雅罗鱼,normal,,1.25
+particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2504,,奖杯赤稍雅罗鱼,trophy,,1.25
+particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2505,,特殊赤稍雅罗鱼,unique,,1.25
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2506,,高体雅罗鱼,normal,,1.25
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2507,,奖杯高体雅罗鱼,trophy,,1.25
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2508,,特殊高体雅罗鱼,unique,,1.25
@@ -3221,9 +3221,9 @@ particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2203,
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2204,,裸鲤,normal,,1.2
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2205,,奖杯裸鲤,trophy,,1.2
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2206,,特殊裸鲤,unique,,1.2
-particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2207,,鲤白化症,normal,,1.2
-particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2208,,奖杯鲤白化症,trophy,,1.2
-particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2209,,特殊鲤白化症,unique,,1.2
+particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2207,,幽灵鲤鱼,normal,,1.2
+particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2208,,奖杯幽灵鲤鱼,trophy,,1.2
+particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2209,,特殊幽灵鲤鱼,unique,,1.2
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2213,,鲃鱼,normal,,1.2
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2214,,奖杯鲃鱼,trophy,,1.2
 particle-04,particle,bite_influence,1,31177,喂诱饵粒子小米和大麻,2215,,特殊鲃鱼,unique,,1.2
@@ -3254,7 +3254,7 @@ particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,44,,特殊�
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2200,,年轻镜鲤,young,,1.25
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2201,,镜鲤,normal,,1.25
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2204,,裸鲤,normal,,1.25
-particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2207,,鲤白化症,normal,,1.25
+particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2207,,幽灵鲤鱼,normal,,1.25
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2210,,草鱼,normal,,1.25
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2211,,奖杯草鱼,trophy,,1.25
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2212,,特殊草鱼,unique,,1.25
@@ -3266,9 +3266,9 @@ particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2302,,特�
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2500,,欧鲢,normal,,1.25
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2501,,奖杯欧鲢,trophy,,1.25
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2502,,特殊欧鲢,unique,,1.25
-particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2503,,赤梢鱼,normal,,1.25
-particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2504,,奖杯赤梢鱼,trophy,,1.25
-particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2505,,特殊赤梢鱼,unique,,1.25
+particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2503,,赤稍雅罗鱼,normal,,1.25
+particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2504,,奖杯赤稍雅罗鱼,trophy,,1.25
+particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2505,,特殊赤稍雅罗鱼,unique,,1.25
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2506,,高体雅罗鱼,normal,,1.25
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2507,,奖杯高体雅罗鱼,trophy,,1.25
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2508,,特殊高体雅罗鱼,unique,,1.25
@@ -3286,8 +3286,8 @@ particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2202,,奖�
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2203,,特殊镜鲤,unique,,1.2
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2205,,奖杯裸鲤,trophy,,1.2
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2206,,特殊裸鲤,unique,,1.2
-particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2208,,奖杯鲤白化症,trophy,,1.2
-particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2209,,特殊鲤白化症,unique,,1.2
+particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2208,,奖杯幽灵鲤鱼,trophy,,1.2
+particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2209,,特殊幽灵鲤鱼,unique,,1.2
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2214,,奖杯鲃鱼,trophy,,1.2
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2215,,特殊鲃鱼,unique,,1.2
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2217,,奖杯白鲢,trophy,,1.2
@@ -3311,9 +3311,9 @@ particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2722,,特�
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2401,,欧鳊,normal,,1.1
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2402,,奖杯欧鳊,trophy,,1.1
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2403,,特殊欧鳊,unique,,1.1
-particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2404,,银欧鯿,normal,,1.1
-particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2405,,奖杯银欧鯿,trophy,,1.1
-particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2406,,特殊银欧鯿,unique,,1.1
+particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2404,,粗鳞鳊,normal,,1.1
+particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2405,,奖杯粗鳞鳊,trophy,,1.1
+particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2406,,特殊粗鳞鳊,unique,,1.1
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2407,,上口欧鳊,normal,,1.1
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2408,,奖杯上口欧鳊,trophy,,1.1
 particle-05,particle,bite_influence,1,31183,粉碎的谷物和种子,2409,,特殊上口欧鳊,unique,,1.1
@@ -3326,8 +3326,8 @@ particle-06,particle,bite_influence,1,31184,血虫饲料,2201,,镜鲤,normal,,1.
 particle-06,particle,bite_influence,1,31184,血虫饲料,2202,,奖杯镜鲤,trophy,,1.25
 particle-06,particle,bite_influence,1,31184,血虫饲料,2204,,裸鲤,normal,,1.25
 particle-06,particle,bite_influence,1,31184,血虫饲料,2205,,奖杯裸鲤,trophy,,1.25
-particle-06,particle,bite_influence,1,31184,血虫饲料,2207,,鲤白化症,normal,,1.25
-particle-06,particle,bite_influence,1,31184,血虫饲料,2208,,奖杯鲤白化症,trophy,,1.25
+particle-06,particle,bite_influence,1,31184,血虫饲料,2207,,幽灵鲤鱼,normal,,1.25
+particle-06,particle,bite_influence,1,31184,血虫饲料,2208,,奖杯幽灵鲤鱼,trophy,,1.25
 particle-06,particle,bite_influence,1,31184,血虫饲料,2210,,草鱼,normal,,1.25
 particle-06,particle,bite_influence,1,31184,血虫饲料,2211,,奖杯草鱼,trophy,,1.25
 particle-06,particle,bite_influence,1,31184,血虫饲料,2213,,鲃鱼,normal,,1.25
@@ -3340,9 +3340,9 @@ particle-06,particle,bite_influence,1,31184,血虫饲料,2302,,特殊丁鱥,uniq
 particle-06,particle,bite_influence,1,31184,血虫饲料,2500,,欧鲢,normal,,1.25
 particle-06,particle,bite_influence,1,31184,血虫饲料,2501,,奖杯欧鲢,trophy,,1.25
 particle-06,particle,bite_influence,1,31184,血虫饲料,2502,,特殊欧鲢,unique,,1.25
-particle-06,particle,bite_influence,1,31184,血虫饲料,2503,,赤梢鱼,normal,,1.25
-particle-06,particle,bite_influence,1,31184,血虫饲料,2504,,奖杯赤梢鱼,trophy,,1.25
-particle-06,particle,bite_influence,1,31184,血虫饲料,2505,,特殊赤梢鱼,unique,,1.25
+particle-06,particle,bite_influence,1,31184,血虫饲料,2503,,赤稍雅罗鱼,normal,,1.25
+particle-06,particle,bite_influence,1,31184,血虫饲料,2504,,奖杯赤稍雅罗鱼,trophy,,1.25
+particle-06,particle,bite_influence,1,31184,血虫饲料,2505,,特殊赤稍雅罗鱼,unique,,1.25
 particle-06,particle,bite_influence,1,31184,血虫饲料,2506,,高体雅罗鱼,normal,,1.25
 particle-06,particle,bite_influence,1,31184,血虫饲料,2507,,奖杯高体雅罗鱼,trophy,,1.25
 particle-06,particle,bite_influence,1,31184,血虫饲料,2508,,特殊高体雅罗鱼,unique,,1.25
@@ -3361,7 +3361,7 @@ particle-06,particle,bite_influence,1,31184,血虫饲料,43,,奖杯鲤鱼,trophy
 particle-06,particle,bite_influence,1,31184,血虫饲料,44,,特殊鲤鱼,unique,,1.2
 particle-06,particle,bite_influence,1,31184,血虫饲料,2203,,特殊镜鲤,unique,,1.2
 particle-06,particle,bite_influence,1,31184,血虫饲料,2206,,特殊裸鲤,unique,,1.2
-particle-06,particle,bite_influence,1,31184,血虫饲料,2209,,特殊鲤白化症,unique,,1.2
+particle-06,particle,bite_influence,1,31184,血虫饲料,2209,,特殊幽灵鲤鱼,unique,,1.2
 particle-06,particle,bite_influence,1,31184,血虫饲料,2212,,特殊草鱼,unique,,1.2
 particle-06,particle,bite_influence,1,31184,血虫饲料,2214,,奖杯鲃鱼,trophy,,1.2
 particle-06,particle,bite_influence,1,31184,血虫饲料,2215,,特殊鲃鱼,unique,,1.2
@@ -3371,9 +3371,9 @@ particle-06,particle,bite_influence,1,31184,血虫饲料,2221,,特殊花鲢鱼,u
 particle-06,particle,bite_influence,1,31184,血虫饲料,2401,,欧鳊,normal,,1.2
 particle-06,particle,bite_influence,1,31184,血虫饲料,2402,,奖杯欧鳊,trophy,,1.2
 particle-06,particle,bite_influence,1,31184,血虫饲料,2403,,特殊欧鳊,unique,,1.2
-particle-06,particle,bite_influence,1,31184,血虫饲料,2404,,银欧鯿,normal,,1.2
-particle-06,particle,bite_influence,1,31184,血虫饲料,2405,,奖杯银欧鯿,trophy,,1.2
-particle-06,particle,bite_influence,1,31184,血虫饲料,2406,,特殊银欧鯿,unique,,1.2
+particle-06,particle,bite_influence,1,31184,血虫饲料,2404,,粗鳞鳊,normal,,1.2
+particle-06,particle,bite_influence,1,31184,血虫饲料,2405,,奖杯粗鳞鳊,trophy,,1.2
+particle-06,particle,bite_influence,1,31184,血虫饲料,2406,,特殊粗鳞鳊,unique,,1.2
 particle-06,particle,bite_influence,1,31184,血虫饲料,2407,,上口欧鳊,normal,,1.2
 particle-06,particle,bite_influence,1,31184,血虫饲料,2408,,奖杯上口欧鳊,trophy,,1.2
 particle-06,particle,bite_influence,1,31184,血虫饲料,2409,,特殊上口欧鳊,unique,,1.2
@@ -3398,17 +3398,17 @@ method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|�
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2200,,年轻镜鲤,young,30,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2201,,镜鲤,normal,30,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2204,,裸鲤,normal,30,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2207,,鲤白化症,normal,30,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2207,,幽灵鲤鱼,normal,30,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2210,,草鱼,normal,30,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,43,,奖杯鲤鱼,trophy,27,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2202,,奖杯镜鲤,trophy,27,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2205,,奖杯裸鲤,trophy,27,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2208,,奖杯鲤白化症,trophy,27,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2208,,奖杯幽灵鲤鱼,trophy,27,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2211,,奖杯草鱼,trophy,27,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,44,,特殊鲤鱼,unique,25,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2203,,特殊镜鲤,unique,25,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2206,,特殊裸鲤,unique,25,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2209,,特殊鲤白化症,unique,25,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2209,,特殊幽灵鲤鱼,unique,25,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2212,,特殊草鱼,unique,25,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2100,,年轻欧鲶,young,20,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2213,,鲃鱼,normal,20,
@@ -3440,9 +3440,9 @@ method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|�
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2219,,花鲢鱼,normal,10,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2220,,奖杯花鲢鱼,trophy,10,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2221,,特殊花鲢鱼,unique,10,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2404,,银欧鯿,normal,10,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2405,,奖杯银欧鯿,trophy,10,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2406,,特殊银欧鯿,unique,10,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2404,,粗鳞鳊,normal,10,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2405,,奖杯粗鳞鳊,trophy,10,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2406,,特殊粗鳞鳊,unique,10,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2407,,上口欧鳊,normal,10,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2408,,奖杯上口欧鳊,trophy,10,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2409,,特殊上口欧鳊,unique,10,
@@ -3502,9 +3502,9 @@ method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|�
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,4890,,刚果黄鱼,normal,10,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,4900,,奖杯刚果黄鱼,trophy,10,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,4910,,特殊刚果黄鱼,unique,10,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2503,,赤梢鱼,normal,7,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2504,,奖杯赤梢鱼,trophy,7,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2505,,特殊赤梢鱼,unique,7,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2503,,赤稍雅罗鱼,normal,7,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2504,,奖杯赤稍雅罗鱼,trophy,7,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2505,,特殊赤稍雅罗鱼,unique,7,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2000,,河鲈,normal,3,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2001,,奖杯河鲈,trophy,3,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2002,,独特河鲈,unique,3,
@@ -3512,12 +3512,12 @@ method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|�
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2004,,奖杯白梭吻鲈,trophy,3,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2005,,独特的白梭吻鲈,unique,3,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2006,,梅花鲈,normal,3,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2700,,欧洲褐鳟,normal,3,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2701,,奖杯欧洲褐鳟,trophy,3,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2702,,特殊欧洲褐鳟,unique,3,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2703,,溪褐鳟,normal,3,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2704,,奖杯溪褐鳟,trophy,3,
-method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2705,,特殊溪褐鳟,unique,3,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2700,,欧洲河鳟,normal,3,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2701,,奖杯欧洲河鳟,trophy,3,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2702,,特殊欧洲河鳟,unique,3,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2703,,湖鳟,normal,3,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2704,,奖杯湖鳟,trophy,3,
+method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2705,,特殊湖鳟,unique,3,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2710,,斑鳟,normal,3,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2711,,奖杯斑鳟,trophy,3,
 method_mix-01,method_mix,fish_attract,2,9290|9320,热香料方法饵混合物|辣鱼粉粉方法饵混合物,2712,,特殊斑鳟,unique,3,
@@ -3539,17 +3539,17 @@ method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法�
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2200,,年轻镜鲤,young,30,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2201,,镜鲤,normal,30,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2204,,裸鲤,normal,30,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2207,,鲤白化症,normal,30,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2207,,幽灵鲤鱼,normal,30,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2210,,草鱼,normal,30,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,43,,奖杯鲤鱼,trophy,27,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2202,,奖杯镜鲤,trophy,27,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2205,,奖杯裸鲤,trophy,27,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2208,,奖杯鲤白化症,trophy,27,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2208,,奖杯幽灵鲤鱼,trophy,27,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2211,,奖杯草鱼,trophy,27,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,44,,特殊鲤鱼,unique,25,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2203,,特殊镜鲤,unique,25,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2206,,特殊裸鲤,unique,25,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2209,,特殊鲤白化症,unique,25,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2209,,特殊幽灵鲤鱼,unique,25,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2212,,特殊草鱼,unique,25,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2100,,年轻欧鲶,young,20,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2213,,鲃鱼,normal,20,
@@ -3596,9 +3596,9 @@ method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法�
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2219,,花鲢鱼,normal,10,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2220,,奖杯花鲢鱼,trophy,10,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2221,,特殊花鲢鱼,unique,10,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2404,,银欧鯿,normal,10,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2405,,奖杯银欧鯿,trophy,10,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2406,,特殊银欧鯿,unique,10,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2404,,粗鳞鳊,normal,10,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2405,,奖杯粗鳞鳊,trophy,10,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2406,,特殊粗鳞鳊,unique,10,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2407,,上口欧鳊,normal,10,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2408,,奖杯上口欧鳊,trophy,10,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2409,,特殊上口欧鳊,unique,10,
@@ -3643,9 +3643,9 @@ method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法�
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,3015,,奖杯厚唇灰鲻鱼,trophy,10,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,3016,,特殊厚唇灰鲻鱼,unique,10,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,3019,,特殊欧川鲽,unique,10,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2503,,赤梢鱼,normal,7,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2504,,奖杯赤梢鱼,trophy,7,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2505,,特殊赤梢鱼,unique,7,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2503,,赤稍雅罗鱼,normal,7,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2504,,奖杯赤稍雅罗鱼,trophy,7,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2505,,特殊赤稍雅罗鱼,unique,7,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2000,,河鲈,normal,3,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2001,,奖杯河鲈,trophy,3,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2002,,独特河鲈,unique,3,
@@ -3653,12 +3653,12 @@ method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法�
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2004,,奖杯白梭吻鲈,trophy,3,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2005,,独特的白梭吻鲈,unique,3,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2006,,梅花鲈,normal,3,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2700,,欧洲褐鳟,normal,3,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2701,,奖杯欧洲褐鳟,trophy,3,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2702,,特殊欧洲褐鳟,unique,3,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2703,,溪褐鳟,normal,3,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2704,,奖杯溪褐鳟,trophy,3,
-method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2705,,特殊溪褐鳟,unique,3,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2700,,欧洲河鳟,normal,3,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2701,,奖杯欧洲河鳟,trophy,3,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2702,,特殊欧洲河鳟,unique,3,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2703,,湖鳟,normal,3,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2704,,奖杯湖鳟,trophy,3,
+method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2705,,特殊湖鳟,unique,3,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2710,,斑鳟,normal,3,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2711,,奖杯斑鳟,trophy,3,
 method_mix-02,method_mix,fish_attract,4,9300|9310|9330|9340,蜜糖 柑橘方法饵混合物|饼干焦糖方法饵混合物|草莓 香蕉方法饵混合物|鱿鱼虾方法饵混合物,2712,,特殊斑鳟,unique,3,
