@@ -59,6 +59,9 @@ body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui
 .bar-cell { display:flex; align-items:center; gap:6px; }
 .bar-bg { width:60px; height:8px; background:rgba(255,255,255,.06); border-radius:4px; overflow:hidden; flex-shrink:0; }
 .bar-fill { height:100%; border-radius:4px; }
+.result-tag.ref { border-color:rgba(206,147,216,.45); background:rgba(171,71,188,.1); }
+.ref-note { margin:0 0 10px; padding:8px 12px; font-size:12px; color:#ce93d8; background:rgba(171,71,188,.08); border:1px solid rgba(206,147,216,.35); border-radius:6px; }
+.comp-table th.u, .comp-table td.u { color:#ce93d8; }
 </style>
 </head>
 <body>
@@ -71,6 +74,8 @@ body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui
     <a href="baitdb.html">饵料数据库</a>
     <a href="recommender.html" class="active">饵料推荐器</a>
     <a href="tackle.html">物品数据库</a>
+    <a href="fishbook.html">鱼种图鉴</a>
+    <a href="tips.html">加载提示</a>
   </div>
 </nav>
 
@@ -117,6 +122,7 @@ body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui
 <script src="data/attr_profiles.js"></script>
 <script src="data/fish_names.js"></script>
 <script src="data/bait_hook_map.js"></script>
+<script src="data/u_attraction_ref.js"></script>
 <script src="data/maps_meta.js"></script>
 <script src="data/map_fish.js"></script>
 <script src="data/fish_en_cn.js"></script>
@@ -151,6 +157,16 @@ body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui
     return 'color:#888';
   }
 
+  // 独特（U）形态社区参考：官方吸引力表的 U 行几乎全为 0，U 相关查询改用社区钓获统计
+  var U_REF = (typeof U_ATTRACTION_REF !== 'undefined') ? U_ATTRACTION_REF : null;
+  var PROFILE_BY_NAME = {};
+  ATTR_PROFILES.forEach(function(p) { if (!PROFILE_BY_NAME[p.name]) PROFILE_BY_NAME[p.name] = p; });
+  function uRefFish(code) { return U_REF && U_REF.fish[code] || null; }
+  function uRefNote() {
+    var m = U_REF.meta;
+    return '<div class="ref-note">🏆 独特（U）采用社区钓获统计参考（' + m.places + ' 个水域，快照 ' + m.snapshot + '）：官方表的 U 行几乎全空，分值为该鱼种内相对值（8 = U 钓获最多），无抛竿次数分母。</div>';
+  }
+
   function render() {
     var q = document.getElementById("baitSearch").value.toLowerCase().trim();
     var container = document.getElementById("baitResults");
@@ -173,6 +189,19 @@ body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui
             });
           });
         });
+
+        // U 形态：优先用社区钓获参考（官方表 U 行为空）
+        if (!results.length && code.endsWith('U') && uRefFish(code.slice(0, -1))) {
+          var uf = uRefFish(code.slice(0, -1));
+          for (var bn in uf.baits) {
+            var bp = PROFILE_BY_NAME[bn];
+            if (!bp) continue;
+            results.push({name: bn, cn: '', type: getType(bp), attr: uf.baits[bn].s, itemId: 0, ref: true, uN: uf.baits[bn].n.unique || 0, hook: uf.baits[bn].hook});
+          }
+          if (results.length) {
+            name += ' → 社区 U 参考（' + uf.u + ' 条 U 钓获，' + uf.ponds.map(function(x){return x[0];}).join('、') + '）';
+          }
+        }
 
         // Fallback: unique→trophy→base share bait preferences (more selective as size increases)
         if (!results.length) {
@@ -212,7 +241,9 @@ body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui
 
         html += '<div class="result-card">';
         html += '<div class="title">' + name + ' <span style="font-size:12px;color:var(--muted)">' + code + '</span></div>';
-        html += '<div class="subtitle">共 ' + results.length + ' 种饵料有效（吸引力>0），按吸引力排序</div>';
+        var anyRef = results.some(function(r) { return r.ref; });
+        html += '<div class="subtitle">' + (anyRef ? '社区 U 钓获参考：' : '共 ' + results.length + ' 种饵料有效（吸引力>0），') + '按分值排序</div>';
+        if (anyRef) html += uRefNote();
         if (hookSummary.length > 0) {
           html += '<div style="margin-bottom:10px;padding:8px 12px;background:rgba(0,204,102,.08);border:1px solid rgba(0,204,102,.2);border-radius:6px;font-size:12px">';
           html += '<span style="color:#0c6;font-weight:600">🪝 推荐钩号：</span>';
@@ -227,9 +258,10 @@ body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui
         results.forEach(function(r) {
           var label = r.cn ? r.name + ' (' + r.cn + ')' : r.name;
           var hook = r.itemId && BAIT_HOOK_MAP[r.itemId] ? BAIT_HOOK_MAP[r.itemId] : '';
-          html += '<span class="result-tag">';
+          html += '<span class="result-tag' + (r.ref ? ' ref' : '') + '">';
           html += '<b style="' + attrStyle(r.attr) + '">' + r.attr + '</b> ' + label;
           html += ' <span style="font-size:10px;color:var(--muted)">' + (TYPE_LABEL[r.type]||'') + '</span>';
+          if (r.ref) html += ' <span style="font-size:10px;color:#ce93d8">U×' + r.uN + '</span>' + (r.hook ? ' <span style="font-size:10px;color:#0c6;font-weight:600">🪝' + r.hook + '</span>' : '');
           if (hook) html += ' <span style="font-size:10px;color:#0c6;font-weight:600">🪝' + hook + '</span>';
           html += '</span>';
         });
@@ -365,10 +397,39 @@ body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui
       codes.forEach(function(c){ compCodes[c] = FISH_EN_CN[f.name] || f.name; });
     });
 
-    // 评分每个饵料
+    // 评分每个饵料（特殊形态走社区 U 参考，其余走官方吸引力）
+    var uMode = formFilter === 'U' && U_REF;
+    var uTargets = [], uComps = {}, uSeen = {};
+    if (uMode) {
+      allTargetCodes.forEach(function(c) {
+        var b = c.replace(/[UTY]$/, '');
+        if (!uSeen[b] && uRefFish(b)) { uSeen[b] = 1; uTargets.push(b); }
+      });
+      Object.keys(compCodes).forEach(function(c) {
+        var b = c.replace(/[UTY]$/, '');
+        if (uRefFish(b)) uComps[b] = compCodes[c];
+      });
+      if (!uTargets.length) uMode = false;
+    }
     var results = [];
     ATTR_PROFILES.forEach(function(p) {
-      var bestTarget = 0, bestComp = 0, bestCompName = '', bestVn = '';
+      var bestTarget = 0, bestComp = 0, bestCompName = '', bestVn = '', bestUN = 0;
+      if (uMode) {
+        uTargets.forEach(function(b) {
+          var e = uRefFish(b).baits[p.name];
+          if (e && e.s > bestTarget) { bestTarget = e.s; bestUN = e.n.unique || 0; bestVn = p.variants[0] ? (p.variants[0].cn || '') : ''; }
+        });
+        Object.keys(uComps).forEach(function(b) {
+          var e = uRefFish(b).baits[p.name];
+          if (e && e.s > bestComp) { bestComp = e.s; bestCompName = uComps[b]; }
+        });
+        if (bestTarget > 0) {
+          var selU = bestTarget / Math.max(1, bestComp);
+          results.push({ name: p.name, cn: bestVn, type: getType(p), targetAttr: bestTarget, compAttr: bestComp, compName: bestCompName,
+            selectivity: selU, score: bestTarget * selU, uN: bestUN, ref: true });
+        }
+        return;
+      }
       (p.variants || []).forEach(function(v) {
         var tA = 0, cA = 0, cN = '';
         (v.top || []).forEach(function(t) {
@@ -397,16 +458,18 @@ body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui
 
     var tgtCn = FISH_EN_CN[fishEn] || fishEn;
     var formLabel = {all:'全部形态',base:'普通',T:'奖杯',U:'特殊'}[formFilter] || '';
-    var html = '<div class="info-box"><strong>' + tgtCn + '</strong>（' + formLabel + '）在 <strong>' + (MAPS_META.find(function(m){return m.id===mapId})||{}).name_cn + '</strong> 的选饵分析（' + results.length + ' 种有效饵料）<br>选择性 = 目标吸引力 / 竞争吸引力，越高越不容易钓到杂鱼</div>';
+    var html = '<div class="info-box"><strong>' + tgtCn + '</strong>（' + formLabel + '）在 <strong>' + (MAPS_META.find(function(m){return m.id===mapId})||{}).name_cn + '</strong> 的选饵分析（' + results.length + ' 种有效饵料）<br>' +
+      (uMode ? '特殊形态用社区 U 钓获参考（全水域统计，不分地图）；竞争 = 同图其他鱼种在同一款饵上的 U 参考分' : '选择性 = 目标吸引力 / 竞争吸引力，越高越不容易钓到杂鱼') + '</div>';
+    if (uMode) html += uRefNote();
 
-    html += '<table class="comp-table"><tr><th>#</th><th>饵料</th><th>类型</th><th>目标</th><th>最大竞争</th><th>选择性</th><th>综合分</th></tr>';
+    html += '<table class="comp-table"><tr><th>#</th><th>饵料</th><th>类型</th>' + (uMode ? '<th class="u">U 参考</th><th class="u">U 钓获</th>' : '<th>目标</th>') + '<th>最大竞争</th><th>选择性</th><th>综合分</th></tr>';
     results.forEach(function(r, i) {
       var barColor = r.selectivity >= 5 ? '#00cc66' : r.selectivity >= 2 ? '#4fc3f7' : r.selectivity >= 1 ? '#ffa726' : '#ff5555';
       html += '<tr>';
       html += '<td>' + (i+1) + '</td>';
       html += '<td><b style="color:var(--accent)">' + r.name + '</b>' + (r.cn ? ' <span style="color:var(--muted);font-size:11px">(' + r.cn + ')</span>' : '') + '</td>';
       html += '<td>' + (TYPE_LABEL[r.type]||'') + '</td>';
-      html += '<td><b style="' + attrStyle(r.targetAttr) + '">' + r.targetAttr + '</b></td>';
+      html += '<td><b style="' + attrStyle(r.targetAttr) + '">' + r.targetAttr + '</b></td>' + (uMode ? '<td class="u">×' + r.uN + '</td>' : '');
       html += '<td><b style="' + attrStyle(r.compAttr) + '">' + r.compAttr + '</b>' + (r.compName ? ' <span class="competitor">' + r.compName + '</span>' : ' <span class="competitor">无</span>') + '</td>';
       html += '<td class="sel"><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:' + Math.min(100, r.selectivity * 20) + '%;background:' + barColor + '"></div></div>' + r.selectivity.toFixed(1) + '</div></td>';
       html += '<td>' + r.score.toFixed(1) + '</td>';

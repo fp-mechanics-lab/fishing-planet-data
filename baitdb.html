@@ -137,6 +137,20 @@ details[open] summary::before { content: '▾ '; }
 
 .fish-hidden { display: none; }
 .fish-hidden.show { display: flex; gap: 4px; flex-wrap: wrap; padding-top: 4px; }
+
+/* 独特（U）形态社区参考：官方表的 U 行几乎全为 0，这里展示的是社区钓获统计 */
+.u-ref-badge { display:inline-block; font-size:11px; padding:1px 6px; border-radius:4px; margin-left:4px; vertical-align:middle;
+  background:rgba(171,71,188,.18); color:#ce93d8; border:1px solid rgba(206,147,216,.35); }
+.u-ref-line { margin:6px 0 2px; font-size:11px; color:#ce93d8; line-height:1.7; }
+.u-ref-line b { color:#f48fb1; }
+.u-ref-panel { background:rgba(171,71,188,.08); border:1px solid rgba(206,147,216,.35); border-radius:8px; padding:10px 14px; margin-bottom:16px; font-size:12px; }
+.u-ref-panel h3 { margin:0 0 6px; font-size:13px; color:#ce93d8; }
+.u-ref-panel .note { color:var(--muted); font-size:11px; margin-bottom:8px; }
+.u-ref-panel table { width:100%; border-collapse:collapse; }
+.u-ref-panel th, .u-ref-panel td { padding:3px 8px; text-align:left; border-bottom:1px solid rgba(255,255,255,.05); font-size:12px; }
+.u-ref-panel th { color:var(--muted); font-weight:600; }
+.u-ref-panel .s { font-weight:700; color:#f48fb1; }
+.u-ref-bar { display:inline-block; height:6px; border-radius:3px; background:linear-gradient(90deg,#ab47bc,#f48fb1); vertical-align:middle; margin-right:6px; }
 </style>
 </head>
 <body>
@@ -149,6 +163,8 @@ details[open] summary::before { content: '▾ '; }
     <a href="baitdb.html" class="active">饵料数据库</a>
     <a href="recommender.html">饵料推荐器</a>
     <a href="tackle.html">物品数据库</a>
+    <a href="fishbook.html">鱼种图鉴</a>
+    <a href="tips.html">加载提示</a>
   </div>
 </nav>
 
@@ -187,6 +203,7 @@ details[open] summary::before { content: '▾ '; }
     <button class="sort-btn" data-sort="total">吸引力鱼种数↓</button>
     <button class="sort-btn" data-sort="maxAttr">最高吸引力↓</button>
     <button class="sort-btn" data-sort="avgAttr">平均吸引力↓</button>
+    <button class="sort-btn" data-sort="uRef" title="按社区 U 钓获参考排序（按鱼找饵模式）">U 参考↓</button>
   </div>
 
   <div class="legend">
@@ -194,6 +211,7 @@ details[open] summary::before { content: '▾ '; }
     <span><span class="dot" style="background:#42a5f5"></span> 中吸引力 (4-5)</span>
     <span><span class="dot" style="background:#ff9800"></span> 低吸引力 (1-3)</span>
     <span><span class="dot" style="background:#666"></span> 无吸引力 (0)</span>
+    <span><span class="dot" style="background:#ce93d8"></span> 独特(U)社区参考</span>
   </div>
 
   <div class="bait-grid" id="grid"></div>
@@ -201,6 +219,7 @@ details[open] summary::before { content: '▾ '; }
 
 <script src="data/attr_profiles.js"></script>
 <script src="data/fish_names.js"></script>
+<script src="data/u_attraction_ref.js"></script>
 <script>
 (function() {
   var COLOR_MAP = {
@@ -234,6 +253,90 @@ details[open] summary::before { content: '▾ '; }
   }
 
   function fishName(code) { return FISH_NAMES[code] || code; }
+
+  // ---- 独特（U）形态社区参考（社区钓获参考统计）----
+  var U_REF = (typeof U_ATTRACTION_REF !== 'undefined') ? U_ATTRACTION_REF : null;
+  function baseCode(code) { return code.replace(/[UTY]$/, ''); }
+  function uRefFish(code) { return U_REF && U_REF.fish[code] || null; }
+  function uRefBait(code, profileName) {
+    var f = uRefFish(code);
+    return f && f.baits[profileName] ? f.baits[profileName] : null;
+  }
+  function uRefScoreForCodes(p, codes) {
+    if (!U_REF) return 0;
+    var best = 0, seen = {};
+    for (var i = 0; i < codes.length; i++) {
+      var b = baseCode(codes[i]);
+      if (seen[b]) continue;
+      seen[b] = 1;
+      var e = uRefBait(b, p.name);
+      if (e && e.s > best) best = e.s;
+    }
+    return best;
+  }
+  function uRefBadgesForCodes(p, codes) {
+    if (!U_REF) return '';
+    var out = '', seen = {};
+    for (var i = 0; i < codes.length; i++) {
+      var b = baseCode(codes[i]);
+      if (seen[b]) continue;
+      seen[b] = 1;
+      var e = uRefBait(b, p.name);
+      if (e) out += uRefBadge(e, fishName(b) + '(U)');
+    }
+    return out;
+  }
+  function uRefBadge(entry, label) {
+    var n = entry.n || {};
+    return '<span class="u-ref-badge" title="社区钓获参考：独特 ' + (n.unique||0) + ' / 奖杯 ' + (n.trophy||0) + ' / 普通 ' + (n.common||0) +
+      ' 条；U 占比 ' + (entry.r == null ? '—' : Math.round(entry.r*100) + '%') + '；U 常用钩 ' + (entry.hook || '—') + '">' +
+      label + '≈<b>' + entry.s + '</b> <span style="opacity:.75">(n=' + (n.unique||0) + ')</span></span>';
+  }
+  function renderURefLine(p) {
+    if (!U_REF || !U_REF.profiles[p.name]) return '';
+    var codes = U_REF.profiles[p.name];
+    var rows = [];
+    for (var i = 0; i < codes.length; i++) {
+      var e = uRefBait(codes[i], p.name);
+      if (e) rows.push([e.s, codes[i], e]);
+    }
+    rows.sort(function(a, b) { return b[0] - a[0] || a[1].localeCompare(b[1]); });
+    if (!rows.length) return '';
+    var show = rows.slice(0, 6), h = '<div class="u-ref-line">🏆 U 参考：';
+    for (var j = 0; j < show.length; j++) h += fishName(show[j][1]) + ' <b>' + show[j][0] + '</b>' + (j < show.length - 1 ? ' · ' : '');
+    if (rows.length > show.length) h += ' <span style="opacity:.7">等 ' + rows.length + ' 种鱼</span>';
+    return h + '</div>';
+  }
+  function renderURefPanel(fishCodes) {
+    if (!U_REF) return '';
+    var bases = [], seen = {};
+    for (var i = 0; i < fishCodes.length; i++) {
+      var b = baseCode(fishCodes[i]);
+      if (!seen[b] && uRefFish(b)) { seen[b] = 1; bases.push(b); }
+    }
+    if (!bases.length) return '';
+    var m = U_REF.meta;
+    var html = '<div class="u-ref-panel"><h3>🏆 独特（U）钓获参考 · ' + bases.map(fishName).join('、') + '</h3>';
+    html += '<div class="note">参考数据：' + m.source + ' 公开钓获统计（' + m.places + ' 个水域，快照 ' + m.snapshot + '，U 钓获 ' + m.uniqueMarkers + ' 条）。' +
+      '官方吸引力表的 U 行几乎全为 0，这里按「哪款饵出过 U」排序，分值 = 该鱼种内相对最高值（8 = 最多）；没有失败抛竿分母，受玩家选饵偏好影响，仅供参考。</div>';
+    for (var k = 0; k < bases.length && k < 4; k++) {
+      var f = uRefFish(bases[k]);
+      var items = [];
+      for (var name in f.baits) items.push([f.baits[name].s, name, f.baits[name]]);
+      items.sort(function(a, b) { return b[0] - a[0] || (b[2].n.unique || 0) - (a[2].n.unique || 0); });
+      html += '<table><tr><th>饵</th><th style="width:26%">U 参考</th><th>U / T / C 钓获</th><th>U 占比</th><th>U 常用钩</th><th>主要水域</th></tr>';
+      for (var j = 0; j < items.length && j < 12; j++) {
+        var e = items[j][2], n = e.n || {};
+        html += '<tr><td><b style="color:var(--accent)">' + items[j][1] + '</b></td>' +
+          '<td><span class="u-ref-bar" style="width:' + Math.round(e.s * 10) + 'px"></span><span class="s">' + e.s + '</span></td>' +
+          '<td>' + (n.unique||0) + ' / ' + (n.trophy||0) + ' / ' + (n.common||0) + '</td>' +
+          '<td>' + (e.r == null ? '—' : Math.round(e.r*100) + '%') + '</td><td>' + (e.hook || '—') + '</td>' +
+          '<td style="color:var(--muted)">' + f.ponds.map(function(x){ return x[0] + ' (' + x[1] + ')'; }).join('、') + '</td></tr>';
+      }
+      html += '</table>';
+    }
+    return html + '</div>';
+  }
 
   function renderFishTags(list, max) {
     var h = '<div class="fish-tags">';
@@ -377,6 +480,8 @@ details[open] summary::before { content: '▾ '; }
           h += ' <span class="fish-attr-badge ' + fishTagClass(fl[i].a) + '">' + fishName(fl[i].c) + '=<b>' + fl[i].a + '</b></span>';
         }
       }
+      var ub = uRefBadgesForCodes(p, fishCodes);
+      if (ub) h += ' ' + ub;
     }
 
     h += '</div></div></div>';
@@ -397,6 +502,8 @@ details[open] summary::before { content: '▾ '; }
               h += ' <span class="fish-attr-badge ' + fishTagClass(fl[fi].a) + '">' + fishName(fl[fi].c) + '=<b>' + fl[fi].a + '</b></span>';
             }
           }
+          var ub = uRefBadgesForCodes(p, fishCodes);
+          if (ub) h += ' ' + ub;
         } else if (vd) {
           var nz = 0, z = 0;
           for (var fi = 0; fi < fl.length; fi++) { if (fl[fi].a === 0) z++; else nz++; }
@@ -411,6 +518,7 @@ details[open] summary::before { content: '▾ '; }
       if (vd && (multi || data)) {
         h += renderFishTags(fl, 20);
       }
+      if (!fishMode && vi === 0) h += renderURefLine(p);
 
       if (multi) h += '</div>';
     }
@@ -495,7 +603,11 @@ details[open] summary::before { content: '▾ '; }
     }
 
     if (fishMode) {
-      list.sort(function(a, b) { return matchAttrForFish(b, fishCodes) - matchAttrForFish(a, fishCodes); });
+      if (sortMode === 'uRef') {
+        list.sort(function(a, b) { return uRefScoreForCodes(b, fishCodes) - uRefScoreForCodes(a, fishCodes) || matchAttrForFish(b, fishCodes) - matchAttrForFish(a, fishCodes); });
+      } else {
+        list.sort(function(a, b) { return matchAttrForFish(b, fishCodes) - matchAttrForFish(a, fishCodes); });
+      }
     } else {
       list.sort(function(a, b) {
         if (sortMode === 'name') return a.name.localeCompare(b.name, 'zh');
@@ -514,7 +626,8 @@ details[open] summary::before { content: '▾ '; }
     if (fishMode) {
       var names = fishCodes.map(fishName);
       var d = names.length <= 5 ? names.join('、') : names.slice(0,5).join('、') + ' 等' + names.length + '种';
-      html += '<div class="fish-search-hint">🐟 按鱼找饵模式：匹配到 <b>' + d + '</b>，已按吸引力排序</div>';
+      html += '<div class="fish-search-hint">🐟 按鱼找饵模式：匹配到 <b>' + d + '</b>，已按' + (sortMode === 'uRef' ? '<span style="color:#ce93d8">社区 U 参考</span>' : '官方吸引力') + '排序</div>';
+      html += renderURefPanel(fishCodes);
     }
 
     for (var i = 0; i < list.length; i++) {

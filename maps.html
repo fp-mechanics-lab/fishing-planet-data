@@ -236,6 +236,8 @@ canvas:active { cursor: grabbing; }
     <a href="baitdb.html">饵料数据库</a>
     <a href="recommender.html">饵料推荐器</a>
     <a href="tackle.html">物品数据库</a>
+    <a href="fishbook.html">鱼种图鉴</a>
+    <a href="tips.html">加载提示</a>
   </div>
 </nav>
 <div id="app">
@@ -454,6 +456,20 @@ document.querySelectorAll('.region-btn').forEach(function(btn) {
 });
 
 renderList();
+
+// 支持从鱼种图鉴等页面通过 maps.html?map=<id> 直达水域地图
+(function() {
+    try {
+        var targetId = new URLSearchParams(window.location.search).get('map');
+        if (!targetId) return;
+        for (var i = 0; i < MAPS.length; i++) {
+            if (MAPS[i].id === targetId && getStatus(MAPS[i]) !== 'empty') {
+                openMap(MAPS[i]);
+                break;
+            }
+        }
+    } catch (e) { /* URLSearchParams 不可用时忽略 */ }
+})();
 </script>
 </body>
 </html>

@@ -6,9 +6,9 @@
 
 | 数据集 | 文件 | 记录数 | 核对日期 |
 |---|---|---|---|
-| `chum/` | `chum.json`、`chum_items.csv`、`chum_attract_long.csv`、`chum_bite_influence_long.csv`、`chum_tables.csv`、`fish_names.csv` | 75 款窝料；32 款有鱼种分表（去重 24 张）、6 款添加剂有 WeightMod（6 张） | 2026-11-15 |
+| `chum/` | `chum.json`、`chum_items.csv`、`chum_attract_long.csv`、`chum_bite_influence_long.csv`、`chum_tables.csv`、`fish_names.csv` | 75 款窝料；32 款有鱼种分表（去重 26 张：盐基 14 + 引诱 10 + 方法饵 2）、6 款添加剂有 WeightMod（6 张） | 2026-12-22 |
 | `tackle/` | `tackle.json`、`tackle_items.csv` | 1823 件 / 20 类 | 2026-11 |
-| `bait/` | `attr_profiles.json`、`bait_hook_map.json` | 1060 个 profile / 1466 个 variant / 1395 个带 itemId；240 条鱼钩号 | 2026-12 |
+| `bait/` | `attr_profiles.json`、`bait_hook_map.json` | 1064 个 profile / 1493 个 variant / 1422 个带 itemId；240 条鱼钩号 | 2026-12 |
 | `lures/` | `lure_physics.json` | 361 条物理条目 / 839 个 ItemId / 244 个物理签名 | 2026-11-18 |
 | `fish/` | `fish_id_map.json`、`fish_names.json`、`fish_en_cn.json`、`fish_real.json` | 982 / 932 / 306 / 431 | 2026-12 |
 | `ponds/` | `maps_meta.json`、`map_fish.json`、`pond_fish.json` | 28 个水域 | 2026-12 |
@@ -35,7 +35,7 @@
 读法：
 
 1. `a` 是单品配方参数，不是整袋总量。混合时按同类成分重量加权归一化：Σ(wᵢ·aᵢ) / Σwᵢ。
-2. 多款共用同一张表（`table_id` 相同 = 逐条一致）。姜饼 = 经典马马利加 = 草莓马马利加，只差 `effectiveTime` 等标量。
+2. 多款共用同一张表（`table_id` 相同 = 逐条一致）。分表按完整行列表去重（含 0 分行）：正分相同但 0 分行不同的款（如姜饼与经典马马利加）会有不同 `table_id`。
 3. 幼 / 普通 / 奖杯 / 特殊是不同 FishId，各占一行；"鱼族最高分"不等于某一条鱼的分。
 4. 添加剂没有 `fishAttract`，只有 `biteInfluence.w`；服务端最终公式未验证。
 5. 浓度曲线 6 个参数只有原值，插值公式未知。

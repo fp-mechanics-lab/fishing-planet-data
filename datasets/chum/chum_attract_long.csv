@@ -33,7 +33,6 @@
 4020,饲料盐基 Crimson Cold Water,base,base-01,3006,,奖杯黑口新虾虎鱼,trophy,20
 4020,饲料盐基 Crimson Cold Water,base,base-01,3007,,欧洲鳗鲡,normal,20
 4020,饲料盐基 Crimson Cold Water,base,base-01,3008,,奖杯 欧洲鳗鲡,trophy,20
-4020,饲料盐基 Crimson Cold Water,base,base-01,3010,,纵带泥鳅,normal,20
 4020,饲料盐基 Crimson Cold Water,base,base-01,3012,,葛氏鲈塘鳢,normal,20
 4020,饲料盐基 Crimson Cold Water,base,base-01,3017,,欧川鲽,normal,20
 4020,饲料盐基 Crimson Cold Water,base,base-01,42,,鲤鱼,normal,15
@@ -52,7 +51,6 @@
 4020,饲料盐基 Crimson Cold Water,base,base-01,2600,,银鲫,normal,15
 4020,饲料盐基 Crimson Cold Water,base,base-01,2603,,黑鲫,normal,15
 4020,饲料盐基 Crimson Cold Water,base,base-01,3009,,特殊欧洲鳗鲡,unique,15
-4020,饲料盐基 Crimson Cold Water,base,base-01,3011,,奖杯纵带泥鳅,trophy,15
 4020,饲料盐基 Crimson Cold Water,base,base-01,3013,,奖杯葛氏鲈塘鳢,trophy,15
 4020,饲料盐基 Crimson Cold Water,base,base-01,3014,,厚唇灰鲻鱼,normal,15
 4020,饲料盐基 Crimson Cold Water,base,base-01,3018,,奖杯欧川鲽,trophy,15
@@ -108,6 +106,7 @@
 4020,饲料盐基 Crimson Cold Water,base,base-01,2504,,奖杯赤稍雅罗鱼,trophy,7
 4020,饲料盐基 Crimson Cold Water,base,base-01,2505,,特殊赤稍雅罗鱼,unique,7
 4020,饲料盐基 Crimson Cold Water,base,base-01,2302,,特殊丁鱥,unique,5
+4020,饲料盐基 Crimson Cold Water,base,base-01,3010,,纵带泥鳅,normal,5
 4020,饲料盐基 Crimson Cold Water,base,base-01,2000,,河鲈,normal,2
 4020,饲料盐基 Crimson Cold Water,base,base-01,2001,,奖杯河鲈,trophy,2
 4020,饲料盐基 Crimson Cold Water,base,base-01,2002,,独特河鲈,unique,2
@@ -137,6 +136,8 @@
 4020,饲料盐基 Crimson Cold Water,base,base-01,2901,,奖杯小体鲟,trophy,2
 4020,饲料盐基 Crimson Cold Water,base,base-01,2902,,特殊小体鲟,unique,2
 4020,饲料盐基 Crimson Cold Water,base,base-01,2903,,欧洲鳇,normal,2
+4020,饲料盐基 Crimson Cold Water,base,base-01,3011,,奖杯纵带泥鳅,trophy,2
+4020,饲料盐基 Crimson Cold Water,base,base-01,5336,,特殊纵带泥鳅,unique,0
 4030,饲料盐基 Grand Fish Feeder,base,base-02,41,,幼鲤鱼,young,30
 4030,饲料盐基 Grand Fish Feeder,base,base-02,42,,鲤鱼,normal,30
 4030,饲料盐基 Grand Fish Feeder,base,base-02,2200,,年轻镜鲤,young,30
@@ -215,7 +216,6 @@
 4030,饲料盐基 Grand Fish Feeder,base,base-02,3004,,猴虾虎鱼,normal,15
 4030,饲料盐基 Grand Fish Feeder,base,base-02,3005,,黑口新虾虎鱼,normal,15
 4030,饲料盐基 Grand Fish Feeder,base,base-02,3007,,欧洲鳗鲡,normal,15
-4030,饲料盐基 Grand Fish Feeder,base,base-02,3010,,纵带泥鳅,normal,15
 4030,饲料盐基 Grand Fish Feeder,base,base-02,3013,,奖杯葛氏鲈塘鳢,trophy,15
 4030,饲料盐基 Grand Fish Feeder,base,base-02,3015,,奖杯厚唇灰鲻鱼,trophy,15
 4030,饲料盐基 Grand Fish Feeder,base,base-02,3018,,奖杯欧川鲽,trophy,15
@@ -229,7 +229,6 @@
 4030,饲料盐基 Grand Fish Feeder,base,base-02,3002,,奖杯欧飘鱼,trophy,12
 4030,饲料盐基 Grand Fish Feeder,base,base-02,3006,,奖杯黑口新虾虎鱼,trophy,12
 4030,饲料盐基 Grand Fish Feeder,base,base-02,3008,,奖杯 欧洲鳗鲡,trophy,12
-4030,饲料盐基 Grand Fish Feeder,base,base-02,3011,,奖杯纵带泥鳅,trophy,12
 4030,饲料盐基 Grand Fish Feeder,base,base-02,2100,,年轻欧鲶,young,10
 4030,饲料盐基 Grand Fish Feeder,base,base-02,2101,,欧鲶,normal,10
 4030,饲料盐基 Grand Fish Feeder,base,base-02,2102,,奖杯欧鲶,trophy,10
@@ -278,6 +277,9 @@
 4030,饲料盐基 Grand Fish Feeder,base,base-02,2760,,西伯利亚哲罗鲑,normal,5
 4030,饲料盐基 Grand Fish Feeder,base,base-02,2761,,奖杯西伯利亚哲罗鲑,trophy,5
 4030,饲料盐基 Grand Fish Feeder,base,base-02,2762,,特殊西伯利亚哲罗鲑,unique,5
+4030,饲料盐基 Grand Fish Feeder,base,base-02,3010,,纵带泥鳅,normal,5
+4030,饲料盐基 Grand Fish Feeder,base,base-02,3011,,奖杯纵带泥鳅,trophy,3
+4030,饲料盐基 Grand Fish Feeder,base,base-02,5336,,特殊纵带泥鳅,unique,0
 4040,饲料盐基 Active Feeder,base,base-03,2800,,湖拟鲤,normal,30
 4040,饲料盐基 Active Feeder,base,base-03,2803,,红眼鱼,normal,30
 4040,饲料盐基 Active Feeder,base,base-03,2809,,欧鲌,normal,30
@@ -305,7 +307,6 @@
 4040,饲料盐基 Active Feeder,base,base-03,3003,,特殊欧飘鱼,unique,20
 4040,饲料盐基 Active Feeder,base,base-03,3004,,猴虾虎鱼,normal,20
 4040,饲料盐基 Active Feeder,base,base-03,3007,,欧洲鳗鲡,normal,20
-4040,饲料盐基 Active Feeder,base,base-03,3010,,纵带泥鳅,normal,20
 4040,饲料盐基 Active Feeder,base,base-03,3012,,葛氏鲈塘鳢,normal,20
 4040,饲料盐基 Active Feeder,base,base-03,42,,鲤鱼,normal,15
 4040,饲料盐基 Active Feeder,base,base-03,2101,,欧鲶,normal,15
@@ -328,7 +329,6 @@
 4040,饲料盐基 Active Feeder,base,base-03,2603,,黑鲫,normal,15
 4040,饲料盐基 Active Feeder,base,base-03,3005,,黑口新虾虎鱼,normal,15
 4040,饲料盐基 Active Feeder,base,base-03,3006,,奖杯黑口新虾虎鱼,trophy,15
-4040,饲料盐基 Active Feeder,base,base-03,3011,,奖杯纵带泥鳅,trophy,15
 4040,饲料盐基 Active Feeder,base,base-03,3013,,奖杯葛氏鲈塘鳢,trophy,15
 4040,饲料盐基 Active Feeder,base,base-03,3014,,厚唇灰鲻鱼,normal,15
 4040,饲料盐基 Active Feeder,base,base-03,3017,,欧川鲽,normal,15
@@ -381,8 +381,10 @@
 4040,饲料盐基 Active Feeder,base,base-03,2503,,赤稍雅罗鱼,normal,5
 4040,饲料盐基 Active Feeder,base,base-03,2504,,奖杯赤稍雅罗鱼,trophy,5
 4040,饲料盐基 Active Feeder,base,base-03,2505,,特殊赤稍雅罗鱼,unique,5
+4040,饲料盐基 Active Feeder,base,base-03,3010,,纵带泥鳅,normal,5
 4040,饲料盐基 Active Feeder,base,base-03,3015,,奖杯厚唇灰鲻鱼,trophy,5
 4040,饲料盐基 Active Feeder,base,base-03,3018,,奖杯欧川鲽,trophy,5
+4040,饲料盐基 Active Feeder,base,base-03,3011,,奖杯纵带泥鳅,trophy,3
 4040,饲料盐基 Active Feeder,base,base-03,2000,,河鲈,normal,1
 4040,饲料盐基 Active Feeder,base,base-03,2001,,奖杯河鲈,trophy,1
 4040,饲料盐基 Active Feeder,base,base-03,2002,,独特河鲈,unique,1
@@ -416,6 +418,7 @@
 4040,饲料盐基 Active Feeder,base,base-03,3009,,特殊欧洲鳗鲡,unique,1
 4040,饲料盐基 Active Feeder,base,base-03,3016,,特殊厚唇灰鲻鱼,unique,1
 4040,饲料盐基 Active Feeder,base,base-03,3019,,特殊欧川鲽,unique,1
+4040,饲料盐基 Active Feeder,base,base-03,5336,,特殊纵带泥鳅,unique,0
 4210,饲料盐基 Black Roacher,base,base-04,2401,,欧鳊,normal,40
 4210,饲料盐基 Black Roacher,base,base-04,2404,,粗鳞鳊,normal,40
 4210,饲料盐基 Black Roacher,base,base-04,2407,,上口欧鳊,normal,40
@@ -453,7 +456,6 @@
 4210,饲料盐基 Black Roacher,base,base-04,3006,,奖杯黑口新虾虎鱼,trophy,20
 4210,饲料盐基 Black Roacher,base,base-04,3007,,欧洲鳗鲡,normal,20
 4210,饲料盐基 Black Roacher,base,base-04,3008,,奖杯 欧洲鳗鲡,trophy,20
-4210,饲料盐基 Black Roacher,base,base-04,3010,,纵带泥鳅,normal,20
 4210,饲料盐基 Black Roacher,base,base-04,3012,,葛氏鲈塘鳢,normal,20
 4210,饲料盐基 Black Roacher,base,base-04,3017,,欧川鲽,normal,20
 4210,饲料盐基 Black Roacher,base,base-04,4710,,红吻野鲮,normal,20
@@ -475,7 +477,6 @@
 4210,饲料盐基 Black Roacher,base,base-04,2600,,银鲫,normal,15
 4210,饲料盐基 Black Roacher,base,base-04,2603,,黑鲫,normal,15
 4210,饲料盐基 Black Roacher,base,base-04,3009,,特殊欧洲鳗鲡,unique,15
-4210,饲料盐基 Black Roacher,base,base-04,3011,,奖杯纵带泥鳅,trophy,15
 4210,饲料盐基 Black Roacher,base,base-04,3013,,奖杯葛氏鲈塘鳢,trophy,15
 4210,饲料盐基 Black Roacher,base,base-04,3014,,厚唇灰鲻鱼,normal,15
 4210,饲料盐基 Black Roacher,base,base-04,3018,,奖杯欧川鲽,trophy,15
@@ -525,6 +526,8 @@
 4210,饲料盐基 Black Roacher,base,base-04,2504,,奖杯赤稍雅罗鱼,trophy,7
 4210,饲料盐基 Black Roacher,base,base-04,2505,,特殊赤稍雅罗鱼,unique,7
 4210,饲料盐基 Black Roacher,base,base-04,2302,,特殊丁鱥,unique,5
+4210,饲料盐基 Black Roacher,base,base-04,3010,,纵带泥鳅,normal,4
+4210,饲料盐基 Black Roacher,base,base-04,3011,,奖杯纵带泥鳅,trophy,3
 4210,饲料盐基 Black Roacher,base,base-04,2000,,河鲈,normal,2
 4210,饲料盐基 Black Roacher,base,base-04,2001,,奖杯河鲈,trophy,2
 4210,饲料盐基 Black Roacher,base,base-04,2002,,独特河鲈,unique,2
@@ -554,6 +557,7 @@
 4210,饲料盐基 Black Roacher,base,base-04,2901,,奖杯小体鲟,trophy,2
 4210,饲料盐基 Black Roacher,base,base-04,2902,,特殊小体鲟,unique,2
 4210,饲料盐基 Black Roacher,base,base-04,2903,,欧洲鳇,normal,2
+4210,饲料盐基 Black Roacher,base,base-04,5336,,特殊纵带泥鳅,unique,0
 4220,饲料盐基 Universal Mixture,base,base-05,41,,幼鲤鱼,young,40
 4220,饲料盐基 Universal Mixture,base,base-05,42,,鲤鱼,normal,40
 4220,饲料盐基 Universal Mixture,base,base-05,2200,,年轻镜鲤,young,40
@@ -625,7 +629,6 @@
 4220,饲料盐基 Universal Mixture,base,base-05,3006,,奖杯黑口新虾虎鱼,trophy,20
 4220,饲料盐基 Universal Mixture,base,base-05,3007,,欧洲鳗鲡,normal,20
 4220,饲料盐基 Universal Mixture,base,base-05,3008,,奖杯 欧洲鳗鲡,trophy,20
-4220,饲料盐基 Universal Mixture,base,base-05,3010,,纵带泥鳅,normal,20
 4220,饲料盐基 Universal Mixture,base,base-05,3012,,葛氏鲈塘鳢,normal,20
 4220,饲料盐基 Universal Mixture,base,base-05,3017,,欧川鲽,normal,20
 4220,饲料盐基 Universal Mixture,base,base-05,4730,,特殊红吻野鲮,unique,20
@@ -641,7 +644,6 @@
 4220,饲料盐基 Universal Mixture,base,base-05,2509,,雅罗鱼,normal,15
 4220,饲料盐基 Universal Mixture,base,base-05,2606,,苦味鳑鲏,normal,15
 4220,饲料盐基 Universal Mixture,base,base-05,3009,,特殊欧洲鳗鲡,unique,15
-4220,饲料盐基 Universal Mixture,base,base-05,3011,,奖杯纵带泥鳅,trophy,15
 4220,饲料盐基 Universal Mixture,base,base-05,3013,,奖杯葛氏鲈塘鳢,trophy,15
 4220,饲料盐基 Universal Mixture,base,base-05,3014,,厚唇灰鲻鱼,normal,15
 4220,饲料盐基 Universal Mixture,base,base-05,3018,,奖杯欧川鲽,trophy,15
@@ -666,6 +668,8 @@
 4220,饲料盐基 Universal Mixture,base,base-05,2504,,奖杯赤稍雅罗鱼,trophy,7
 4220,饲料盐基 Universal Mixture,base,base-05,2505,,特殊赤稍雅罗鱼,unique,7
 4220,饲料盐基 Universal Mixture,base,base-05,2302,,特殊丁鱥,unique,5
+4220,饲料盐基 Universal Mixture,base,base-05,3010,,纵带泥鳅,normal,4
+4220,饲料盐基 Universal Mixture,base,base-05,3011,,奖杯纵带泥鳅,trophy,3
 4220,饲料盐基 Universal Mixture,base,base-05,2000,,河鲈,normal,2
 4220,饲料盐基 Universal Mixture,base,base-05,2001,,奖杯河鲈,trophy,2
 4220,饲料盐基 Universal Mixture,base,base-05,2002,,独特河鲈,unique,2
@@ -695,6 +699,7 @@
 4220,饲料盐基 Universal Mixture,base,base-05,2901,,奖杯小体鲟,trophy,2
 4220,饲料盐基 Universal Mixture,base,base-05,2902,,特殊小体鲟,unique,2
 4220,饲料盐基 Universal Mixture,base,base-05,2903,,欧洲鳇,normal,2
+4220,饲料盐基 Universal Mixture,base,base-05,5336,,特殊纵带泥鳅,unique,0
 4230,饲料盐基 Big Riverine Breamer,base,base-06,2401,Bream,欧鳊,normal,43
 4230,饲料盐基 Big Riverine Breamer,base,base-06,41,CarpY,幼鲤鱼,young,40
 4230,饲料盐基 Big Riverine Breamer,base,base-06,42,Carp,鲤鱼,normal,40
@@ -919,7 +924,6 @@
 4240,饲料盐基 Carp Rival,base,base-07,3006,,奖杯黑口新虾虎鱼,trophy,20
 4240,饲料盐基 Carp Rival,base,base-07,3007,,欧洲鳗鲡,normal,20
 4240,饲料盐基 Carp Rival,base,base-07,3008,,奖杯 欧洲鳗鲡,trophy,20
-4240,饲料盐基 Carp Rival,base,base-07,3010,,纵带泥鳅,normal,20
 4240,饲料盐基 Carp Rival,base,base-07,3012,,葛氏鲈塘鳢,normal,20
 4240,饲料盐基 Carp Rival,base,base-07,3017,,欧川鲽,normal,20
 4240,饲料盐基 Carp Rival,base,base-07,2101,,欧鲶,normal,15
@@ -931,7 +935,6 @@
 4240,饲料盐基 Carp Rival,base,base-07,2809,,欧鲌,normal,15
 4240,饲料盐基 Carp Rival,base,base-07,2810,,软口鱼,normal,15
 4240,饲料盐基 Carp Rival,base,base-07,3009,,特殊欧洲鳗鲡,unique,15
-4240,饲料盐基 Carp Rival,base,base-07,3011,,奖杯纵带泥鳅,trophy,15
 4240,饲料盐基 Carp Rival,base,base-07,3013,,奖杯葛氏鲈塘鳢,trophy,15
 4240,饲料盐基 Carp Rival,base,base-07,3014,,厚唇灰鲻鱼,normal,15
 4240,饲料盐基 Carp Rival,base,base-07,3018,,奖杯欧川鲽,trophy,15
@@ -961,6 +964,7 @@
 4240,饲料盐基 Carp Rival,base,base-07,2503,,赤稍雅罗鱼,normal,7
 4240,饲料盐基 Carp Rival,base,base-07,2504,,奖杯赤稍雅罗鱼,trophy,7
 4240,饲料盐基 Carp Rival,base,base-07,2505,,特殊赤稍雅罗鱼,unique,7
+4240,饲料盐基 Carp Rival,base,base-07,3010,,纵带泥鳅,normal,4
 4240,饲料盐基 Carp Rival,base,base-07,2000,,河鲈,normal,3
 4240,饲料盐基 Carp Rival,base,base-07,2001,,奖杯河鲈,trophy,3
 4240,饲料盐基 Carp Rival,base,base-07,2002,,独特河鲈,unique,3
@@ -990,6 +994,8 @@
 4240,饲料盐基 Carp Rival,base,base-07,2901,,奖杯小体鲟,trophy,3
 4240,饲料盐基 Carp Rival,base,base-07,2902,,特殊小体鲟,unique,3
 4240,饲料盐基 Carp Rival,base,base-07,2903,,欧洲鳇,normal,3
+4240,饲料盐基 Carp Rival,base,base-07,3011,,奖杯纵带泥鳅,trophy,3
+4240,饲料盐基 Carp Rival,base,base-07,5336,,特殊纵带泥鳅,unique,0
 4250,饲料盐基 Catfish Destroyer,base,base-08,2100,,年轻欧鲶,young,40
 4250,饲料盐基 Catfish Destroyer,base,base-08,2101,,欧鲶,normal,40
 4250,饲料盐基 Catfish Destroyer,base,base-08,2300,,丁鱥,normal,40
@@ -1063,7 +1069,6 @@
 4250,饲料盐基 Catfish Destroyer,base,base-08,3003,,特殊欧飘鱼,unique,20
 4250,饲料盐基 Catfish Destroyer,base,base-08,3005,,黑口新虾虎鱼,normal,20
 4250,饲料盐基 Catfish Destroyer,base,base-08,3006,,奖杯黑口新虾虎鱼,trophy,20
-4250,饲料盐基 Catfish Destroyer,base,base-08,3010,,纵带泥鳅,normal,20
 4250,饲料盐基 Catfish Destroyer,base,base-08,3012,,葛氏鲈塘鳢,normal,20
 4250,饲料盐基 Catfish Destroyer,base,base-08,4410,,奖杯尖齿胡鲶,trophy,20
 4250,饲料盐基 Catfish Destroyer,base,base-08,4440,,奖杯长丝异鳃鲶,trophy,20
@@ -1098,7 +1103,6 @@
 4250,饲料盐基 Catfish Destroyer,base,base-08,2810,,软口鱼,normal,15
 4250,饲料盐基 Catfish Destroyer,base,base-08,2811,,奖杯软口鱼,trophy,15
 4250,饲料盐基 Catfish Destroyer,base,base-08,2812,,特殊软口鱼,unique,15
-4250,饲料盐基 Catfish Destroyer,base,base-08,3011,,奖杯纵带泥鳅,trophy,15
 4250,饲料盐基 Catfish Destroyer,base,base-08,3013,,奖杯葛氏鲈塘鳢,trophy,15
 4250,饲料盐基 Catfish Destroyer,base,base-08,3014,,厚唇灰鲻鱼,normal,15
 4250,饲料盐基 Catfish Destroyer,base,base-08,4420,,特殊尖齿胡鲶,unique,15
@@ -1109,6 +1113,7 @@
 4250,饲料盐基 Catfish Destroyer,base,base-08,2606,,苦味鳑鲏,normal,10
 4250,饲料盐基 Catfish Destroyer,base,base-08,3016,,特殊厚唇灰鲻鱼,unique,10
 4250,饲料盐基 Catfish Destroyer,base,base-08,4910,,特殊刚果黄鱼,unique,10
+4250,饲料盐基 Catfish Destroyer,base,base-08,3010,,纵带泥鳅,normal,5
 4250,饲料盐基 Catfish Destroyer,base,base-08,2000,,河鲈,normal,3
 4250,饲料盐基 Catfish Destroyer,base,base-08,2001,,奖杯河鲈,trophy,3
 4250,饲料盐基 Catfish Destroyer,base,base-08,2002,,独特河鲈,unique,3
@@ -1134,6 +1139,8 @@
 4250,饲料盐基 Catfish Destroyer,base,base-08,2760,,西伯利亚哲罗鲑,normal,3
 4250,饲料盐基 Catfish Destroyer,base,base-08,2761,,奖杯西伯利亚哲罗鲑,trophy,3
 4250,饲料盐基 Catfish Destroyer,base,base-08,2762,,特殊西伯利亚哲罗鲑,unique,3
+4250,饲料盐基 Catfish Destroyer,base,base-08,3011,,奖杯纵带泥鳅,trophy,3
+4250,饲料盐基 Catfish Destroyer,base,base-08,5336,,特殊纵带泥鳅,unique,0
 31166,饲料盐基「姜饼」,base,base-09,2216,,白鲢,normal,45
 31166,饲料盐基「姜饼」,base,base-09,2222,,F1杂交鲤鱼,normal,45
 31166,饲料盐基「姜饼」,base,base-09,2410,,白眼欧鳊,normal,45
@@ -1196,7 +1203,6 @@
 31166,饲料盐基「姜饼」,base,base-09,3006,,奖杯黑口新虾虎鱼,trophy,20
 31166,饲料盐基「姜饼」,base,base-09,3007,,欧洲鳗鲡,normal,20
 31166,饲料盐基「姜饼」,base,base-09,3008,,奖杯 欧洲鳗鲡,trophy,20
-31166,饲料盐基「姜饼」,base,base-09,3010,,纵带泥鳅,normal,20
 31166,饲料盐基「姜饼」,base,base-09,3012,,葛氏鲈塘鳢,normal,20
 31166,饲料盐基「姜饼」,base,base-09,3017,,欧川鲽,normal,20
 31166,饲料盐基「姜饼」,base,base-09,2101,,欧鲶,normal,15
@@ -1206,7 +1212,6 @@
 31166,饲料盐基「姜饼」,base,base-09,2800,,湖拟鲤,normal,15
 31166,饲料盐基「姜饼」,base,base-09,2803,,红眼鱼,normal,15
 31166,饲料盐基「姜饼」,base,base-09,3009,,特殊欧洲鳗鲡,unique,15
-31166,饲料盐基「姜饼」,base,base-09,3011,,奖杯纵带泥鳅,trophy,15
 31166,饲料盐基「姜饼」,base,base-09,3013,,奖杯葛氏鲈塘鳢,trophy,15
 31166,饲料盐基「姜饼」,base,base-09,3014,,厚唇灰鲻鱼,normal,15
 31166,饲料盐基「姜饼」,base,base-09,3018,,奖杯欧川鲽,trophy,15
@@ -1221,180 +1226,9 @@
 31166,饲料盐基「姜饼」,base,base-09,2511,,特殊雅罗鱼,unique,10
 31166,饲料盐基「姜饼」,base,base-09,3016,,特殊厚唇灰鲻鱼,unique,10
 31166,饲料盐基「姜饼」,base,base-09,3019,,特殊欧川鲽,unique,10
-31168,经典马马利加,base,base-09,2216,,白鲢,normal,45
-31168,经典马马利加,base,base-09,2222,,F1杂交鲤鱼,normal,45
-31168,经典马马利加,base,base-09,2410,,白眼欧鳊,normal,45
-31168,经典马马利加,base,base-09,2600,,银鲫,normal,45
-31168,经典马马利加,base,base-09,2603,,黑鲫,normal,45
-31168,经典马马利加,base,base-09,41,,幼鲤鱼,young,40
-31168,经典马马利加,base,base-09,42,,鲤鱼,normal,40
-31168,经典马马利加,base,base-09,2207,,幽灵鲤鱼,normal,40
-31168,经典马马利加,base,base-09,2210,,草鱼,normal,40
-31168,经典马马利加,base,base-09,2217,,奖杯白鲢,trophy,40
-31168,经典马马利加,base,base-09,2223,,奖杯F1杂交鲤鱼,trophy,40
-31168,经典马马利加,base,base-09,2300,,丁鱥,normal,40
-31168,经典马马利加,base,base-09,2411,,奖杯白眼欧鳊,trophy,40
-31168,经典马马利加,base,base-09,2601,,奖杯银鲫,trophy,40
-31168,经典马马利加,base,base-09,2604,,奖杯黑鲫,trophy,40
-31168,经典马马利加,base,base-09,43,,奖杯鲤鱼,trophy,37
-31168,经典马马利加,base,base-09,2208,,奖杯幽灵鲤鱼,trophy,37
-31168,经典马马利加,base,base-09,2211,,奖杯草鱼,trophy,37
-31168,经典马马利加,base,base-09,44,,特殊鲤鱼,unique,35
-31168,经典马马利加,base,base-09,2200,,年轻镜鲤,young,35
-31168,经典马马利加,base,base-09,2201,,镜鲤,normal,35
-31168,经典马马利加,base,base-09,2202,,奖杯镜鲤,trophy,35
-31168,经典马马利加,base,base-09,2204,,裸鲤,normal,35
-31168,经典马马利加,base,base-09,2209,,特殊幽灵鲤鱼,unique,35
-31168,经典马马利加,base,base-09,2212,,特殊草鱼,unique,35
-31168,经典马马利加,base,base-09,2224,,特殊F1杂交鲤鱼,unique,35
-31168,经典马马利加,base,base-09,2301,,奖杯丁鱥,trophy,35
-31168,经典马马利加,base,base-09,2401,,欧鳊,normal,35
-31168,经典马马利加,base,base-09,2402,,奖杯欧鳊,trophy,35
-31168,经典马马利加,base,base-09,2404,,粗鳞鳊,normal,35
-31168,经典马马利加,base,base-09,2405,,奖杯粗鳞鳊,trophy,35
-31168,经典马马利加,base,base-09,2407,,上口欧鳊,normal,35
-31168,经典马马利加,base,base-09,2408,,奖杯上口欧鳊,trophy,35
-31168,经典马马利加,base,base-09,2602,,特殊银鲫,unique,35
-31168,经典马马利加,base,base-09,2605,,特殊黑鲫,unique,35
-31168,经典马马利加,base,base-09,2203,,特殊镜鲤,unique,30
-31168,经典马马利加,base,base-09,2205,,奖杯裸鲤,trophy,30
-31168,经典马马利加,base,base-09,2206,,特殊裸鲤,unique,30
-31168,经典马马利加,base,base-09,2218,,特殊白鲢,unique,30
-31168,经典马马利加,base,base-09,2302,,特殊丁鱥,unique,30
-31168,经典马马利加,base,base-09,2403,,特殊欧鳊,unique,30
-31168,经典马马利加,base,base-09,2406,,特殊粗鳞鳊,unique,30
-31168,经典马马利加,base,base-09,2409,,特殊上口欧鳊,unique,30
-31168,经典马马利加,base,base-09,2412,,特殊白眼欧鳊,unique,30
-31168,经典马马利加,base,base-09,2219,,花鲢鱼,normal,25
-31168,经典马马利加,base,base-09,3000,,鮈鱼,normal,25
-31168,经典马马利加,base,base-09,3004,,猴虾虎鱼,normal,25
-31168,经典马马利加,base,base-09,2100,,年轻欧鲶,young,20
-31168,经典马马利加,base,base-09,2220,,奖杯花鲢鱼,trophy,20
-31168,经典马马利加,base,base-09,2221,,特殊花鲢鱼,unique,20
-31168,经典马马利加,base,base-09,2606,,苦味鳑鲏,normal,20
-31168,经典马马利加,base,base-09,2801,,奖杯湖拟鲤,trophy,20
-31168,经典马马利加,base,base-09,2802,,特殊湖拟鲤,unique,20
-31168,经典马马利加,base,base-09,2804,,奖杯红眼鱼,trophy,20
-31168,经典马马利加,base,base-09,2805,,特殊红眼鱼,unique,20
-31168,经典马马利加,base,base-09,3001,,欧飘鱼,normal,20
-31168,经典马马利加,base,base-09,3002,,奖杯欧飘鱼,trophy,20
-31168,经典马马利加,base,base-09,3003,,特殊欧飘鱼,unique,20
-31168,经典马马利加,base,base-09,3005,,黑口新虾虎鱼,normal,20
-31168,经典马马利加,base,base-09,3006,,奖杯黑口新虾虎鱼,trophy,20
-31168,经典马马利加,base,base-09,3007,,欧洲鳗鲡,normal,20
-31168,经典马马利加,base,base-09,3008,,奖杯 欧洲鳗鲡,trophy,20
-31168,经典马马利加,base,base-09,3010,,纵带泥鳅,normal,20
-31168,经典马马利加,base,base-09,3012,,葛氏鲈塘鳢,normal,20
-31168,经典马马利加,base,base-09,3017,,欧川鲽,normal,20
-31168,经典马马利加,base,base-09,2101,,欧鲶,normal,15
-31168,经典马马利加,base,base-09,2500,,欧鲢,normal,15
-31168,经典马马利加,base,base-09,2506,,高体雅罗鱼,normal,15
-31168,经典马马利加,base,base-09,2509,,雅罗鱼,normal,15
-31168,经典马马利加,base,base-09,2800,,湖拟鲤,normal,15
-31168,经典马马利加,base,base-09,2803,,红眼鱼,normal,15
-31168,经典马马利加,base,base-09,3009,,特殊欧洲鳗鲡,unique,15
-31168,经典马马利加,base,base-09,3011,,奖杯纵带泥鳅,trophy,15
-31168,经典马马利加,base,base-09,3013,,奖杯葛氏鲈塘鳢,trophy,15
-31168,经典马马利加,base,base-09,3014,,厚唇灰鲻鱼,normal,15
-31168,经典马马利加,base,base-09,3018,,奖杯欧川鲽,trophy,15
-31168,经典马马利加,base,base-09,2501,,奖杯欧鲢,trophy,12
-31168,经典马马利加,base,base-09,2507,,奖杯高体雅罗鱼,trophy,12
-31168,经典马马利加,base,base-09,2510,,奖杯雅罗鱼,trophy,12
-31168,经典马马利加,base,base-09,3015,,奖杯厚唇灰鲻鱼,trophy,12
-31168,经典马马利加,base,base-09,2102,,奖杯欧鲶,trophy,10
-31168,经典马马利加,base,base-09,2103,,特殊欧鲶,unique,10
-31168,经典马马利加,base,base-09,2502,,特殊欧鲢,unique,10
-31168,经典马马利加,base,base-09,2508,,特殊高体雅罗鱼,unique,10
-31168,经典马马利加,base,base-09,2511,,特殊雅罗鱼,unique,10
-31168,经典马马利加,base,base-09,3016,,特殊厚唇灰鲻鱼,unique,10
-31168,经典马马利加,base,base-09,3019,,特殊欧川鲽,unique,10
-31171,草莓马马利加,base,base-09,2216,,白鲢,normal,45
-31171,草莓马马利加,base,base-09,2222,,F1杂交鲤鱼,normal,45
-31171,草莓马马利加,base,base-09,2410,,白眼欧鳊,normal,45
-31171,草莓马马利加,base,base-09,2600,,银鲫,normal,45
-31171,草莓马马利加,base,base-09,2603,,黑鲫,normal,45
-31171,草莓马马利加,base,base-09,41,,幼鲤鱼,young,40
-31171,草莓马马利加,base,base-09,42,,鲤鱼,normal,40
-31171,草莓马马利加,base,base-09,2207,,幽灵鲤鱼,normal,40
-31171,草莓马马利加,base,base-09,2210,,草鱼,normal,40
-31171,草莓马马利加,base,base-09,2217,,奖杯白鲢,trophy,40
-31171,草莓马马利加,base,base-09,2223,,奖杯F1杂交鲤鱼,trophy,40
-31171,草莓马马利加,base,base-09,2300,,丁鱥,normal,40
-31171,草莓马马利加,base,base-09,2411,,奖杯白眼欧鳊,trophy,40
-31171,草莓马马利加,base,base-09,2601,,奖杯银鲫,trophy,40
-31171,草莓马马利加,base,base-09,2604,,奖杯黑鲫,trophy,40
-31171,草莓马马利加,base,base-09,43,,奖杯鲤鱼,trophy,37
-31171,草莓马马利加,base,base-09,2208,,奖杯幽灵鲤鱼,trophy,37
-31171,草莓马马利加,base,base-09,2211,,奖杯草鱼,trophy,37
-31171,草莓马马利加,base,base-09,44,,特殊鲤鱼,unique,35
-31171,草莓马马利加,base,base-09,2200,,年轻镜鲤,young,35
-31171,草莓马马利加,base,base-09,2201,,镜鲤,normal,35
-31171,草莓马马利加,base,base-09,2202,,奖杯镜鲤,trophy,35
-31171,草莓马马利加,base,base-09,2204,,裸鲤,normal,35
-31171,草莓马马利加,base,base-09,2209,,特殊幽灵鲤鱼,unique,35
-31171,草莓马马利加,base,base-09,2212,,特殊草鱼,unique,35
-31171,草莓马马利加,base,base-09,2224,,特殊F1杂交鲤鱼,unique,35
-31171,草莓马马利加,base,base-09,2301,,奖杯丁鱥,trophy,35
-31171,草莓马马利加,base,base-09,2401,,欧鳊,normal,35
-31171,草莓马马利加,base,base-09,2402,,奖杯欧鳊,trophy,35
-31171,草莓马马利加,base,base-09,2404,,粗鳞鳊,normal,35
-31171,草莓马马利加,base,base-09,2405,,奖杯粗鳞鳊,trophy,35
-31171,草莓马马利加,base,base-09,2407,,上口欧鳊,normal,35
-31171,草莓马马利加,base,base-09,2408,,奖杯上口欧鳊,trophy,35
-31171,草莓马马利加,base,base-09,2602,,特殊银鲫,unique,35
-31171,草莓马马利加,base,base-09,2605,,特殊黑鲫,unique,35
-31171,草莓马马利加,base,base-09,2203,,特殊镜鲤,unique,30
-31171,草莓马马利加,base,base-09,2205,,奖杯裸鲤,trophy,30
-31171,草莓马马利加,base,base-09,2206,,特殊裸鲤,unique,30
-31171,草莓马马利加,base,base-09,2218,,特殊白鲢,unique,30
-31171,草莓马马利加,base,base-09,2302,,特殊丁鱥,unique,30
-31171,草莓马马利加,base,base-09,2403,,特殊欧鳊,unique,30
-31171,草莓马马利加,base,base-09,2406,,特殊粗鳞鳊,unique,30
-31171,草莓马马利加,base,base-09,2409,,特殊上口欧鳊,unique,30
-31171,草莓马马利加,base,base-09,2412,,特殊白眼欧鳊,unique,30
-31171,草莓马马利加,base,base-09,2219,,花鲢鱼,normal,25
-31171,草莓马马利加,base,base-09,3000,,鮈鱼,normal,25
-31171,草莓马马利加,base,base-09,3004,,猴虾虎鱼,normal,25
-31171,草莓马马利加,base,base-09,2100,,年轻欧鲶,young,20
-31171,草莓马马利加,base,base-09,2220,,奖杯花鲢鱼,trophy,20
-31171,草莓马马利加,base,base-09,2221,,特殊花鲢鱼,unique,20
-31171,草莓马马利加,base,base-09,2606,,苦味鳑鲏,normal,20
-31171,草莓马马利加,base,base-09,2801,,奖杯湖拟鲤,trophy,20
-31171,草莓马马利加,base,base-09,2802,,特殊湖拟鲤,unique,20
-31171,草莓马马利加,base,base-09,2804,,奖杯红眼鱼,trophy,20
-31171,草莓马马利加,base,base-09,2805,,特殊红眼鱼,unique,20
-31171,草莓马马利加,base,base-09,3001,,欧飘鱼,normal,20
-31171,草莓马马利加,base,base-09,3002,,奖杯欧飘鱼,trophy,20
-31171,草莓马马利加,base,base-09,3003,,特殊欧飘鱼,unique,20
-31171,草莓马马利加,base,base-09,3005,,黑口新虾虎鱼,normal,20
-31171,草莓马马利加,base,base-09,3006,,奖杯黑口新虾虎鱼,trophy,20
-31171,草莓马马利加,base,base-09,3007,,欧洲鳗鲡,normal,20
-31171,草莓马马利加,base,base-09,3008,,奖杯 欧洲鳗鲡,trophy,20
-31171,草莓马马利加,base,base-09,3010,,纵带泥鳅,normal,20
-31171,草莓马马利加,base,base-09,3012,,葛氏鲈塘鳢,normal,20
-31171,草莓马马利加,base,base-09,3017,,欧川鲽,normal,20
-31171,草莓马马利加,base,base-09,2101,,欧鲶,normal,15
-31171,草莓马马利加,base,base-09,2500,,欧鲢,normal,15
-31171,草莓马马利加,base,base-09,2506,,高体雅罗鱼,normal,15
-31171,草莓马马利加,base,base-09,2509,,雅罗鱼,normal,15
-31171,草莓马马利加,base,base-09,2800,,湖拟鲤,normal,15
-31171,草莓马马利加,base,base-09,2803,,红眼鱼,normal,15
-31171,草莓马马利加,base,base-09,3009,,特殊欧洲鳗鲡,unique,15
-31171,草莓马马利加,base,base-09,3011,,奖杯纵带泥鳅,trophy,15
-31171,草莓马马利加,base,base-09,3013,,奖杯葛氏鲈塘鳢,trophy,15
-31171,草莓马马利加,base,base-09,3014,,厚唇灰鲻鱼,normal,15
-31171,草莓马马利加,base,base-09,3018,,奖杯欧川鲽,trophy,15
-31171,草莓马马利加,base,base-09,2501,,奖杯欧鲢,trophy,12
-31171,草莓马马利加,base,base-09,2507,,奖杯高体雅罗鱼,trophy,12
-31171,草莓马马利加,base,base-09,2510,,奖杯雅罗鱼,trophy,12
-31171,草莓马马利加,base,base-09,3015,,奖杯厚唇灰鲻鱼,trophy,12
-31171,草莓马马利加,base,base-09,2102,,奖杯欧鲶,trophy,10
-31171,草莓马马利加,base,base-09,2103,,特殊欧鲶,unique,10
-31171,草莓马马利加,base,base-09,2502,,特殊欧鲢,unique,10
-31171,草莓马马利加,base,base-09,2508,,特殊高体雅罗鱼,unique,10
-31171,草莓马马利加,base,base-09,2511,,特殊雅罗鱼,unique,10
-31171,草莓马马利加,base,base-09,3016,,特殊厚唇灰鲻鱼,unique,10
-31171,草莓马马利加,base,base-09,3019,,特殊欧川鲽,unique,10
+31166,饲料盐基「姜饼」,base,base-09,3010,,纵带泥鳅,normal,4
+31166,饲料盐基「姜饼」,base,base-09,3011,,奖杯纵带泥鳅,trophy,3
+31166,饲料盐基「姜饼」,base,base-09,5336,,特殊纵带泥鳅,unique,0
 31167,饲料盐基「玉米泡芙」,base,base-10,2216,SilverCarp,白鲢,normal,45
 31167,饲料盐基「玉米泡芙」,base,base-10,2222,F1Carp,F1杂交鲤鱼,normal,45
 31167,饲料盐基「玉米泡芙」,base,base-10,2401,Bream,欧鳊,normal,45
@@ -1483,268 +1317,445 @@
 31167,饲料盐基「玉米泡芙」,base,base-10,3010,Weatherfish,纵带泥鳅,normal,5
 31167,饲料盐基「玉米泡芙」,base,base-10,3011,WeatherfishT,奖杯纵带泥鳅,trophy,3
 31167,饲料盐基「玉米泡芙」,base,base-10,5336,WeatherfishU,特殊纵带泥鳅,unique,0
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2216,,白鲢,normal,45
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2222,,F1杂交鲤鱼,normal,45
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2401,,欧鳊,normal,45
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2402,,奖杯欧鳊,trophy,45
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2404,,粗鳞鳊,normal,45
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2407,,上口欧鳊,normal,45
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2410,,白眼欧鳊,normal,45
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2600,,银鲫,normal,45
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2603,,黑鲫,normal,45
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,41,,幼鲤鱼,young,40
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,42,,鲤鱼,normal,40
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2207,,幽灵鲤鱼,normal,40
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2210,,草鱼,normal,40
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2217,,奖杯白鲢,trophy,40
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2223,,奖杯F1杂交鲤鱼,trophy,40
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2300,,丁鱥,normal,40
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2405,,奖杯粗鳞鳊,trophy,40
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2408,,奖杯上口欧鳊,trophy,40
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2411,,奖杯白眼欧鳊,trophy,40
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2601,,奖杯银鲫,trophy,40
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2604,,奖杯黑鲫,trophy,40
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,43,,奖杯鲤鱼,trophy,37
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2208,,奖杯幽灵鲤鱼,trophy,37
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2211,,奖杯草鱼,trophy,37
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,44,,特殊鲤鱼,unique,35
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2200,,年轻镜鲤,young,35
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2201,,镜鲤,normal,35
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2202,,奖杯镜鲤,trophy,35
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2204,,裸鲤,normal,35
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2209,,特殊幽灵鲤鱼,unique,35
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2212,,特殊草鱼,unique,35
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2224,,特殊F1杂交鲤鱼,unique,35
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2301,,奖杯丁鱥,trophy,35
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2602,,特殊银鲫,unique,35
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2605,,特殊黑鲫,unique,35
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2100,,年轻欧鲶,young,30
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2203,,特殊镜鲤,unique,30
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2205,,奖杯裸鲤,trophy,30
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2206,,特殊裸鲤,unique,30
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2218,,特殊白鲢,unique,30
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2302,,特殊丁鱥,unique,30
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2403,,特殊欧鳊,unique,30
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2406,,特殊粗鳞鳊,unique,30
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2409,,特殊上口欧鳊,unique,30
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2412,,特殊白眼欧鳊,unique,30
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2500,,欧鲢,normal,30
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2219,,花鲢鱼,normal,25
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2501,,奖杯欧鲢,trophy,25
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3000,,鮈鱼,normal,25
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3004,,猴虾虎鱼,normal,25
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2220,,奖杯花鲢鱼,trophy,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2221,,特殊花鲢鱼,unique,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2606,,苦味鳑鲏,normal,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2801,,奖杯湖拟鲤,trophy,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2802,,特殊湖拟鲤,unique,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2804,,奖杯红眼鱼,trophy,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2805,,特殊红眼鱼,unique,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3001,,欧飘鱼,normal,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3002,,奖杯欧飘鱼,trophy,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3003,,特殊欧飘鱼,unique,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3005,,黑口新虾虎鱼,normal,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3006,,奖杯黑口新虾虎鱼,trophy,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3007,,欧洲鳗鲡,normal,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3008,,奖杯 欧洲鳗鲡,trophy,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3010,,纵带泥鳅,normal,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3012,,葛氏鲈塘鳢,normal,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3017,,欧川鲽,normal,20
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2101,,欧鲶,normal,15
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2506,,高体雅罗鱼,normal,15
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2509,,雅罗鱼,normal,15
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2800,,湖拟鲤,normal,15
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2803,,红眼鱼,normal,15
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3009,,特殊欧洲鳗鲡,unique,15
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3011,,奖杯纵带泥鳅,trophy,15
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3013,,奖杯葛氏鲈塘鳢,trophy,15
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3014,,厚唇灰鲻鱼,normal,15
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3018,,奖杯欧川鲽,trophy,15
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2507,,奖杯高体雅罗鱼,trophy,12
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2510,,奖杯雅罗鱼,trophy,12
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3015,,奖杯厚唇灰鲻鱼,trophy,12
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2102,,奖杯欧鲶,trophy,10
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2103,,特殊欧鲶,unique,10
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2502,,特殊欧鲢,unique,10
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2508,,特殊高体雅罗鱼,unique,10
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,2511,,特殊雅罗鱼,unique,10
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3016,,特殊厚唇灰鲻鱼,unique,10
-31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-11,3019,,特殊欧川鲽,unique,10
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2216,,白鲢,normal,45
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2222,,F1杂交鲤鱼,normal,45
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2401,,欧鳊,normal,45
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2402,,奖杯欧鳊,trophy,45
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2404,,粗鳞鳊,normal,45
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2407,,上口欧鳊,normal,45
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2410,,白眼欧鳊,normal,45
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2600,,银鲫,normal,45
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2603,,黑鲫,normal,45
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,41,,幼鲤鱼,young,40
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,42,,鲤鱼,normal,40
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2207,,幽灵鲤鱼,normal,40
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2210,,草鱼,normal,40
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2217,,奖杯白鲢,trophy,40
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2223,,奖杯F1杂交鲤鱼,trophy,40
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2300,,丁鱥,normal,40
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2405,,奖杯粗鳞鳊,trophy,40
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2408,,奖杯上口欧鳊,trophy,40
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2411,,奖杯白眼欧鳊,trophy,40
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2601,,奖杯银鲫,trophy,40
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2604,,奖杯黑鲫,trophy,40
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,43,,奖杯鲤鱼,trophy,37
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2208,,奖杯幽灵鲤鱼,trophy,37
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2211,,奖杯草鱼,trophy,37
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,44,,特殊鲤鱼,unique,35
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2200,,年轻镜鲤,young,35
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2201,,镜鲤,normal,35
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2202,,奖杯镜鲤,trophy,35
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2204,,裸鲤,normal,35
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2209,,特殊幽灵鲤鱼,unique,35
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2212,,特殊草鱼,unique,35
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2224,,特殊F1杂交鲤鱼,unique,35
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2301,,奖杯丁鱥,trophy,35
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2602,,特殊银鲫,unique,35
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2605,,特殊黑鲫,unique,35
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2100,,年轻欧鲶,young,30
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2203,,特殊镜鲤,unique,30
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2205,,奖杯裸鲤,trophy,30
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2206,,特殊裸鲤,unique,30
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2218,,特殊白鲢,unique,30
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2302,,特殊丁鱥,unique,30
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2403,,特殊欧鳊,unique,30
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2406,,特殊粗鳞鳊,unique,30
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2409,,特殊上口欧鳊,unique,30
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2412,,特殊白眼欧鳊,unique,30
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2500,,欧鲢,normal,30
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2219,,花鲢鱼,normal,25
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2501,,奖杯欧鲢,trophy,25
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3000,,鮈鱼,normal,25
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3004,,猴虾虎鱼,normal,25
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2220,,奖杯花鲢鱼,trophy,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2221,,特殊花鲢鱼,unique,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2606,,苦味鳑鲏,normal,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2801,,奖杯湖拟鲤,trophy,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2802,,特殊湖拟鲤,unique,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2804,,奖杯红眼鱼,trophy,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2805,,特殊红眼鱼,unique,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3001,,欧飘鱼,normal,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3002,,奖杯欧飘鱼,trophy,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3003,,特殊欧飘鱼,unique,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3005,,黑口新虾虎鱼,normal,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3006,,奖杯黑口新虾虎鱼,trophy,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3007,,欧洲鳗鲡,normal,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3008,,奖杯 欧洲鳗鲡,trophy,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3010,,纵带泥鳅,normal,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3012,,葛氏鲈塘鳢,normal,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3017,,欧川鲽,normal,20
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2101,,欧鲶,normal,15
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2506,,高体雅罗鱼,normal,15
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2509,,雅罗鱼,normal,15
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2800,,湖拟鲤,normal,15
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2803,,红眼鱼,normal,15
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3009,,特殊欧洲鳗鲡,unique,15
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3011,,奖杯纵带泥鳅,trophy,15
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3013,,奖杯葛氏鲈塘鳢,trophy,15
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3014,,厚唇灰鲻鱼,normal,15
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3018,,奖杯欧川鲽,trophy,15
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2507,,奖杯高体雅罗鱼,trophy,12
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2510,,奖杯雅罗鱼,trophy,12
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3015,,奖杯厚唇灰鲻鱼,trophy,12
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2102,,奖杯欧鲶,trophy,10
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2103,,特殊欧鲶,unique,10
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2502,,特殊欧鲢,unique,10
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2508,,特殊高体雅罗鱼,unique,10
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,2511,,特殊雅罗鱼,unique,10
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3016,,特殊厚唇灰鲻鱼,unique,10
-31173,間歇泉「穆利内克斯」- 水蚤,base,base-11,3019,,特殊欧川鲽,unique,10
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2216,SilverCarp,白鲢,normal,45
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2222,F1Carp,F1杂交鲤鱼,normal,45
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2401,Bream,欧鳊,normal,45
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2402,BreamT,奖杯欧鳊,trophy,45
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2404,SilverBream,粗鳞鳊,normal,45
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2407,BlueBream,上口欧鳊,normal,45
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2410,WhiteEyeBream,白眼欧鳊,normal,45
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2600,Carassius,银鲫,normal,45
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2603,GoldenCarassius,黑鲫,normal,45
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,41,CarpY,幼鲤鱼,young,40
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,42,Carp,鲤鱼,normal,40
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2207,GhostCarp,幽灵鲤鱼,normal,40
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2210,GrassCarp,草鱼,normal,40
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2217,SilverCarpT,奖杯白鲢,trophy,40
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2223,F1CarpT,奖杯F1杂交鲤鱼,trophy,40
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2300,Tench,丁鱥,normal,40
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2405,SilverBreamT,奖杯粗鳞鳊,trophy,40
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2408,BlueBreamT,奖杯上口欧鳊,trophy,40
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2411,WhiteEyeBreamT,奖杯白眼欧鳊,trophy,40
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2601,CarassiusT,奖杯银鲫,trophy,40
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2604,GoldenCarassiusT,奖杯黑鲫,trophy,40
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,43,CarpT,奖杯鲤鱼,trophy,37
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2208,GhostCarpT,奖杯幽灵鲤鱼,trophy,37
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2211,GrassCarpT,奖杯草鱼,trophy,37
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,44,CarpU,特殊鲤鱼,unique,35
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2200,MirCarpY,年轻镜鲤,young,35
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2201,MirCarp,镜鲤,normal,35
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2202,MirCarpT,奖杯镜鲤,trophy,35
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2204,NakedCarp,裸鲤,normal,35
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2209,GhostCarpU,特殊幽灵鲤鱼,unique,35
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2212,GrassCarpU,特殊草鱼,unique,35
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2224,F1CarpU,特殊F1杂交鲤鱼,unique,35
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2301,TenchT,奖杯丁鱥,trophy,35
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2602,CarassiusU,特殊银鲫,unique,35
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2605,GoldenCarassiusU,特殊黑鲫,unique,35
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2100,WelsCatfishY,年轻欧鲶,young,30
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2203,MirCarpU,特殊镜鲤,unique,30
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2205,NakedCarpT,奖杯裸鲤,trophy,30
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2206,NakedCarpU,特殊裸鲤,unique,30
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2218,SilverCarpU,特殊白鲢,unique,30
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2302,TenchU,特殊丁鱥,unique,30
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2403,BreamU,特殊欧鳊,unique,30
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2406,SilverBreamU,特殊粗鳞鳊,unique,30
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2409,BlueBreamU,特殊上口欧鳊,unique,30
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2412,WhiteEyeBreamU,特殊白眼欧鳊,unique,30
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2500,EurChub,欧鲢,normal,30
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2219,BigheadCarp,花鲢鱼,normal,25
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2501,EurChubT,奖杯欧鲢,trophy,25
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3000,Gudgeon,鮈鱼,normal,25
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3004,MonkeyGoby,猴虾虎鱼,normal,25
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2220,BigheadCarpT,奖杯花鲢鱼,trophy,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2221,BigheadCarpU,特殊花鲢鱼,unique,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2606,Bitterling,苦味鳑鲏,normal,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2801,RoachT,奖杯湖拟鲤,trophy,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2802,RoachU,特殊湖拟鲤,unique,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2804,RuddT,奖杯红眼鱼,trophy,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2805,RuddU,特殊红眼鱼,unique,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3001,Ziege,欧飘鱼,normal,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3002,ZiegeT,奖杯欧飘鱼,trophy,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3003,ZiegeU,特殊欧飘鱼,unique,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3005,RoundGoby,黑口新虾虎鱼,normal,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3006,RoundGobyT,奖杯黑口新虾虎鱼,trophy,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3007,EuropeanEel,欧洲鳗鲡,normal,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3008,EuropeanEelT,奖杯 欧洲鳗鲡,trophy,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3012,Sleeper,葛氏鲈塘鳢,normal,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3017,Flounder,欧川鲽,normal,20
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2101,WelsCatfish,欧鲶,normal,15
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2506,Ide,高体雅罗鱼,normal,15
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2509,Dace,雅罗鱼,normal,15
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2800,Roach,湖拟鲤,normal,15
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2803,Rudd,红眼鱼,normal,15
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3009,EuropeanEelU,特殊欧洲鳗鲡,unique,15
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3013,SleeperT,奖杯葛氏鲈塘鳢,trophy,15
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3014,ThicklipMullet,厚唇灰鲻鱼,normal,15
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3018,FlounderT,奖杯欧川鲽,trophy,15
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2507,IdeT,奖杯高体雅罗鱼,trophy,12
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2510,DaceT,奖杯雅罗鱼,trophy,12
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3015,ThicklipMulletT,奖杯厚唇灰鲻鱼,trophy,12
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2102,WelsCatfishT,奖杯欧鲶,trophy,10
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2103,WelsCatfishU,特殊欧鲶,unique,10
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2502,EurChubU,特殊欧鲢,unique,10
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2508,IdeU,特殊高体雅罗鱼,unique,10
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,2511,DaceU,特殊雅罗鱼,unique,10
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3016,ThicklipMulletU,特殊厚唇灰鲻鱼,unique,10
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3019,FlounderU,特殊欧川鲽,unique,10
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3010,Weatherfish,纵带泥鳅,normal,2
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,3011,WeatherfishT,奖杯纵带泥鳅,trophy,1
-31174,間歇泉「穆利内克斯」- 私酒,base,base-12,5336,WeatherfishU,特殊纵带泥鳅,unique,0
+31168,经典马马利加,base,base-11,2216,,白鲢,normal,45
+31168,经典马马利加,base,base-11,2222,,F1杂交鲤鱼,normal,45
+31168,经典马马利加,base,base-11,2410,,白眼欧鳊,normal,45
+31168,经典马马利加,base,base-11,2600,,银鲫,normal,45
+31168,经典马马利加,base,base-11,2603,,黑鲫,normal,45
+31168,经典马马利加,base,base-11,41,,幼鲤鱼,young,40
+31168,经典马马利加,base,base-11,42,,鲤鱼,normal,40
+31168,经典马马利加,base,base-11,2207,,幽灵鲤鱼,normal,40
+31168,经典马马利加,base,base-11,2210,,草鱼,normal,40
+31168,经典马马利加,base,base-11,2217,,奖杯白鲢,trophy,40
+31168,经典马马利加,base,base-11,2223,,奖杯F1杂交鲤鱼,trophy,40
+31168,经典马马利加,base,base-11,2300,,丁鱥,normal,40
+31168,经典马马利加,base,base-11,2411,,奖杯白眼欧鳊,trophy,40
+31168,经典马马利加,base,base-11,2601,,奖杯银鲫,trophy,40
+31168,经典马马利加,base,base-11,2604,,奖杯黑鲫,trophy,40
+31168,经典马马利加,base,base-11,43,,奖杯鲤鱼,trophy,37
+31168,经典马马利加,base,base-11,2208,,奖杯幽灵鲤鱼,trophy,37
+31168,经典马马利加,base,base-11,2211,,奖杯草鱼,trophy,37
+31168,经典马马利加,base,base-11,44,,特殊鲤鱼,unique,35
+31168,经典马马利加,base,base-11,2200,,年轻镜鲤,young,35
+31168,经典马马利加,base,base-11,2201,,镜鲤,normal,35
+31168,经典马马利加,base,base-11,2202,,奖杯镜鲤,trophy,35
+31168,经典马马利加,base,base-11,2204,,裸鲤,normal,35
+31168,经典马马利加,base,base-11,2209,,特殊幽灵鲤鱼,unique,35
+31168,经典马马利加,base,base-11,2212,,特殊草鱼,unique,35
+31168,经典马马利加,base,base-11,2224,,特殊F1杂交鲤鱼,unique,35
+31168,经典马马利加,base,base-11,2301,,奖杯丁鱥,trophy,35
+31168,经典马马利加,base,base-11,2401,,欧鳊,normal,35
+31168,经典马马利加,base,base-11,2402,,奖杯欧鳊,trophy,35
+31168,经典马马利加,base,base-11,2404,,粗鳞鳊,normal,35
+31168,经典马马利加,base,base-11,2405,,奖杯粗鳞鳊,trophy,35
+31168,经典马马利加,base,base-11,2407,,上口欧鳊,normal,35
+31168,经典马马利加,base,base-11,2408,,奖杯上口欧鳊,trophy,35
+31168,经典马马利加,base,base-11,2602,,特殊银鲫,unique,35
+31168,经典马马利加,base,base-11,2605,,特殊黑鲫,unique,35
+31168,经典马马利加,base,base-11,2203,,特殊镜鲤,unique,30
+31168,经典马马利加,base,base-11,2205,,奖杯裸鲤,trophy,30
+31168,经典马马利加,base,base-11,2206,,特殊裸鲤,unique,30
+31168,经典马马利加,base,base-11,2218,,特殊白鲢,unique,30
+31168,经典马马利加,base,base-11,2302,,特殊丁鱥,unique,30
+31168,经典马马利加,base,base-11,2403,,特殊欧鳊,unique,30
+31168,经典马马利加,base,base-11,2406,,特殊粗鳞鳊,unique,30
+31168,经典马马利加,base,base-11,2409,,特殊上口欧鳊,unique,30
+31168,经典马马利加,base,base-11,2412,,特殊白眼欧鳊,unique,30
+31168,经典马马利加,base,base-11,2219,,花鲢鱼,normal,25
+31168,经典马马利加,base,base-11,3000,,鮈鱼,normal,25
+31168,经典马马利加,base,base-11,3004,,猴虾虎鱼,normal,25
+31168,经典马马利加,base,base-11,2100,,年轻欧鲶,young,20
+31168,经典马马利加,base,base-11,2220,,奖杯花鲢鱼,trophy,20
+31168,经典马马利加,base,base-11,2221,,特殊花鲢鱼,unique,20
+31168,经典马马利加,base,base-11,2606,,苦味鳑鲏,normal,20
+31168,经典马马利加,base,base-11,2801,,奖杯湖拟鲤,trophy,20
+31168,经典马马利加,base,base-11,2802,,特殊湖拟鲤,unique,20
+31168,经典马马利加,base,base-11,2804,,奖杯红眼鱼,trophy,20
+31168,经典马马利加,base,base-11,2805,,特殊红眼鱼,unique,20
+31168,经典马马利加,base,base-11,3001,,欧飘鱼,normal,20
+31168,经典马马利加,base,base-11,3002,,奖杯欧飘鱼,trophy,20
+31168,经典马马利加,base,base-11,3003,,特殊欧飘鱼,unique,20
+31168,经典马马利加,base,base-11,3005,,黑口新虾虎鱼,normal,20
+31168,经典马马利加,base,base-11,3006,,奖杯黑口新虾虎鱼,trophy,20
+31168,经典马马利加,base,base-11,3007,,欧洲鳗鲡,normal,20
+31168,经典马马利加,base,base-11,3008,,奖杯 欧洲鳗鲡,trophy,20
+31168,经典马马利加,base,base-11,3012,,葛氏鲈塘鳢,normal,20
+31168,经典马马利加,base,base-11,3017,,欧川鲽,normal,20
+31168,经典马马利加,base,base-11,2101,,欧鲶,normal,15
+31168,经典马马利加,base,base-11,2500,,欧鲢,normal,15
+31168,经典马马利加,base,base-11,2506,,高体雅罗鱼,normal,15
+31168,经典马马利加,base,base-11,2509,,雅罗鱼,normal,15
+31168,经典马马利加,base,base-11,2800,,湖拟鲤,normal,15
+31168,经典马马利加,base,base-11,2803,,红眼鱼,normal,15
+31168,经典马马利加,base,base-11,3009,,特殊欧洲鳗鲡,unique,15
+31168,经典马马利加,base,base-11,3013,,奖杯葛氏鲈塘鳢,trophy,15
+31168,经典马马利加,base,base-11,3014,,厚唇灰鲻鱼,normal,15
+31168,经典马马利加,base,base-11,3018,,奖杯欧川鲽,trophy,15
+31168,经典马马利加,base,base-11,2501,,奖杯欧鲢,trophy,12
+31168,经典马马利加,base,base-11,2507,,奖杯高体雅罗鱼,trophy,12
+31168,经典马马利加,base,base-11,2510,,奖杯雅罗鱼,trophy,12
+31168,经典马马利加,base,base-11,3015,,奖杯厚唇灰鲻鱼,trophy,12
+31168,经典马马利加,base,base-11,2102,,奖杯欧鲶,trophy,10
+31168,经典马马利加,base,base-11,2103,,特殊欧鲶,unique,10
+31168,经典马马利加,base,base-11,2502,,特殊欧鲢,unique,10
+31168,经典马马利加,base,base-11,2508,,特殊高体雅罗鱼,unique,10
+31168,经典马马利加,base,base-11,2511,,特殊雅罗鱼,unique,10
+31168,经典马马利加,base,base-11,3016,,特殊厚唇灰鲻鱼,unique,10
+31168,经典马马利加,base,base-11,3019,,特殊欧川鲽,unique,10
+31168,经典马马利加,base,base-11,3010,,纵带泥鳅,normal,5
+31168,经典马马利加,base,base-11,3011,,奖杯纵带泥鳅,trophy,3
+31171,草莓马马利加,base,base-12,2216,,白鲢,normal,45
+31171,草莓马马利加,base,base-12,2222,,F1杂交鲤鱼,normal,45
+31171,草莓马马利加,base,base-12,2410,,白眼欧鳊,normal,45
+31171,草莓马马利加,base,base-12,2600,,银鲫,normal,45
+31171,草莓马马利加,base,base-12,2603,,黑鲫,normal,45
+31171,草莓马马利加,base,base-12,41,,幼鲤鱼,young,40
+31171,草莓马马利加,base,base-12,42,,鲤鱼,normal,40
+31171,草莓马马利加,base,base-12,2207,,幽灵鲤鱼,normal,40
+31171,草莓马马利加,base,base-12,2210,,草鱼,normal,40
+31171,草莓马马利加,base,base-12,2217,,奖杯白鲢,trophy,40
+31171,草莓马马利加,base,base-12,2223,,奖杯F1杂交鲤鱼,trophy,40
+31171,草莓马马利加,base,base-12,2300,,丁鱥,normal,40
+31171,草莓马马利加,base,base-12,2411,,奖杯白眼欧鳊,trophy,40
+31171,草莓马马利加,base,base-12,2601,,奖杯银鲫,trophy,40
+31171,草莓马马利加,base,base-12,2604,,奖杯黑鲫,trophy,40
+31171,草莓马马利加,base,base-12,43,,奖杯鲤鱼,trophy,37
+31171,草莓马马利加,base,base-12,2208,,奖杯幽灵鲤鱼,trophy,37
+31171,草莓马马利加,base,base-12,2211,,奖杯草鱼,trophy,37
+31171,草莓马马利加,base,base-12,44,,特殊鲤鱼,unique,35
+31171,草莓马马利加,base,base-12,2200,,年轻镜鲤,young,35
+31171,草莓马马利加,base,base-12,2201,,镜鲤,normal,35
+31171,草莓马马利加,base,base-12,2202,,奖杯镜鲤,trophy,35
+31171,草莓马马利加,base,base-12,2204,,裸鲤,normal,35
+31171,草莓马马利加,base,base-12,2209,,特殊幽灵鲤鱼,unique,35
+31171,草莓马马利加,base,base-12,2212,,特殊草鱼,unique,35
+31171,草莓马马利加,base,base-12,2224,,特殊F1杂交鲤鱼,unique,35
+31171,草莓马马利加,base,base-12,2301,,奖杯丁鱥,trophy,35
+31171,草莓马马利加,base,base-12,2401,,欧鳊,normal,35
+31171,草莓马马利加,base,base-12,2402,,奖杯欧鳊,trophy,35
+31171,草莓马马利加,base,base-12,2404,,粗鳞鳊,normal,35
+31171,草莓马马利加,base,base-12,2405,,奖杯粗鳞鳊,trophy,35
+31171,草莓马马利加,base,base-12,2407,,上口欧鳊,normal,35
+31171,草莓马马利加,base,base-12,2408,,奖杯上口欧鳊,trophy,35
+31171,草莓马马利加,base,base-12,2602,,特殊银鲫,unique,35
+31171,草莓马马利加,base,base-12,2605,,特殊黑鲫,unique,35
+31171,草莓马马利加,base,base-12,2203,,特殊镜鲤,unique,30
+31171,草莓马马利加,base,base-12,2205,,奖杯裸鲤,trophy,30
+31171,草莓马马利加,base,base-12,2206,,特殊裸鲤,unique,30
+31171,草莓马马利加,base,base-12,2218,,特殊白鲢,unique,30
+31171,草莓马马利加,base,base-12,2302,,特殊丁鱥,unique,30
+31171,草莓马马利加,base,base-12,2403,,特殊欧鳊,unique,30
+31171,草莓马马利加,base,base-12,2406,,特殊粗鳞鳊,unique,30
+31171,草莓马马利加,base,base-12,2409,,特殊上口欧鳊,unique,30
+31171,草莓马马利加,base,base-12,2412,,特殊白眼欧鳊,unique,30
+31171,草莓马马利加,base,base-12,2219,,花鲢鱼,normal,25
+31171,草莓马马利加,base,base-12,3000,,鮈鱼,normal,25
+31171,草莓马马利加,base,base-12,3004,,猴虾虎鱼,normal,25
+31171,草莓马马利加,base,base-12,2100,,年轻欧鲶,young,20
+31171,草莓马马利加,base,base-12,2220,,奖杯花鲢鱼,trophy,20
+31171,草莓马马利加,base,base-12,2221,,特殊花鲢鱼,unique,20
+31171,草莓马马利加,base,base-12,2606,,苦味鳑鲏,normal,20
+31171,草莓马马利加,base,base-12,2801,,奖杯湖拟鲤,trophy,20
+31171,草莓马马利加,base,base-12,2802,,特殊湖拟鲤,unique,20
+31171,草莓马马利加,base,base-12,2804,,奖杯红眼鱼,trophy,20
+31171,草莓马马利加,base,base-12,2805,,特殊红眼鱼,unique,20
+31171,草莓马马利加,base,base-12,3001,,欧飘鱼,normal,20
+31171,草莓马马利加,base,base-12,3002,,奖杯欧飘鱼,trophy,20
+31171,草莓马马利加,base,base-12,3003,,特殊欧飘鱼,unique,20
+31171,草莓马马利加,base,base-12,3005,,黑口新虾虎鱼,normal,20
+31171,草莓马马利加,base,base-12,3006,,奖杯黑口新虾虎鱼,trophy,20
+31171,草莓马马利加,base,base-12,3007,,欧洲鳗鲡,normal,20
+31171,草莓马马利加,base,base-12,3008,,奖杯 欧洲鳗鲡,trophy,20
+31171,草莓马马利加,base,base-12,3012,,葛氏鲈塘鳢,normal,20
+31171,草莓马马利加,base,base-12,3017,,欧川鲽,normal,20
+31171,草莓马马利加,base,base-12,2101,,欧鲶,normal,15
+31171,草莓马马利加,base,base-12,2500,,欧鲢,normal,15
+31171,草莓马马利加,base,base-12,2506,,高体雅罗鱼,normal,15
+31171,草莓马马利加,base,base-12,2509,,雅罗鱼,normal,15
+31171,草莓马马利加,base,base-12,2800,,湖拟鲤,normal,15
+31171,草莓马马利加,base,base-12,2803,,红眼鱼,normal,15
+31171,草莓马马利加,base,base-12,3009,,特殊欧洲鳗鲡,unique,15
+31171,草莓马马利加,base,base-12,3013,,奖杯葛氏鲈塘鳢,trophy,15
+31171,草莓马马利加,base,base-12,3014,,厚唇灰鲻鱼,normal,15
+31171,草莓马马利加,base,base-12,3018,,奖杯欧川鲽,trophy,15
+31171,草莓马马利加,base,base-12,2501,,奖杯欧鲢,trophy,12
+31171,草莓马马利加,base,base-12,2507,,奖杯高体雅罗鱼,trophy,12
+31171,草莓马马利加,base,base-12,2510,,奖杯雅罗鱼,trophy,12
+31171,草莓马马利加,base,base-12,3015,,奖杯厚唇灰鲻鱼,trophy,12
+31171,草莓马马利加,base,base-12,2102,,奖杯欧鲶,trophy,10
+31171,草莓马马利加,base,base-12,2103,,特殊欧鲶,unique,10
+31171,草莓马马利加,base,base-12,2502,,特殊欧鲢,unique,10
+31171,草莓马马利加,base,base-12,2508,,特殊高体雅罗鱼,unique,10
+31171,草莓马马利加,base,base-12,2511,,特殊雅罗鱼,unique,10
+31171,草莓马马利加,base,base-12,3016,,特殊厚唇灰鲻鱼,unique,10
+31171,草莓马马利加,base,base-12,3019,,特殊欧川鲽,unique,10
+31171,草莓马马利加,base,base-12,3010,,纵带泥鳅,normal,2
+31171,草莓马马利加,base,base-12,3011,,奖杯纵带泥鳅,trophy,1
+31171,草莓马马利加,base,base-12,5336,,特殊纵带泥鳅,unique,0
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2216,,白鲢,normal,45
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2222,,F1杂交鲤鱼,normal,45
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2401,,欧鳊,normal,45
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2402,,奖杯欧鳊,trophy,45
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2404,,粗鳞鳊,normal,45
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2407,,上口欧鳊,normal,45
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2410,,白眼欧鳊,normal,45
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2600,,银鲫,normal,45
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2603,,黑鲫,normal,45
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,41,,幼鲤鱼,young,40
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,42,,鲤鱼,normal,40
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2207,,幽灵鲤鱼,normal,40
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2210,,草鱼,normal,40
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2217,,奖杯白鲢,trophy,40
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2223,,奖杯F1杂交鲤鱼,trophy,40
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2300,,丁鱥,normal,40
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2405,,奖杯粗鳞鳊,trophy,40
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2408,,奖杯上口欧鳊,trophy,40
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2411,,奖杯白眼欧鳊,trophy,40
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2601,,奖杯银鲫,trophy,40
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2604,,奖杯黑鲫,trophy,40
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,43,,奖杯鲤鱼,trophy,37
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2208,,奖杯幽灵鲤鱼,trophy,37
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2211,,奖杯草鱼,trophy,37
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,44,,特殊鲤鱼,unique,35
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2200,,年轻镜鲤,young,35
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2201,,镜鲤,normal,35
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2202,,奖杯镜鲤,trophy,35
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2204,,裸鲤,normal,35
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2209,,特殊幽灵鲤鱼,unique,35
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2212,,特殊草鱼,unique,35
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2224,,特殊F1杂交鲤鱼,unique,35
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2301,,奖杯丁鱥,trophy,35
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2602,,特殊银鲫,unique,35
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2605,,特殊黑鲫,unique,35
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2100,,年轻欧鲶,young,30
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2203,,特殊镜鲤,unique,30
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2205,,奖杯裸鲤,trophy,30
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2206,,特殊裸鲤,unique,30
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2218,,特殊白鲢,unique,30
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2302,,特殊丁鱥,unique,30
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2403,,特殊欧鳊,unique,30
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2406,,特殊粗鳞鳊,unique,30
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2409,,特殊上口欧鳊,unique,30
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2412,,特殊白眼欧鳊,unique,30
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2500,,欧鲢,normal,30
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2219,,花鲢鱼,normal,25
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2501,,奖杯欧鲢,trophy,25
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3000,,鮈鱼,normal,25
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3004,,猴虾虎鱼,normal,25
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2220,,奖杯花鲢鱼,trophy,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2221,,特殊花鲢鱼,unique,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2606,,苦味鳑鲏,normal,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2801,,奖杯湖拟鲤,trophy,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2802,,特殊湖拟鲤,unique,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2804,,奖杯红眼鱼,trophy,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2805,,特殊红眼鱼,unique,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3001,,欧飘鱼,normal,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3002,,奖杯欧飘鱼,trophy,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3003,,特殊欧飘鱼,unique,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3005,,黑口新虾虎鱼,normal,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3006,,奖杯黑口新虾虎鱼,trophy,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3007,,欧洲鳗鲡,normal,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3008,,奖杯 欧洲鳗鲡,trophy,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3012,,葛氏鲈塘鳢,normal,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3017,,欧川鲽,normal,20
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2101,,欧鲶,normal,15
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2506,,高体雅罗鱼,normal,15
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2509,,雅罗鱼,normal,15
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2800,,湖拟鲤,normal,15
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2803,,红眼鱼,normal,15
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3009,,特殊欧洲鳗鲡,unique,15
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3013,,奖杯葛氏鲈塘鳢,trophy,15
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3014,,厚唇灰鲻鱼,normal,15
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3018,,奖杯欧川鲽,trophy,15
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2507,,奖杯高体雅罗鱼,trophy,12
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2510,,奖杯雅罗鱼,trophy,12
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3015,,奖杯厚唇灰鲻鱼,trophy,12
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2102,,奖杯欧鲶,trophy,10
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2103,,特殊欧鲶,unique,10
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2502,,特殊欧鲢,unique,10
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2508,,特殊高体雅罗鱼,unique,10
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,2511,,特殊雅罗鱼,unique,10
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3016,,特殊厚唇灰鲻鱼,unique,10
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3019,,特殊欧川鲽,unique,10
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3010,,纵带泥鳅,normal,2
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,3011,,奖杯纵带泥鳅,trophy,1
+31172,間歇泉「穆利内克斯」- 烤牛奶,base,base-13,5336,,特殊纵带泥鳅,unique,0
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2216,,白鲢,normal,45
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2222,,F1杂交鲤鱼,normal,45
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2401,,欧鳊,normal,45
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2402,,奖杯欧鳊,trophy,45
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2404,,粗鳞鳊,normal,45
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2407,,上口欧鳊,normal,45
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2410,,白眼欧鳊,normal,45
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2600,,银鲫,normal,45
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2603,,黑鲫,normal,45
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,41,,幼鲤鱼,young,40
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,42,,鲤鱼,normal,40
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2207,,幽灵鲤鱼,normal,40
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2210,,草鱼,normal,40
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2217,,奖杯白鲢,trophy,40
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2223,,奖杯F1杂交鲤鱼,trophy,40
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2300,,丁鱥,normal,40
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2405,,奖杯粗鳞鳊,trophy,40
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2408,,奖杯上口欧鳊,trophy,40
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2411,,奖杯白眼欧鳊,trophy,40
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2601,,奖杯银鲫,trophy,40
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2604,,奖杯黑鲫,trophy,40
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,43,,奖杯鲤鱼,trophy,37
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2208,,奖杯幽灵鲤鱼,trophy,37
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2211,,奖杯草鱼,trophy,37
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,44,,特殊鲤鱼,unique,35
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2200,,年轻镜鲤,young,35
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2201,,镜鲤,normal,35
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2202,,奖杯镜鲤,trophy,35
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2204,,裸鲤,normal,35
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2209,,特殊幽灵鲤鱼,unique,35
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2212,,特殊草鱼,unique,35
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2224,,特殊F1杂交鲤鱼,unique,35
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2301,,奖杯丁鱥,trophy,35
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2602,,特殊银鲫,unique,35
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2605,,特殊黑鲫,unique,35
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2100,,年轻欧鲶,young,30
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2203,,特殊镜鲤,unique,30
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2205,,奖杯裸鲤,trophy,30
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2206,,特殊裸鲤,unique,30
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2218,,特殊白鲢,unique,30
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2302,,特殊丁鱥,unique,30
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2403,,特殊欧鳊,unique,30
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2406,,特殊粗鳞鳊,unique,30
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2409,,特殊上口欧鳊,unique,30
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2412,,特殊白眼欧鳊,unique,30
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2500,,欧鲢,normal,30
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2219,,花鲢鱼,normal,25
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2501,,奖杯欧鲢,trophy,25
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3000,,鮈鱼,normal,25
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3004,,猴虾虎鱼,normal,25
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2220,,奖杯花鲢鱼,trophy,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2221,,特殊花鲢鱼,unique,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2606,,苦味鳑鲏,normal,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2801,,奖杯湖拟鲤,trophy,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2802,,特殊湖拟鲤,unique,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2804,,奖杯红眼鱼,trophy,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2805,,特殊红眼鱼,unique,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3001,,欧飘鱼,normal,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3002,,奖杯欧飘鱼,trophy,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3003,,特殊欧飘鱼,unique,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3005,,黑口新虾虎鱼,normal,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3006,,奖杯黑口新虾虎鱼,trophy,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3007,,欧洲鳗鲡,normal,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3008,,奖杯 欧洲鳗鲡,trophy,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3012,,葛氏鲈塘鳢,normal,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3017,,欧川鲽,normal,20
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2101,,欧鲶,normal,15
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2506,,高体雅罗鱼,normal,15
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2509,,雅罗鱼,normal,15
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2800,,湖拟鲤,normal,15
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2803,,红眼鱼,normal,15
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3009,,特殊欧洲鳗鲡,unique,15
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3013,,奖杯葛氏鲈塘鳢,trophy,15
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3014,,厚唇灰鲻鱼,normal,15
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3018,,奖杯欧川鲽,trophy,15
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2507,,奖杯高体雅罗鱼,trophy,12
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2510,,奖杯雅罗鱼,trophy,12
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3015,,奖杯厚唇灰鲻鱼,trophy,12
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2102,,奖杯欧鲶,trophy,10
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2103,,特殊欧鲶,unique,10
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2502,,特殊欧鲢,unique,10
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2508,,特殊高体雅罗鱼,unique,10
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,2511,,特殊雅罗鱼,unique,10
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3016,,特殊厚唇灰鲻鱼,unique,10
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3019,,特殊欧川鲽,unique,10
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3010,,纵带泥鳅,normal,2
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,3011,,奖杯纵带泥鳅,trophy,1
+31173,間歇泉「穆利内克斯」- 水蚤,base,base-13,5336,,特殊纵带泥鳅,unique,0
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2216,SilverCarp,白鲢,normal,45
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2222,F1Carp,F1杂交鲤鱼,normal,45
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2401,Bream,欧鳊,normal,45
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2402,BreamT,奖杯欧鳊,trophy,45
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2404,SilverBream,粗鳞鳊,normal,45
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2407,BlueBream,上口欧鳊,normal,45
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2410,WhiteEyeBream,白眼欧鳊,normal,45
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2600,Carassius,银鲫,normal,45
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2603,GoldenCarassius,黑鲫,normal,45
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,41,CarpY,幼鲤鱼,young,40
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,42,Carp,鲤鱼,normal,40
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2207,GhostCarp,幽灵鲤鱼,normal,40
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2210,GrassCarp,草鱼,normal,40
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2217,SilverCarpT,奖杯白鲢,trophy,40
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2223,F1CarpT,奖杯F1杂交鲤鱼,trophy,40
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2300,Tench,丁鱥,normal,40
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2405,SilverBreamT,奖杯粗鳞鳊,trophy,40
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2408,BlueBreamT,奖杯上口欧鳊,trophy,40
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2411,WhiteEyeBreamT,奖杯白眼欧鳊,trophy,40
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2601,CarassiusT,奖杯银鲫,trophy,40
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2604,GoldenCarassiusT,奖杯黑鲫,trophy,40
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,43,CarpT,奖杯鲤鱼,trophy,37
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2208,GhostCarpT,奖杯幽灵鲤鱼,trophy,37
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2211,GrassCarpT,奖杯草鱼,trophy,37
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,44,CarpU,特殊鲤鱼,unique,35
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2200,MirCarpY,年轻镜鲤,young,35
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2201,MirCarp,镜鲤,normal,35
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2202,MirCarpT,奖杯镜鲤,trophy,35
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2204,NakedCarp,裸鲤,normal,35
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2209,GhostCarpU,特殊幽灵鲤鱼,unique,35
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2212,GrassCarpU,特殊草鱼,unique,35
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2224,F1CarpU,特殊F1杂交鲤鱼,unique,35
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2301,TenchT,奖杯丁鱥,trophy,35
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2602,CarassiusU,特殊银鲫,unique,35
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2605,GoldenCarassiusU,特殊黑鲫,unique,35
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2100,WelsCatfishY,年轻欧鲶,young,30
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2203,MirCarpU,特殊镜鲤,unique,30
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2205,NakedCarpT,奖杯裸鲤,trophy,30
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2206,NakedCarpU,特殊裸鲤,unique,30
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2218,SilverCarpU,特殊白鲢,unique,30
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2302,TenchU,特殊丁鱥,unique,30
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2403,BreamU,特殊欧鳊,unique,30
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2406,SilverBreamU,特殊粗鳞鳊,unique,30
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2409,BlueBreamU,特殊上口欧鳊,unique,30
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2412,WhiteEyeBreamU,特殊白眼欧鳊,unique,30
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2500,EurChub,欧鲢,normal,30
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2219,BigheadCarp,花鲢鱼,normal,25
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2501,EurChubT,奖杯欧鲢,trophy,25
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3000,Gudgeon,鮈鱼,normal,25
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3004,MonkeyGoby,猴虾虎鱼,normal,25
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2220,BigheadCarpT,奖杯花鲢鱼,trophy,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2221,BigheadCarpU,特殊花鲢鱼,unique,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2606,Bitterling,苦味鳑鲏,normal,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2801,RoachT,奖杯湖拟鲤,trophy,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2802,RoachU,特殊湖拟鲤,unique,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2804,RuddT,奖杯红眼鱼,trophy,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2805,RuddU,特殊红眼鱼,unique,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3001,Ziege,欧飘鱼,normal,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3002,ZiegeT,奖杯欧飘鱼,trophy,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3003,ZiegeU,特殊欧飘鱼,unique,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3005,RoundGoby,黑口新虾虎鱼,normal,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3006,RoundGobyT,奖杯黑口新虾虎鱼,trophy,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3007,EuropeanEel,欧洲鳗鲡,normal,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3008,EuropeanEelT,奖杯 欧洲鳗鲡,trophy,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3012,Sleeper,葛氏鲈塘鳢,normal,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3017,Flounder,欧川鲽,normal,20
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2101,WelsCatfish,欧鲶,normal,15
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2506,Ide,高体雅罗鱼,normal,15
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2509,Dace,雅罗鱼,normal,15
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2800,Roach,湖拟鲤,normal,15
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2803,Rudd,红眼鱼,normal,15
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3009,EuropeanEelU,特殊欧洲鳗鲡,unique,15
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3013,SleeperT,奖杯葛氏鲈塘鳢,trophy,15
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3014,ThicklipMullet,厚唇灰鲻鱼,normal,15
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3018,FlounderT,奖杯欧川鲽,trophy,15
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2507,IdeT,奖杯高体雅罗鱼,trophy,12
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2510,DaceT,奖杯雅罗鱼,trophy,12
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3015,ThicklipMulletT,奖杯厚唇灰鲻鱼,trophy,12
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2102,WelsCatfishT,奖杯欧鲶,trophy,10
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2103,WelsCatfishU,特殊欧鲶,unique,10
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2502,EurChubU,特殊欧鲢,unique,10
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2508,IdeU,特殊高体雅罗鱼,unique,10
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,2511,DaceU,特殊雅罗鱼,unique,10
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3016,ThicklipMulletU,特殊厚唇灰鲻鱼,unique,10
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3019,FlounderU,特殊欧川鲽,unique,10
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3010,Weatherfish,纵带泥鳅,normal,2
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,3011,WeatherfishT,奖杯纵带泥鳅,trophy,1
+31174,間歇泉「穆利内克斯」- 私酒,base,base-14,5336,WeatherfishU,特殊纵带泥鳅,unique,0
 3990,喂诱饵香味 Molasses Caramelized,aroma,aroma-01,2222,,F1杂交鲤鱼,normal,18
 3990,喂诱饵香味 Molasses Caramelized,aroma,aroma-01,2223,,奖杯F1杂交鲤鱼,trophy,18
 3990,喂诱饵香味 Molasses Caramelized,aroma,aroma-01,2224,,特殊F1杂交鲤鱼,unique,18

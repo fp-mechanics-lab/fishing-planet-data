@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fishing Planet 游戏加载提示速查</title>
+<style>
+:root{--bg:#121829;--card:#16213e;--card2:#1d2b4d;--accent:#4fc3f7;--border:#2c3759;--text:#eceff7;--muted:#8f9bb3;--warn:#ffa726}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:linear-gradient(180deg,#141b30 0%,var(--bg) 260px,#171b30 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;min-height:100vh}
+
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(22,33,62,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);display:flex;align-items:center;padding:0 24px;height:56px;gap:20px}
+.nav h1{font-size:17px;color:var(--accent);white-space:nowrap;font-weight:700}
+.nav-links{display:flex;gap:4px;flex-wrap:wrap}
+.nav-links a{color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:6px;font-size:13px;transition:all .18s}
+.nav-links a:hover{color:var(--accent);background:rgba(79,195,247,.08)}
+.nav-links a.active{color:var(--accent);background:rgba(79,195,247,.13)}
+
+.main{max-width:1280px;margin:78px auto 48px;padding:0 24px}
+.hero{margin-bottom:18px}
+.hero-title{font-size:25px;font-weight:700}
+.hero-title span{color:var(--accent)}
+.hero-sub{color:var(--muted);font-size:13px;margin-top:6px;line-height:1.7}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:20px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px 16px}
+.stat .num{font-size:23px;font-weight:700;color:var(--accent);line-height:1.15}
+.stat .label{font-size:12px;color:var(--muted);margin-top:4px}
+
+.toolbar{background:rgba(22,33,62,.92);border:1px solid var(--border);border-radius:12px;padding:13px 16px;margin-bottom:22px;position:sticky;top:62px;z-index:50;backdrop-filter:blur(12px);box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.toolbar-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.search-box{flex:1;min-width:250px;position:relative}
+.search-box input{width:100%;padding:9px 32px 9px 13px;background:#101830;border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:13.5px;outline:none}
+.search-box input:focus{border-color:var(--accent)}
+.search-clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:none;color:var(--muted);cursor:pointer;display:none;font-size:15px}
+.search-box.has-val .search-clear{display:block}
+.btn{padding:8px 13px;border-radius:8px;border:1px solid var(--border);background:#101830;color:var(--text);cursor:pointer;font-size:12.5px;white-space:nowrap;transition:all .15s}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn.accent{background:rgba(79,195,247,.15);border-color:rgba(79,195,247,.45);color:var(--accent);font-weight:600}
+.btn.active{border-color:var(--accent);color:var(--accent);background:rgba(79,195,247,.14)}
+
+.cat-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:11px}
+.cat-tab{padding:6px 11px;border-radius:14px;border:1px solid var(--border);background:transparent;color:var(--muted);cursor:pointer;font-size:12px;transition:all .15s;user-select:none}
+.cat-tab:hover{border-color:var(--accent);color:var(--accent)}
+.cat-tab.active{background:var(--accent);color:#0e1729;border-color:var(--accent);font-weight:600}
+.cat-tab .n{opacity:.75;font-size:11px;margin-left:3px}
+
+.sub-bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px;font-size:12px;color:var(--muted)}
+.select-pill{padding:5px 10px;border-radius:7px;background:#101830;border:1px solid var(--border);color:var(--text);font-size:12px;outline:none;cursor:pointer}
+.result-count{margin-left:auto}
+
+.cat-section{margin-bottom:26px}
+.cat-header{display:flex;align-items:center;gap:10px;font-size:16px;font-weight:700;color:var(--accent);margin-bottom:12px;padding-bottom:7px;border-bottom:1px solid var(--border)}
+.cat-header .cnt{font-size:12px;color:var(--muted);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(370px,1fr));gap:13px}
+
+.tip-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;transition:border-color .15s,transform .15s}
+.tip-card:hover{border-color:rgba(79,195,247,.55)}
+.tip-card.flash{animation:flashGlow 1.8s ease}
+@keyframes flashGlow{0%,100%{box-shadow:none}25%{box-shadow:0 0 0 3px rgba(79,195,247,.6)}}
+
+.tip-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tip-num{font-size:11px;font-family:ui-monospace,Menlo,monospace;color:#8fa7d4;background:#101830;padding:2px 7px;border-radius:6px}
+.tip-cat{font-size:11px;color:var(--muted)}
+.tip-note-flag{margin-left:auto;font-size:10.5px;color:#ffca80;background:rgba(255,167,38,.12);border:1px solid rgba(255,167,38,.25);padding:1px 7px;border-radius:8px}
+.tip-title{font-size:15px;font-weight:700;color:var(--accent);line-height:1.4}
+.tip-text{font-size:14.5px;line-height:1.85;color:#e6edf9}
+.kbd{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:rgba(79,195,247,.14);color:#8fd4ff;border:1px solid rgba(79,195,247,.3);border-radius:5px;padding:1px 6px}
+
+.note-box{background:rgba(255,167,38,.07);border-left:3px solid var(--warn);border-radius:0 8px 8px 0;padding:8px 11px;font-size:12.5px;line-height:1.75;color:#f1d8b5}
+.note-box b{color:#ffb74d}
+
+.fish-links{display:flex;flex-wrap:wrap;gap:6px}
+.fish-chip{font-size:12px;color:#8fd4ff;text-decoration:none;background:rgba(79,195,247,.1);border:1px solid rgba(79,195,247,.25);padding:3px 10px;border-radius:12px;transition:background .15s}
+.fish-chip:hover{background:rgba(79,195,247,.2)}
+
+details.orig-box{margin-top:auto;border-top:1px dashed rgba(143,155,179,.2);padding-top:7px}
+details.orig-box summary{cursor:pointer;font-size:11.5px;color:#7f92b8;user-select:none;list-style:none;display:flex;justify-content:space-between}
+details.orig-box summary::-webkit-details-marker{display:none}
+details.orig-box summary:after{content:'▾';color:#647599}
+details.orig-box[open] summary:after{content:'▴'}
+.orig-body{margin-top:7px;font-size:12px;line-height:1.7;color:var(--muted);background:#101830;border-radius:7px;padding:9px 11px}
+.orig-line{margin-bottom:7px}
+.orig-line:last-child{margin-bottom:0}
+.orig-tag{display:inline-block;font-size:10px;font-weight:600;color:#6fa5dc;background:rgba(79,195,247,.1);padding:1px 6px;border-radius:4px;margin-right:5px}
+
+.empty{text-align:center;color:var(--muted);padding:48px;background:var(--card);border:1px solid var(--border);border-radius:12px}
+
+/* random draw modal */
+.rand-mask{position:fixed;inset:0;z-index:200;background:rgba(5,10,22,.8);backdrop-filter:blur(5px);display:none;align-items:center;justify-content:center;padding:20px}
+.rand-mask.open{display:flex}
+.rand-box{background:#16213e;border:1px solid #3a4b78;border-radius:16px;max-width:720px;width:100%;padding:26px 28px;box-shadow:0 24px 80px rgba(0,0,0,.55)}
+.rand-tag{font-size:12px;color:var(--accent);letter-spacing:1px}
+.rand-title{font-size:22px;font-weight:700;margin:8px 0 14px;color:#fff}
+.rand-text{font-size:18px;line-height:1.9;color:#eaf2ff;background:#101830;border-left:4px solid var(--accent);padding:16px 18px;border-radius:0 10px 10px 0}
+.rand-en{font-size:12.5px;color:var(--muted);line-height:1.7;margin-top:12px;display:none}
+.rand-en.show{display:block}
+.rand-actions{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;justify-content:flex-end}
+
+@media(max-width:760px){
+  .nav{padding:0 12px;height:auto;min-height:52px;flex-wrap:wrap;gap:4px 10px;padding-top:8px;padding-bottom:8px}
+  .main{margin-top:112px;padding:0 12px}
+  .toolbar{top:100px;padding:10px}
+  .grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <h1>🎣 Fishing Planet</h1>
+  <div class="nav-links">
+    <a href="index.html">🏠 主页</a>
+    <a href="maps.html">🗺️ 地图集</a>
+    <a href="baitdb.html">饵料数据库</a>
+    <a href="recommender.html">饵料推荐器</a>
+    <a href="tackle.html">物品数据库</a>
+    <a href="fishbook.html">鱼种图鉴</a>
+    <a href="tips.html" class="active">💡 加载提示</a>
+  </div>
+</nav>
+
+<div class="main">
+  <div class="hero">
+    <div class="hero-title">💡 <span>游戏加载页提示</span>速查整理</div>
+    <div class="hero-sub">
+      游戏加载时底部随机滚动的提示池共 <strong>85 条</strong>（简中与英文逐行对应，全游戏仅此一份提示池）。<br>
+      主文为<strong>校对通顺版</strong>（修正老版本机翻错译与旧译名）；游戏简中原文与英文原文一字未改，可在卡片底部展开对照。
+    </div>
+  </div>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="toolbar">
+    <div class="toolbar-top">
+      <div class="search-box" id="searchBox">
+        <input type="text" id="search" placeholder="🔍 搜索关键词 / 鱼种 / 饵名 / 英文原文（如 minnow、baitcasting）…">
+        <button class="search-clear" id="searchClear">✕</button>
+      </div>
+      <button class="btn accent" id="randomBtn">🎲 随机抽一条</button>
+      <button class="btn" id="expandAllBtn">展开全部原文</button>
+    </div>
+    <div class="cat-tabs" id="catTabs"></div>
+    <div class="sub-bar">
+      <button class="btn" id="noteOnlyBtn" style="padding:5px 11px;font-size:11.5px">只看含避坑译注</button>
+      <select class="select-pill" id="sortSel">
+        <option value="cat">按主题分类浏览</option>
+        <option value="orig">按游戏原始序号 (1–85)</option>
+      </select>
+      <span class="result-count" id="resultCount"></span>
+    </div>
+  </div>
+
+  <div id="content"></div>
+</div>
+
+<div class="rand-mask" id="randMask">
+  <div class="rand-box">
+    <div class="rand-tag" id="randTag"></div>
+    <div class="rand-title" id="randTitle"></div>
+    <div class="rand-text" id="randText"></div>
+    <div class="note-box" id="randNote" style="margin-top:12px;display:none"></div>
+    <div class="fish-links" id="randFish" style="margin-top:12px"></div>
+    <div class="rand-en" id="randEn"></div>
+    <div class="rand-actions">
+      <button class="btn" id="randToggleEn">对照英文原文</button>
+      <button class="btn accent" id="randAgain">🎲 再抽一条</button>
+      <button class="btn" id="randClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script src="data/loading_tips.js"></script>
+<script>
+(function () {
+  'use strict';
+  const META = LOADING_TIPS.meta;
+  const TIPS = LOADING_TIPS.tips;
+  const CAT_MAP = new Map(META.categories.map(c => [c.id, c]));
+  const CAT_ORDER = new Map(META.categories.map((c, i) => [c.id, i]));
+
+  let state = { cat: 'all', query: '', noteOnly: false, sort: 'cat', expandAll: false };
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function fmtText(s) {
+    return esc(s).replace(/\{OpenSpool\}/g, '<code class="kbd" title="游戏内替换为你绑定的开线杯按键">OpenSpool</code>');
+  }
+
+  function renderStats() {
+    const items = [
+      [META.total, '官方加载提示'],
+      [META.categories.length, '主题分类'],
+      [META.noteCount, '条附避坑译注'],
+      ['中英', '原文逐条对照']
+    ].map(x => '<div class="stat"><div class="num">' + x[0] + '</div><div class="label">' + x[1] + '</div></div>').join('');
+    document.getElementById('stats').innerHTML = items;
+  }
+
+  function renderCatTabs() {
+    let html = '<div class="cat-tab' + (state.cat === 'all' ? ' active' : '') + '" data-cat="all">全部<span class="n">' + META.total + '</span></div>';
+    META.categories.forEach(c => {
+      html += '<div class="cat-tab' + (state.cat === c.id ? ' active' : '') + '" data-cat="' + c.id + '">' +
+        c.icon + ' ' + esc(c.label) + '<span class="n">' + META.catCounts[c.id] + '</span></div>';
+    });
+    document.getElementById('catTabs').innerHTML = html;
+  }
+
+  function filterTips() {
+    const q = state.query.trim().toLowerCase();
+    const terms = q ? q.split(/\s+/).filter(Boolean) : [];
+    return TIPS.filter(t => {
+      if (state.cat !== 'all' && t.cat !== state.cat) return false;
+      if (state.noteOnly && !t.note) return false;
+      if (!terms.length) return true;
+      const hay = (t.title + ' ' + t.text + ' ' + (t.note || '') + ' ' + t.orig + ' ' + t.en + ' ' +
+        t.fish.map(f => f.cn).join(' ')).toLowerCase();
+      return terms.every(w => hay.indexOf(w) !== -1);
+    });
+  }
+
+  function cardHtml(t) {
+    const cat = CAT_MAP.get(t.cat) || { icon: '', label: '' };
+    const fishHtml = t.fish.length
+      ? '<div class="fish-links">' + t.fish.map(f =>
+          '<a class="fish-chip" href="fishbook.html?fish=' + f.cid + '" title="在鱼种图鉴中打开">🐟 ' + esc(f.cn) + ' ↗</a>'
+        ).join('') + '</div>'
+      : '';
+    const noteHtml = t.note
+      ? '<div class="note-box"><b>📝 译注 / 避坑：</b>' + esc(t.note) + '</div>'
+      : '';
+    return '<div class="tip-card" id="tip-' + t.id + '">' +
+      '<div class="tip-top"><span class="tip-num">#' + t.id + '</span>' +
+        '<span class="tip-cat">' + cat.icon + ' ' + esc(cat.label) + '</span>' +
+        (t.note ? '<span class="tip-note-flag">有译注</span>' : '') + '</div>' +
+      '<div class="tip-title">' + esc(t.title) + '</div>' +
+      '<div class="tip-text">' + fmtText(t.text) + '</div>' +
+      noteHtml + fishHtml +
+      '<details class="orig-box"' + (state.expandAll ? ' open' : '') + '>' +
+        '<summary>游戏简中原文与英文原文</summary>' +
+        '<div class="orig-body">' +
+          '<div class="orig-line"><span class="orig-tag">简中原文</span>' + fmtText(t.orig) + '</div>' +
+          '<div class="orig-line"><span class="orig-tag">EN</span>' + esc(t.en) + '</div>' +
+        '</div>' +
+      '</details>' +
+    '</div>';
+  }
+
+  function render() {
+    renderCatTabs();
+    const list = filterTips();
+    document.getElementById('resultCount').textContent = '显示 ' + list.length + ' / ' + META.total + ' 条';
+    document.getElementById('expandAllBtn').textContent = state.expandAll ? '收起全部原文' : '展开全部原文';
+    document.getElementById('noteOnlyBtn').classList.toggle('active', state.noteOnly);
+
+    const content = document.getElementById('content');
+    if (!list.length) {
+      content.innerHTML = '<div class="empty">没有匹配的提示，换个关键词试试</div>';
+      return;
+    }
+
+    if (state.sort === 'cat') {
+      let html = '';
+      META.categories.forEach(c => {
+        const group = list.filter(t => t.cat === c.id);
+        if (!group.length) return;
+        html += '<div class="cat-section"><div class="cat-header">' + c.icon + ' ' + esc(c.label) +
+          '<span class="cnt">（' + group.length + ' 条）</span></div>' +
+          '<div class="grid">' + group.map(cardHtml).join('') + '</div></div>';
+      });
+      content.innerHTML = html;
+    } else {
+      const sorted = list.slice().sort((a, b) => a.id - b.id);
+      content.innerHTML = '<div class="grid">' + sorted.map(cardHtml).join('') + '</div>';
+    }
+  }
+
+  // ── 随机抽一条（模拟加载画面） ──
+  let currentRand = null;
+  function drawRandom() {
+    const list = filterTips().length ? filterTips() : TIPS;
+    let pool = list.filter(t => !currentRand || t.id !== currentRand.id);
+    if (!pool.length) pool = list;
+    const t = pool[Math.floor(Math.random() * pool.length)];
+    currentRand = t;
+    const cat = CAT_MAP.get(t.cat) || {};
+    document.getElementById('randTag').textContent = (cat.icon || '') + ' ' + (cat.label || '') + ' · 游戏加载提示 #' + t.id;
+    document.getElementById('randTitle').textContent = t.title;
+    document.getElementById('randText').innerHTML = fmtText(t.text);
+    const nEl = document.getElementById('randNote');
+    if (t.note) { nEl.style.display = ''; nEl.innerHTML = '<b>📝 译注 / 避坑：</b>' + esc(t.note); }
+    else nEl.style.display = 'none';
+    document.getElementById('randFish').innerHTML = t.fish.map(f =>
+      '<a class="fish-chip" href="fishbook.html?fish=' + f.cid + '">🐟 ' + esc(f.cn) + ' ↗</a>').join('');
+    const enEl = document.getElementById('randEn');
+    enEl.classList.remove('show');
+    enEl.textContent = 'EN: ' + t.en;
+    document.getElementById('randToggleEn').textContent = '对照英文原文';
+    document.getElementById('randMask').classList.add('open');
+  }
+  function closeRand() { document.getElementById('randMask').classList.remove('open'); }
+
+  document.getElementById('catTabs').addEventListener('click', function (e) {
+    const t = e.target.closest('.cat-tab');
+    if (!t) return;
+    state.cat = t.dataset.cat;
+    render();
+  });
+  const searchInput = document.getElementById('search');
+  searchInput.addEventListener('input', function () {
+    state.query = searchInput.value;
+    document.getElementById('searchBox').classList.toggle('has-val', !!searchInput.value);
+    render();
+  });
+  document.getElementById('searchClear').addEventListener('click', function () {
+    searchInput.value = ''; state.query = '';
+    document.getElementById('searchBox').classList.remove('has-val');
+    render();
+  });
+  document.getElementById('sortSel').addEventListener('change', function (e) { state.sort = e.target.value; render(); });
+  document.getElementById('noteOnlyBtn').addEventListener('click', function () { state.noteOnly = !state.noteOnly; render(); });
+  document.getElementById('expandAllBtn').addEventListener('click', function () { state.expandAll = !state.expandAll; render(); });
+
+  document.getElementById('randomBtn').addEventListener('click', drawRandom);
+  document.getElementById('randAgain').addEventListener('click', drawRandom);
+  document.getElementById('randClose').addEventListener('click', closeRand);
+  document.getElementById('randMask').addEventListener('click', function (e) { if (e.target === this) closeRand(); });
+  document.getElementById('randToggleEn').addEventListener('click', function () {
+    const el = document.getElementById('randEn');
+    el.classList.toggle('show');
+    this.textContent = el.classList.contains('show') ? '隐藏英文原文' : '对照英文原文';
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeRand(); });
+
+  renderStats();
+  render();
+  window.__tipsReady = true;
+})();
+</script>
+</body>
+</html>

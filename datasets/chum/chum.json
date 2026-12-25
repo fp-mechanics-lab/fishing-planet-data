@@ -2,13 +2,13 @@
   "meta": {
     "title": "Fishing Planet chum attraction data",
     "schema_version": 1,
-    "generated": "2026-12-19",
+    "generated": "2026-12-25",
     "repository": "https://github.com/fp-mechanics-lab/fishing-planet-data",
     "license": "MIT",
     "game": {
       "name": "Fishing Planet",
-      "captured": "2026-05 to 2026-11",
-      "last_verified": "2026-11-15"
+      "captured": "2026-05 to 2026-12",
+      "last_verified": "2026-12-22"
     },
     "names": "Item and fish names are the game's Simplified Chinese localization. fish_code is the game's internal code; suffix Y/T/U = young/trophy/unique form.",
     "units": {
@@ -31,7 +31,7 @@
           "items": 30,
           "with_fish_attract": 15,
           "with_bite_influence": 0,
-          "distinct_tables": 12
+          "distinct_tables": 14
         },
         "aroma": {
           "items": 22,
@@ -55,10 +55,11 @@
       "fish_referenced": 311,
       "fish_id_unresolved": 12
     },
-    "placeholders_removed": 265,
+    "placeholders_removed": 266,
     "caveats": [
       "fishAttract.a is a per-recipe parameter, not the whole bag's total. When mixing, the client weights and normalises within the same ingredient type: sum(w_i * a_i(fish)) / sum(w_i).",
       "Many items share one identical table (same table_id). Check table_id before concluding that two items attract differently.",
+      "Tables are deduplicated on the full captured row list, including zero-score rows; items with identical positive scores can still have different table_ids if captured zero rows differ.",
       "Young / normal / trophy / unique forms of one species are separate FishIds and separate rows. The highest score in a family is not necessarily the score of a single species.",
       "Particles have no fishAttract list. Their biteInfluence weight_mod (1.1-1.3) points to a fish size/weight modifier; the server-side formula is not verified.",
       "Concentration curve parameters (attractMax*/detractMax*) are captured as raw values; the interpolation formula is not reverse-engineered and the client's UpdateIngredients does not consume them.",
@@ -450,11 +451,15 @@
           },
           {
             "id": 3010,
-            "a": 20
+            "a": 5
           },
           {
             "id": 3011,
-            "a": 15
+            "a": 2
+          },
+          {
+            "id": 5336,
+            "a": 0
           },
           {
             "id": 3012,
@@ -1049,11 +1054,15 @@
           },
           {
             "id": 3010,
-            "a": 15
+            "a": 5
           },
           {
             "id": 3011,
-            "a": 12
+            "a": 3
+          },
+          {
+            "id": 5336,
+            "a": 0
           },
           {
             "id": 3012,
@@ -1636,11 +1645,15 @@
           },
           {
             "id": 3010,
-            "a": 20
+            "a": 5
           },
           {
             "id": 3011,
-            "a": 15
+            "a": 3
+          },
+          {
+            "id": 5336,
+            "a": 0
           },
           {
             "id": 3012,
@@ -2223,11 +2236,15 @@
           },
           {
             "id": 3010,
-            "a": 20
+            "a": 4
           },
           {
             "id": 3011,
-            "a": 15
+            "a": 3
+          },
+          {
+            "id": 5336,
+            "a": 0
           },
           {
             "id": 3012,
@@ -2822,11 +2839,15 @@
           },
           {
             "id": 3010,
-            "a": 20
+            "a": 4
           },
           {
             "id": 3011,
-            "a": 15
+            "a": 3
+          },
+          {
+            "id": 5336,
+            "a": 0
           },
           {
             "id": 3012,
@@ -4226,11 +4247,15 @@
           },
           {
             "id": 3010,
-            "a": 20
+            "a": 4
           },
           {
             "id": 3011,
-            "a": 15
+            "a": 3
+          },
+          {
+            "id": 5336,
+            "a": 0
           },
           {
             "id": 3012,
@@ -4837,11 +4862,15 @@
           },
           {
             "id": 3010,
-            "a": 20
+            "a": 5
           },
           {
             "id": 3011,
-            "a": 15
+            "a": 3
+          },
+          {
+            "id": 5336,
+            "a": 0
           },
           {
             "id": 3012,
@@ -5540,11 +5569,15 @@
           },
           {
             "id": 3010,
-            "a": 20
+            "a": 4
           },
           {
             "id": 3011,
-            "a": 15
+            "a": 3
+          },
+          {
+            "id": 5336,
+            "a": 0
           },
           {
             "id": 3012,
@@ -6170,7 +6203,7 @@
       "type": "base",
       "sub_type": 137,
       "has_attraction_data": true,
-      "table_id": "base-09",
+      "table_id": "base-11",
       "attrs": {
         "fish": "底层鱼类，鲤鱼",
         "water": "湖泊、缓流水河流",
@@ -6398,11 +6431,11 @@
           },
           {
             "id": 3010,
-            "a": 20
+            "a": 5
           },
           {
             "id": 3011,
-            "a": 15
+            "a": 3
           },
           {
             "id": 3012,
@@ -6619,7 +6652,7 @@
       "type": "base",
       "sub_type": 137,
       "has_attraction_data": true,
-      "table_id": "base-09",
+      "table_id": "base-12",
       "attrs": {
         "fish": "底层鱼类，鲤鱼",
         "water": "湖泊、缓流水河流",
@@ -6847,11 +6880,15 @@
           },
           {
             "id": 3010,
-            "a": 20
+            "a": 2
           },
           {
             "id": 3011,
-            "a": 15
+            "a": 1
+          },
+          {
+            "id": 5336,
+            "a": 0
           },
           {
             "id": 3012,
@@ -7002,7 +7039,7 @@
       "type": "base",
       "sub_type": 137,
       "has_attraction_data": true,
-      "table_id": "base-11",
+      "table_id": "base-13",
       "attrs": {
         "fish": "所有白色鱼",
         "water": "湖泊、缓流水河流",
@@ -7230,11 +7267,15 @@
           },
           {
             "id": 3010,
-            "a": 20
+            "a": 2
           },
           {
             "id": 3011,
-            "a": 15
+            "a": 1
+          },
+          {
+            "id": 5336,
+            "a": 0
           },
           {
             "id": 3012,
@@ -7385,7 +7426,7 @@
       "type": "base",
       "sub_type": 137,
       "has_attraction_data": true,
-      "table_id": "base-11",
+      "table_id": "base-13",
       "attrs": {
         "fish": "所有白色鱼",
         "water": "湖泊、缓流水河流",
@@ -7613,11 +7654,15 @@
           },
           {
             "id": 3010,
-            "a": 20
+            "a": 2
           },
           {
             "id": 3011,
-            "a": 15
+            "a": 1
+          },
+          {
+            "id": 5336,
+            "a": 0
           },
           {
             "id": 3012,
@@ -7768,7 +7813,7 @@
       "type": "base",
       "sub_type": 137,
       "has_attraction_data": true,
-      "table_id": "base-12",
+      "table_id": "base-14",
       "attrs": {
         "fish": "所有白色鱼",
         "water": "湖泊、缓流水河流",
@@ -22273,13 +22318,6 @@
           "score": 20
         },
         {
-          "fish_id": 3010,
-          "fish_code": null,
-          "fish_name": "纵带泥鳅",
-          "form": "normal",
-          "score": 20
-        },
-        {
           "fish_id": 3012,
           "fish_code": null,
           "fish_name": "葛氏鲈塘鳢",
@@ -22403,13 +22441,6 @@
           "fish_code": null,
           "fish_name": "特殊欧洲鳗鲡",
           "form": "unique",
-          "score": 15
-        },
-        {
-          "fish_id": 3011,
-          "fish_code": null,
-          "fish_name": "奖杯纵带泥鳅",
-          "form": "trophy",
           "score": 15
         },
         {
@@ -22798,6 +22829,13 @@
           "score": 5
         },
         {
+          "fish_id": 3010,
+          "fish_code": null,
+          "fish_name": "纵带泥鳅",
+          "form": "normal",
+          "score": 5
+        },
+        {
           "fish_id": 2000,
           "fish_code": null,
           "fish_name": "河鲈",
@@ -22999,6 +23037,20 @@
           "fish_name": "欧洲鳇",
           "form": "normal",
           "score": 2
+        },
+        {
+          "fish_id": 3011,
+          "fish_code": null,
+          "fish_name": "奖杯纵带泥鳅",
+          "form": "trophy",
+          "score": 2
+        },
+        {
+          "fish_id": 5336,
+          "fish_code": null,
+          "fish_name": "特殊纵带泥鳅",
+          "form": "unique",
+          "score": 0
         }
       ]
     },
@@ -23560,13 +23612,6 @@
           "score": 15
         },
         {
-          "fish_id": 3010,
-          "fish_code": null,
-          "fish_name": "纵带泥鳅",
-          "form": "normal",
-          "score": 15
-        },
-        {
           "fish_id": 3013,
           "fish_code": null,
           "fish_name": "奖杯葛氏鲈塘鳢",
@@ -23654,13 +23699,6 @@
           "fish_id": 3008,
           "fish_code": null,
           "fish_name": "奖杯 欧洲鳗鲡",
-          "form": "trophy",
-          "score": 12
-        },
-        {
-          "fish_id": 3011,
-          "fish_code": null,
-          "fish_name": "奖杯纵带泥鳅",
           "form": "trophy",
           "score": 12
         },
@@ -23999,6 +24037,27 @@
           "fish_name": "特殊西伯利亚哲罗鲑",
           "form": "unique",
           "score": 5
+        },
+        {
+          "fish_id": 3010,
+          "fish_code": null,
+          "fish_name": "纵带泥鳅",
+          "form": "normal",
+          "score": 5
+        },
+        {
+          "fish_id": 3011,
+          "fish_code": null,
+          "fish_name": "奖杯纵带泥鳅",
+          "form": "trophy",
+          "score": 3
+        },
+        {
+          "fish_id": 5336,
+          "fish_code": null,
+          "fish_name": "特殊纵带泥鳅",
+          "form": "unique",
+          "score": 0
         }
       ]
     },
@@ -24203,13 +24262,6 @@
           "score": 20
         },
         {
-          "fish_id": 3010,
-          "fish_code": null,
-          "fish_name": "纵带泥鳅",
-          "form": "normal",
-          "score": 20
-        },
-        {
           "fish_id": 3012,
           "fish_code": null,
           "fish_name": "葛氏鲈塘鳢",
@@ -24360,13 +24412,6 @@
           "fish_id": 3006,
           "fish_code": null,
           "fish_name": "奖杯黑口新虾虎鱼",
-          "form": "trophy",
-          "score": 15
-        },
-        {
-          "fish_id": 3011,
-          "fish_code": null,
-          "fish_name": "奖杯纵带泥鳅",
           "form": "trophy",
           "score": 15
         },
@@ -24735,6 +24780,13 @@
           "score": 5
         },
         {
+          "fish_id": 3010,
+          "fish_code": null,
+          "fish_name": "纵带泥鳅",
+          "form": "normal",
+          "score": 5
+        },
+        {
           "fish_id": 3015,
           "fish_code": null,
           "fish_name": "奖杯厚唇灰鲻鱼",
@@ -24747,6 +24799,13 @@
           "fish_name": "奖杯欧川鲽",
           "form": "trophy",
           "score": 5
+        },
+        {
+          "fish_id": 3011,
+          "fish_code": null,
+          "fish_name": "奖杯纵带泥鳅",
+          "form": "trophy",
+          "score": 3
         },
         {
           "fish_id": 2000,
@@ -24978,6 +25037,13 @@
           "fish_name": "特殊欧川鲽",
           "form": "unique",
           "score": 1
+        },
+        {
+          "fish_id": 5336,
+          "fish_code": null,
+          "fish_name": "特殊纵带泥鳅",
+          "form": "unique",
+          "score": 0
         }
       ]
     },
@@ -25252,13 +25318,6 @@
           "score": 20
         },
         {
-          "fish_id": 3010,
-          "fish_code": null,
-          "fish_name": "纵带泥鳅",
-          "form": "normal",
-          "score": 20
-        },
-        {
           "fish_id": 3012,
           "fish_code": null,
           "fish_name": "葛氏鲈塘鳢",
@@ -25403,13 +25462,6 @@
           "fish_code": null,
           "fish_name": "特殊欧洲鳗鲡",
           "form": "unique",
-          "score": 15
-        },
-        {
-          "fish_id": 3011,
-          "fish_code": null,
-          "fish_name": "奖杯纵带泥鳅",
-          "form": "trophy",
           "score": 15
         },
         {
@@ -25756,6 +25808,20 @@
           "score": 5
         },
         {
+          "fish_id": 3010,
+          "fish_code": null,
+          "fish_name": "纵带泥鳅",
+          "form": "normal",
+          "score": 4
+        },
+        {
+          "fish_id": 3011,
+          "fish_code": null,
+          "fish_name": "奖杯纵带泥鳅",
+          "form": "trophy",
+          "score": 3
+        },
+        {
           "fish_id": 2000,
           "fish_code": null,
           "fish_name": "河鲈",
@@ -25957,6 +26023,13 @@
           "fish_name": "欧洲鳇",
           "form": "normal",
           "score": 2
+        },
+        {
+          "fish_id": 5336,
+          "fish_code": null,
+          "fish_name": "特殊纵带泥鳅",
+          "form": "unique",
+          "score": 0
         }
       ]
     },
@@ -26469,13 +26542,6 @@
           "score": 20
         },
         {
-          "fish_id": 3010,
-          "fish_code": null,
-          "fish_name": "纵带泥鳅",
-          "form": "normal",
-          "score": 20
-        },
-        {
           "fish_id": 3012,
           "fish_code": null,
           "fish_name": "葛氏鲈塘鳢",
@@ -26578,13 +26644,6 @@
           "fish_code": null,
           "fish_name": "特殊欧洲鳗鲡",
           "form": "unique",
-          "score": 15
-        },
-        {
-          "fish_id": 3011,
-          "fish_code": null,
-          "fish_name": "奖杯纵带泥鳅",
-          "form": "trophy",
           "score": 15
         },
         {
@@ -26754,6 +26813,20 @@
           "fish_name": "特殊丁鱥",
           "form": "unique",
           "score": 5
+        },
+        {
+          "fish_id": 3010,
+          "fish_code": null,
+          "fish_name": "纵带泥鳅",
+          "form": "normal",
+          "score": 4
+        },
+        {
+          "fish_id": 3011,
+          "fish_code": null,
+          "fish_name": "奖杯纵带泥鳅",
+          "form": "trophy",
+          "score": 3
         },
         {
           "fish_id": 2000,
@@ -26957,6 +27030,13 @@
           "fish_name": "欧洲鳇",
           "form": "normal",
           "score": 2
+        },
+        {
+          "fish_id": 5336,
+          "fish_code": null,
+          "fish_name": "特殊纵带泥鳅",
+          "form": "unique",
+          "score": 0
         }
       ]
     },
@@ -28553,13 +28633,6 @@
           "score": 20
         },
         {
-          "fish_id": 3010,
-          "fish_code": null,
-          "fish_name": "纵带泥鳅",
-          "form": "normal",
-          "score": 20
-        },
-        {
           "fish_id": 3012,
           "fish_code": null,
           "fish_name": "葛氏鲈塘鳢",
@@ -28634,13 +28707,6 @@
           "fish_code": null,
           "fish_name": "特殊欧洲鳗鲡",
           "form": "unique",
-          "score": 15
-        },
-        {
-          "fish_id": 3011,
-          "fish_code": null,
-          "fish_name": "奖杯纵带泥鳅",
-          "form": "trophy",
           "score": 15
         },
         {
@@ -28847,6 +28913,13 @@
           "score": 7
         },
         {
+          "fish_id": 3010,
+          "fish_code": null,
+          "fish_name": "纵带泥鳅",
+          "form": "normal",
+          "score": 4
+        },
+        {
           "fish_id": 2000,
           "fish_code": null,
           "fish_name": "河鲈",
@@ -29048,6 +29121,20 @@
           "fish_name": "欧洲鳇",
           "form": "normal",
           "score": 3
+        },
+        {
+          "fish_id": 3011,
+          "fish_code": null,
+          "fish_name": "奖杯纵带泥鳅",
+          "form": "trophy",
+          "score": 3
+        },
+        {
+          "fish_id": 5336,
+          "fish_code": null,
+          "fish_name": "特殊纵带泥鳅",
+          "form": "unique",
+          "score": 0
         }
       ]
     },
@@ -29574,13 +29661,6 @@
           "score": 20
         },
         {
-          "fish_id": 3010,
-          "fish_code": null,
-          "fish_name": "纵带泥鳅",
-          "form": "normal",
-          "score": 20
-        },
-        {
           "fish_id": 3012,
           "fish_code": null,
           "fish_name": "葛氏鲈塘鳢",
@@ -29819,13 +29899,6 @@
           "score": 15
         },
         {
-          "fish_id": 3011,
-          "fish_code": null,
-          "fish_name": "奖杯纵带泥鳅",
-          "form": "trophy",
-          "score": 15
-        },
-        {
           "fish_id": 3013,
           "fish_code": null,
           "fish_name": "奖杯葛氏鲈塘鳢",
@@ -29894,6 +29967,13 @@
           "fish_name": "特殊刚果黄鱼",
           "form": "unique",
           "score": 10
+        },
+        {
+          "fish_id": 3010,
+          "fish_code": null,
+          "fish_name": "纵带泥鳅",
+          "form": "normal",
+          "score": 5
         },
         {
           "fish_id": 2000,
@@ -30069,6 +30149,20 @@
           "fish_name": "特殊西伯利亚哲罗鲑",
           "form": "unique",
           "score": 3
+        },
+        {
+          "fish_id": 3011,
+          "fish_code": null,
+          "fish_name": "奖杯纵带泥鳅",
+          "form": "trophy",
+          "score": 3
+        },
+        {
+          "fish_id": 5336,
+          "fish_code": null,
+          "fish_name": "特殊纵带泥鳅",
+          "form": "unique",
+          "score": 0
         }
       ]
     },
@@ -30077,14 +30171,10 @@
       "type": "base",
       "kind": "fish_attract",
       "item_ids": [
-        31166,
-        31168,
-        31171
+        31166
       ],
       "item_names": [
-        "饲料盐基「姜饼」",
-        "经典马马利加",
-        "草莓马马利加"
+        "饲料盐基「姜饼」"
       ],
       "fish": [
         {
@@ -30522,13 +30612,6 @@
           "score": 20
         },
         {
-          "fish_id": 3010,
-          "fish_code": null,
-          "fish_name": "纵带泥鳅",
-          "form": "normal",
-          "score": 20
-        },
-        {
           "fish_id": 3012,
           "fish_code": null,
           "fish_name": "葛氏鲈塘鳢",
@@ -30589,13 +30672,6 @@
           "fish_code": null,
           "fish_name": "特殊欧洲鳗鲡",
           "form": "unique",
-          "score": 15
-        },
-        {
-          "fish_id": 3011,
-          "fish_code": null,
-          "fish_name": "奖杯纵带泥鳅",
-          "form": "trophy",
           "score": 15
         },
         {
@@ -30695,6 +30771,27 @@
           "fish_name": "特殊欧川鲽",
           "form": "unique",
           "score": 10
+        },
+        {
+          "fish_id": 3010,
+          "fish_code": null,
+          "fish_name": "纵带泥鳅",
+          "form": "normal",
+          "score": 4
+        },
+        {
+          "fish_id": 3011,
+          "fish_code": null,
+          "fish_name": "奖杯纵带泥鳅",
+          "form": "trophy",
+          "score": 3
+        },
+        {
+          "fish_id": 5336,
+          "fish_code": null,
+          "fish_name": "特殊纵带泥鳅",
+          "form": "unique",
+          "score": 0
         }
       ]
     },
@@ -31332,6 +31429,1257 @@
       "type": "base",
       "kind": "fish_attract",
       "item_ids": [
+        31168
+      ],
+      "item_names": [
+        "经典马马利加"
+      ],
+      "fish": [
+        {
+          "fish_id": 2216,
+          "fish_code": null,
+          "fish_name": "白鲢",
+          "form": "normal",
+          "score": 45
+        },
+        {
+          "fish_id": 2222,
+          "fish_code": null,
+          "fish_name": "F1杂交鲤鱼",
+          "form": "normal",
+          "score": 45
+        },
+        {
+          "fish_id": 2410,
+          "fish_code": null,
+          "fish_name": "白眼欧鳊",
+          "form": "normal",
+          "score": 45
+        },
+        {
+          "fish_id": 2600,
+          "fish_code": null,
+          "fish_name": "银鲫",
+          "form": "normal",
+          "score": 45
+        },
+        {
+          "fish_id": 2603,
+          "fish_code": null,
+          "fish_name": "黑鲫",
+          "form": "normal",
+          "score": 45
+        },
+        {
+          "fish_id": 41,
+          "fish_code": null,
+          "fish_name": "幼鲤鱼",
+          "form": "young",
+          "score": 40
+        },
+        {
+          "fish_id": 42,
+          "fish_code": null,
+          "fish_name": "鲤鱼",
+          "form": "normal",
+          "score": 40
+        },
+        {
+          "fish_id": 2207,
+          "fish_code": null,
+          "fish_name": "幽灵鲤鱼",
+          "form": "normal",
+          "score": 40
+        },
+        {
+          "fish_id": 2210,
+          "fish_code": null,
+          "fish_name": "草鱼",
+          "form": "normal",
+          "score": 40
+        },
+        {
+          "fish_id": 2217,
+          "fish_code": null,
+          "fish_name": "奖杯白鲢",
+          "form": "trophy",
+          "score": 40
+        },
+        {
+          "fish_id": 2223,
+          "fish_code": null,
+          "fish_name": "奖杯F1杂交鲤鱼",
+          "form": "trophy",
+          "score": 40
+        },
+        {
+          "fish_id": 2300,
+          "fish_code": null,
+          "fish_name": "丁鱥",
+          "form": "normal",
+          "score": 40
+        },
+        {
+          "fish_id": 2411,
+          "fish_code": null,
+          "fish_name": "奖杯白眼欧鳊",
+          "form": "trophy",
+          "score": 40
+        },
+        {
+          "fish_id": 2601,
+          "fish_code": null,
+          "fish_name": "奖杯银鲫",
+          "form": "trophy",
+          "score": 40
+        },
+        {
+          "fish_id": 2604,
+          "fish_code": null,
+          "fish_name": "奖杯黑鲫",
+          "form": "trophy",
+          "score": 40
+        },
+        {
+          "fish_id": 43,
+          "fish_code": null,
+          "fish_name": "奖杯鲤鱼",
+          "form": "trophy",
+          "score": 37
+        },
+        {
+          "fish_id": 2208,
+          "fish_code": null,
+          "fish_name": "奖杯幽灵鲤鱼",
+          "form": "trophy",
+          "score": 37
+        },
+        {
+          "fish_id": 2211,
+          "fish_code": null,
+          "fish_name": "奖杯草鱼",
+          "form": "trophy",
+          "score": 37
+        },
+        {
+          "fish_id": 44,
+          "fish_code": null,
+          "fish_name": "特殊鲤鱼",
+          "form": "unique",
+          "score": 35
+        },
+        {
+          "fish_id": 2200,
+          "fish_code": null,
+          "fish_name": "年轻镜鲤",
+          "form": "young",
+          "score": 35
+        },
+        {
+          "fish_id": 2201,
+          "fish_code": null,
+          "fish_name": "镜鲤",
+          "form": "normal",
+          "score": 35
+        },
+        {
+          "fish_id": 2202,
+          "fish_code": null,
+          "fish_name": "奖杯镜鲤",
+          "form": "trophy",
+          "score": 35
+        },
+        {
+          "fish_id": 2204,
+          "fish_code": null,
+          "fish_name": "裸鲤",
+          "form": "normal",
+          "score": 35
+        },
+        {
+          "fish_id": 2209,
+          "fish_code": null,
+          "fish_name": "特殊幽灵鲤鱼",
+          "form": "unique",
+          "score": 35
+        },
+        {
+          "fish_id": 2212,
+          "fish_code": null,
+          "fish_name": "特殊草鱼",
+          "form": "unique",
+          "score": 35
+        },
+        {
+          "fish_id": 2224,
+          "fish_code": null,
+          "fish_name": "特殊F1杂交鲤鱼",
+          "form": "unique",
+          "score": 35
+        },
+        {
+          "fish_id": 2301,
+          "fish_code": null,
+          "fish_name": "奖杯丁鱥",
+          "form": "trophy",
+          "score": 35
+        },
+        {
+          "fish_id": 2401,
+          "fish_code": null,
+          "fish_name": "欧鳊",
+          "form": "normal",
+          "score": 35
+        },
+        {
+          "fish_id": 2402,
+          "fish_code": null,
+          "fish_name": "奖杯欧鳊",
+          "form": "trophy",
+          "score": 35
+        },
+        {
+          "fish_id": 2404,
+          "fish_code": null,
+          "fish_name": "粗鳞鳊",
+          "form": "normal",
+          "score": 35
+        },
+        {
+          "fish_id": 2405,
+          "fish_code": null,
+          "fish_name": "奖杯粗鳞鳊",
+          "form": "trophy",
+          "score": 35
+        },
+        {
+          "fish_id": 2407,
+          "fish_code": null,
+          "fish_name": "上口欧鳊",
+          "form": "normal",
+          "score": 35
+        },
+        {
+          "fish_id": 2408,
+          "fish_code": null,
+          "fish_name": "奖杯上口欧鳊",
+          "form": "trophy",
+          "score": 35
+        },
+        {
+          "fish_id": 2602,
+          "fish_code": null,
+          "fish_name": "特殊银鲫",
+          "form": "unique",
+          "score": 35
+        },
+        {
+          "fish_id": 2605,
+          "fish_code": null,
+          "fish_name": "特殊黑鲫",
+          "form": "unique",
+          "score": 35
+        },
+        {
+          "fish_id": 2203,
+          "fish_code": null,
+          "fish_name": "特殊镜鲤",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2205,
+          "fish_code": null,
+          "fish_name": "奖杯裸鲤",
+          "form": "trophy",
+          "score": 30
+        },
+        {
+          "fish_id": 2206,
+          "fish_code": null,
+          "fish_name": "特殊裸鲤",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2218,
+          "fish_code": null,
+          "fish_name": "特殊白鲢",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2302,
+          "fish_code": null,
+          "fish_name": "特殊丁鱥",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2403,
+          "fish_code": null,
+          "fish_name": "特殊欧鳊",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2406,
+          "fish_code": null,
+          "fish_name": "特殊粗鳞鳊",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2409,
+          "fish_code": null,
+          "fish_name": "特殊上口欧鳊",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2412,
+          "fish_code": null,
+          "fish_name": "特殊白眼欧鳊",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2219,
+          "fish_code": null,
+          "fish_name": "花鲢鱼",
+          "form": "normal",
+          "score": 25
+        },
+        {
+          "fish_id": 3000,
+          "fish_code": null,
+          "fish_name": "鮈鱼",
+          "form": "normal",
+          "score": 25
+        },
+        {
+          "fish_id": 3004,
+          "fish_code": null,
+          "fish_name": "猴虾虎鱼",
+          "form": "normal",
+          "score": 25
+        },
+        {
+          "fish_id": 2100,
+          "fish_code": null,
+          "fish_name": "年轻欧鲶",
+          "form": "young",
+          "score": 20
+        },
+        {
+          "fish_id": 2220,
+          "fish_code": null,
+          "fish_name": "奖杯花鲢鱼",
+          "form": "trophy",
+          "score": 20
+        },
+        {
+          "fish_id": 2221,
+          "fish_code": null,
+          "fish_name": "特殊花鲢鱼",
+          "form": "unique",
+          "score": 20
+        },
+        {
+          "fish_id": 2606,
+          "fish_code": null,
+          "fish_name": "苦味鳑鲏",
+          "form": "normal",
+          "score": 20
+        },
+        {
+          "fish_id": 2801,
+          "fish_code": null,
+          "fish_name": "奖杯湖拟鲤",
+          "form": "trophy",
+          "score": 20
+        },
+        {
+          "fish_id": 2802,
+          "fish_code": null,
+          "fish_name": "特殊湖拟鲤",
+          "form": "unique",
+          "score": 20
+        },
+        {
+          "fish_id": 2804,
+          "fish_code": null,
+          "fish_name": "奖杯红眼鱼",
+          "form": "trophy",
+          "score": 20
+        },
+        {
+          "fish_id": 2805,
+          "fish_code": null,
+          "fish_name": "特殊红眼鱼",
+          "form": "unique",
+          "score": 20
+        },
+        {
+          "fish_id": 3001,
+          "fish_code": null,
+          "fish_name": "欧飘鱼",
+          "form": "normal",
+          "score": 20
+        },
+        {
+          "fish_id": 3002,
+          "fish_code": null,
+          "fish_name": "奖杯欧飘鱼",
+          "form": "trophy",
+          "score": 20
+        },
+        {
+          "fish_id": 3003,
+          "fish_code": null,
+          "fish_name": "特殊欧飘鱼",
+          "form": "unique",
+          "score": 20
+        },
+        {
+          "fish_id": 3005,
+          "fish_code": null,
+          "fish_name": "黑口新虾虎鱼",
+          "form": "normal",
+          "score": 20
+        },
+        {
+          "fish_id": 3006,
+          "fish_code": null,
+          "fish_name": "奖杯黑口新虾虎鱼",
+          "form": "trophy",
+          "score": 20
+        },
+        {
+          "fish_id": 3007,
+          "fish_code": null,
+          "fish_name": "欧洲鳗鲡",
+          "form": "normal",
+          "score": 20
+        },
+        {
+          "fish_id": 3008,
+          "fish_code": null,
+          "fish_name": "奖杯 欧洲鳗鲡",
+          "form": "trophy",
+          "score": 20
+        },
+        {
+          "fish_id": 3012,
+          "fish_code": null,
+          "fish_name": "葛氏鲈塘鳢",
+          "form": "normal",
+          "score": 20
+        },
+        {
+          "fish_id": 3017,
+          "fish_code": null,
+          "fish_name": "欧川鲽",
+          "form": "normal",
+          "score": 20
+        },
+        {
+          "fish_id": 2101,
+          "fish_code": null,
+          "fish_name": "欧鲶",
+          "form": "normal",
+          "score": 15
+        },
+        {
+          "fish_id": 2500,
+          "fish_code": null,
+          "fish_name": "欧鲢",
+          "form": "normal",
+          "score": 15
+        },
+        {
+          "fish_id": 2506,
+          "fish_code": null,
+          "fish_name": "高体雅罗鱼",
+          "form": "normal",
+          "score": 15
+        },
+        {
+          "fish_id": 2509,
+          "fish_code": null,
+          "fish_name": "雅罗鱼",
+          "form": "normal",
+          "score": 15
+        },
+        {
+          "fish_id": 2800,
+          "fish_code": null,
+          "fish_name": "湖拟鲤",
+          "form": "normal",
+          "score": 15
+        },
+        {
+          "fish_id": 2803,
+          "fish_code": null,
+          "fish_name": "红眼鱼",
+          "form": "normal",
+          "score": 15
+        },
+        {
+          "fish_id": 3009,
+          "fish_code": null,
+          "fish_name": "特殊欧洲鳗鲡",
+          "form": "unique",
+          "score": 15
+        },
+        {
+          "fish_id": 3013,
+          "fish_code": null,
+          "fish_name": "奖杯葛氏鲈塘鳢",
+          "form": "trophy",
+          "score": 15
+        },
+        {
+          "fish_id": 3014,
+          "fish_code": null,
+          "fish_name": "厚唇灰鲻鱼",
+          "form": "normal",
+          "score": 15
+        },
+        {
+          "fish_id": 3018,
+          "fish_code": null,
+          "fish_name": "奖杯欧川鲽",
+          "form": "trophy",
+          "score": 15
+        },
+        {
+          "fish_id": 2501,
+          "fish_code": null,
+          "fish_name": "奖杯欧鲢",
+          "form": "trophy",
+          "score": 12
+        },
+        {
+          "fish_id": 2507,
+          "fish_code": null,
+          "fish_name": "奖杯高体雅罗鱼",
+          "form": "trophy",
+          "score": 12
+        },
+        {
+          "fish_id": 2510,
+          "fish_code": null,
+          "fish_name": "奖杯雅罗鱼",
+          "form": "trophy",
+          "score": 12
+        },
+        {
+          "fish_id": 3015,
+          "fish_code": null,
+          "fish_name": "奖杯厚唇灰鲻鱼",
+          "form": "trophy",
+          "score": 12
+        },
+        {
+          "fish_id": 2102,
+          "fish_code": null,
+          "fish_name": "奖杯欧鲶",
+          "form": "trophy",
+          "score": 10
+        },
+        {
+          "fish_id": 2103,
+          "fish_code": null,
+          "fish_name": "特殊欧鲶",
+          "form": "unique",
+          "score": 10
+        },
+        {
+          "fish_id": 2502,
+          "fish_code": null,
+          "fish_name": "特殊欧鲢",
+          "form": "unique",
+          "score": 10
+        },
+        {
+          "fish_id": 2508,
+          "fish_code": null,
+          "fish_name": "特殊高体雅罗鱼",
+          "form": "unique",
+          "score": 10
+        },
+        {
+          "fish_id": 2511,
+          "fish_code": null,
+          "fish_name": "特殊雅罗鱼",
+          "form": "unique",
+          "score": 10
+        },
+        {
+          "fish_id": 3016,
+          "fish_code": null,
+          "fish_name": "特殊厚唇灰鲻鱼",
+          "form": "unique",
+          "score": 10
+        },
+        {
+          "fish_id": 3019,
+          "fish_code": null,
+          "fish_name": "特殊欧川鲽",
+          "form": "unique",
+          "score": 10
+        },
+        {
+          "fish_id": 3010,
+          "fish_code": null,
+          "fish_name": "纵带泥鳅",
+          "form": "normal",
+          "score": 5
+        },
+        {
+          "fish_id": 3011,
+          "fish_code": null,
+          "fish_name": "奖杯纵带泥鳅",
+          "form": "trophy",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "table_id": "base-12",
+      "type": "base",
+      "kind": "fish_attract",
+      "item_ids": [
+        31171
+      ],
+      "item_names": [
+        "草莓马马利加"
+      ],
+      "fish": [
+        {
+          "fish_id": 2216,
+          "fish_code": null,
+          "fish_name": "白鲢",
+          "form": "normal",
+          "score": 45
+        },
+        {
+          "fish_id": 2222,
+          "fish_code": null,
+          "fish_name": "F1杂交鲤鱼",
+          "form": "normal",
+          "score": 45
+        },
+        {
+          "fish_id": 2410,
+          "fish_code": null,
+          "fish_name": "白眼欧鳊",
+          "form": "normal",
+          "score": 45
+        },
+        {
+          "fish_id": 2600,
+          "fish_code": null,
+          "fish_name": "银鲫",
+          "form": "normal",
+          "score": 45
+        },
+        {
+          "fish_id": 2603,
+          "fish_code": null,
+          "fish_name": "黑鲫",
+          "form": "normal",
+          "score": 45
+        },
+        {
+          "fish_id": 41,
+          "fish_code": null,
+          "fish_name": "幼鲤鱼",
+          "form": "young",
+          "score": 40
+        },
+        {
+          "fish_id": 42,
+          "fish_code": null,
+          "fish_name": "鲤鱼",
+          "form": "normal",
+          "score": 40
+        },
+        {
+          "fish_id": 2207,
+          "fish_code": null,
+          "fish_name": "幽灵鲤鱼",
+          "form": "normal",
+          "score": 40
+        },
+        {
+          "fish_id": 2210,
+          "fish_code": null,
+          "fish_name": "草鱼",
+          "form": "normal",
+          "score": 40
+        },
+        {
+          "fish_id": 2217,
+          "fish_code": null,
+          "fish_name": "奖杯白鲢",
+          "form": "trophy",
+          "score": 40
+        },
+        {
+          "fish_id": 2223,
+          "fish_code": null,
+          "fish_name": "奖杯F1杂交鲤鱼",
+          "form": "trophy",
+          "score": 40
+        },
+        {
+          "fish_id": 2300,
+          "fish_code": null,
+          "fish_name": "丁鱥",
+          "form": "normal",
+          "score": 40
+        },
+        {
+          "fish_id": 2411,
+          "fish_code": null,
+          "fish_name": "奖杯白眼欧鳊",
+          "form": "trophy",
+          "score": 40
+        },
+        {
+          "fish_id": 2601,
+          "fish_code": null,
+          "fish_name": "奖杯银鲫",
+          "form": "trophy",
+          "score": 40
+        },
+        {
+          "fish_id": 2604,
+          "fish_code": null,
+          "fish_name": "奖杯黑鲫",
+          "form": "trophy",
+          "score": 40
+        },
+        {
+          "fish_id": 43,
+          "fish_code": null,
+          "fish_name": "奖杯鲤鱼",
+          "form": "trophy",
+          "score": 37
+        },
+        {
+          "fish_id": 2208,
+          "fish_code": null,
+          "fish_name": "奖杯幽灵鲤鱼",
+          "form": "trophy",
+          "score": 37
+        },
+        {
+          "fish_id": 2211,
+          "fish_code": null,
+          "fish_name": "奖杯草鱼",
+          "form": "trophy",
+          "score": 37
+        },
+        {
+          "fish_id": 44,
+          "fish_code": null,
+          "fish_name": "特殊鲤鱼",
+          "form": "unique",
+          "score": 35
+        },
+        {
+          "fish_id": 2200,
+          "fish_code": null,
+          "fish_name": "年轻镜鲤",
+          "form": "young",
+          "score": 35
+        },
+        {
+          "fish_id": 2201,
+          "fish_code": null,
+          "fish_name": "镜鲤",
+          "form": "normal",
+          "score": 35
+        },
+        {
+          "fish_id": 2202,
+          "fish_code": null,
+          "fish_name": "奖杯镜鲤",
+          "form": "trophy",
+          "score": 35
+        },
+        {
+          "fish_id": 2204,
+          "fish_code": null,
+          "fish_name": "裸鲤",
+          "form": "normal",
+          "score": 35
+        },
+        {
+          "fish_id": 2209,
+          "fish_code": null,
+          "fish_name": "特殊幽灵鲤鱼",
+          "form": "unique",
+          "score": 35
+        },
+        {
+          "fish_id": 2212,
+          "fish_code": null,
+          "fish_name": "特殊草鱼",
+          "form": "unique",
+          "score": 35
+        },
+        {
+          "fish_id": 2224,
+          "fish_code": null,
+          "fish_name": "特殊F1杂交鲤鱼",
+          "form": "unique",
+          "score": 35
+        },
+        {
+          "fish_id": 2301,
+          "fish_code": null,
+          "fish_name": "奖杯丁鱥",
+          "form": "trophy",
+          "score": 35
+        },
+        {
+          "fish_id": 2401,
+          "fish_code": null,
+          "fish_name": "欧鳊",
+          "form": "normal",
+          "score": 35
+        },
+        {
+          "fish_id": 2402,
+          "fish_code": null,
+          "fish_name": "奖杯欧鳊",
+          "form": "trophy",
+          "score": 35
+        },
+        {
+          "fish_id": 2404,
+          "fish_code": null,
+          "fish_name": "粗鳞鳊",
+          "form": "normal",
+          "score": 35
+        },
+        {
+          "fish_id": 2405,
+          "fish_code": null,
+          "fish_name": "奖杯粗鳞鳊",
+          "form": "trophy",
+          "score": 35
+        },
+        {
+          "fish_id": 2407,
+          "fish_code": null,
+          "fish_name": "上口欧鳊",
+          "form": "normal",
+          "score": 35
+        },
+        {
+          "fish_id": 2408,
+          "fish_code": null,
+          "fish_name": "奖杯上口欧鳊",
+          "form": "trophy",
+          "score": 35
+        },
+        {
+          "fish_id": 2602,
+          "fish_code": null,
+          "fish_name": "特殊银鲫",
+          "form": "unique",
+          "score": 35
+        },
+        {
+          "fish_id": 2605,
+          "fish_code": null,
+          "fish_name": "特殊黑鲫",
+          "form": "unique",
+          "score": 35
+        },
+        {
+          "fish_id": 2203,
+          "fish_code": null,
+          "fish_name": "特殊镜鲤",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2205,
+          "fish_code": null,
+          "fish_name": "奖杯裸鲤",
+          "form": "trophy",
+          "score": 30
+        },
+        {
+          "fish_id": 2206,
+          "fish_code": null,
+          "fish_name": "特殊裸鲤",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2218,
+          "fish_code": null,
+          "fish_name": "特殊白鲢",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2302,
+          "fish_code": null,
+          "fish_name": "特殊丁鱥",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2403,
+          "fish_code": null,
+          "fish_name": "特殊欧鳊",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2406,
+          "fish_code": null,
+          "fish_name": "特殊粗鳞鳊",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2409,
+          "fish_code": null,
+          "fish_name": "特殊上口欧鳊",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2412,
+          "fish_code": null,
+          "fish_name": "特殊白眼欧鳊",
+          "form": "unique",
+          "score": 30
+        },
+        {
+          "fish_id": 2219,
+          "fish_code": null,
+          "fish_name": "花鲢鱼",
+          "form": "normal",
+          "score": 25
+        },
+        {
+          "fish_id": 3000,
+          "fish_code": null,
+          "fish_name": "鮈鱼",
+          "form": "normal",
+          "score": 25
+        },
+        {
+          "fish_id": 3004,
+          "fish_code": null,
+          "fish_name": "猴虾虎鱼",
+          "form": "normal",
+          "score": 25
+        },
+        {
+          "fish_id": 2100,
+          "fish_code": null,
+          "fish_name": "年轻欧鲶",
+          "form": "young",
+          "score": 20
+        },
+        {
+          "fish_id": 2220,
+          "fish_code": null,
+          "fish_name": "奖杯花鲢鱼",
+          "form": "trophy",
+          "score": 20
+        },
+        {
+          "fish_id": 2221,
+          "fish_code": null,
+          "fish_name": "特殊花鲢鱼",
+          "form": "unique",
+          "score": 20
+        },
+        {
+          "fish_id": 2606,
+          "fish_code": null,
+          "fish_name": "苦味鳑鲏",
+          "form": "normal",
+          "score": 20
+        },
+        {
+          "fish_id": 2801,
+          "fish_code": null,
+          "fish_name": "奖杯湖拟鲤",
+          "form": "trophy",
+          "score": 20
+        },
+        {
+          "fish_id": 2802,
+          "fish_code": null,
+          "fish_name": "特殊湖拟鲤",
+          "form": "unique",
+          "score": 20
+        },
+        {
+          "fish_id": 2804,
+          "fish_code": null,
+          "fish_name": "奖杯红眼鱼",
+          "form": "trophy",
+          "score": 20
+        },
+        {
+          "fish_id": 2805,
+          "fish_code": null,
+          "fish_name": "特殊红眼鱼",
+          "form": "unique",
+          "score": 20
+        },
+        {
+          "fish_id": 3001,
+          "fish_code": null,
+          "fish_name": "欧飘鱼",
+          "form": "normal",
+          "score": 20
+        },
+        {
+          "fish_id": 3002,
+          "fish_code": null,
+          "fish_name": "奖杯欧飘鱼",
+          "form": "trophy",
+          "score": 20
+        },
+        {
+          "fish_id": 3003,
+          "fish_code": null,
+          "fish_name": "特殊欧飘鱼",
+          "form": "unique",
+          "score": 20
+        },
+        {
+          "fish_id": 3005,
+          "fish_code": null,
+          "fish_name": "黑口新虾虎鱼",
+          "form": "normal",
+          "score": 20
+        },
+        {
+          "fish_id": 3006,
+          "fish_code": null,
+          "fish_name": "奖杯黑口新虾虎鱼",
+          "form": "trophy",
+          "score": 20
+        },
+        {
+          "fish_id": 3007,
+          "fish_code": null,
+          "fish_name": "欧洲鳗鲡",
+          "form": "normal",
+          "score": 20
+        },
+        {
+          "fish_id": 3008,
+          "fish_code": null,
+          "fish_name": "奖杯 欧洲鳗鲡",
+          "form": "trophy",
+          "score": 20
+        },
+        {
+          "fish_id": 3012,
+          "fish_code": null,
+          "fish_name": "葛氏鲈塘鳢",
+          "form": "normal",
+          "score": 20
+        },
+        {
+          "fish_id": 3017,
+          "fish_code": null,
+          "fish_name": "欧川鲽",
+          "form": "normal",
+          "score": 20
+        },
+        {
+          "fish_id": 2101,
+          "fish_code": null,
+          "fish_name": "欧鲶",
+          "form": "normal",
+          "score": 15
+        },
+        {
+          "fish_id": 2500,
+          "fish_code": null,
+          "fish_name": "欧鲢",
+          "form": "normal",
+          "score": 15
+        },
+        {
+          "fish_id": 2506,
+          "fish_code": null,
+          "fish_name": "高体雅罗鱼",
+          "form": "normal",
+          "score": 15
+        },
+        {
+          "fish_id": 2509,
+          "fish_code": null,
+          "fish_name": "雅罗鱼",
+          "form": "normal",
+          "score": 15
+        },
+        {
+          "fish_id": 2800,
+          "fish_code": null,
+          "fish_name": "湖拟鲤",
+          "form": "normal",
+          "score": 15
+        },
+        {
+          "fish_id": 2803,
+          "fish_code": null,
+          "fish_name": "红眼鱼",
+          "form": "normal",
+          "score": 15
+        },
+        {
+          "fish_id": 3009,
+          "fish_code": null,
+          "fish_name": "特殊欧洲鳗鲡",
+          "form": "unique",
+          "score": 15
+        },
+        {
+          "fish_id": 3013,
+          "fish_code": null,
+          "fish_name": "奖杯葛氏鲈塘鳢",
+          "form": "trophy",
+          "score": 15
+        },
+        {
+          "fish_id": 3014,
+          "fish_code": null,
+          "fish_name": "厚唇灰鲻鱼",
+          "form": "normal",
+          "score": 15
+        },
+        {
+          "fish_id": 3018,
+          "fish_code": null,
+          "fish_name": "奖杯欧川鲽",
+          "form": "trophy",
+          "score": 15
+        },
+        {
+          "fish_id": 2501,
+          "fish_code": null,
+          "fish_name": "奖杯欧鲢",
+          "form": "trophy",
+          "score": 12
+        },
+        {
+          "fish_id": 2507,
+          "fish_code": null,
+          "fish_name": "奖杯高体雅罗鱼",
+          "form": "trophy",
+          "score": 12
+        },
+        {
+          "fish_id": 2510,
+          "fish_code": null,
+          "fish_name": "奖杯雅罗鱼",
+          "form": "trophy",
+          "score": 12
+        },
+        {
+          "fish_id": 3015,
+          "fish_code": null,
+          "fish_name": "奖杯厚唇灰鲻鱼",
+          "form": "trophy",
+          "score": 12
+        },
+        {
+          "fish_id": 2102,
+          "fish_code": null,
+          "fish_name": "奖杯欧鲶",
+          "form": "trophy",
+          "score": 10
+        },
+        {
+          "fish_id": 2103,
+          "fish_code": null,
+          "fish_name": "特殊欧鲶",
+          "form": "unique",
+          "score": 10
+        },
+        {
+          "fish_id": 2502,
+          "fish_code": null,
+          "fish_name": "特殊欧鲢",
+          "form": "unique",
+          "score": 10
+        },
+        {
+          "fish_id": 2508,
+          "fish_code": null,
+          "fish_name": "特殊高体雅罗鱼",
+          "form": "unique",
+          "score": 10
+        },
+        {
+          "fish_id": 2511,
+          "fish_code": null,
+          "fish_name": "特殊雅罗鱼",
+          "form": "unique",
+          "score": 10
+        },
+        {
+          "fish_id": 3016,
+          "fish_code": null,
+          "fish_name": "特殊厚唇灰鲻鱼",
+          "form": "unique",
+          "score": 10
+        },
+        {
+          "fish_id": 3019,
+          "fish_code": null,
+          "fish_name": "特殊欧川鲽",
+          "form": "unique",
+          "score": 10
+        },
+        {
+          "fish_id": 3010,
+          "fish_code": null,
+          "fish_name": "纵带泥鳅",
+          "form": "normal",
+          "score": 2
+        },
+        {
+          "fish_id": 3011,
+          "fish_code": null,
+          "fish_name": "奖杯纵带泥鳅",
+          "form": "trophy",
+          "score": 1
+        },
+        {
+          "fish_id": 5336,
+          "fish_code": null,
+          "fish_name": "特殊纵带泥鳅",
+          "form": "unique",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "table_id": "base-13",
+      "type": "base",
+      "kind": "fish_attract",
+      "item_ids": [
         31172,
         31173
       ],
@@ -31789,13 +33137,6 @@
           "score": 20
         },
         {
-          "fish_id": 3010,
-          "fish_code": null,
-          "fish_name": "纵带泥鳅",
-          "form": "normal",
-          "score": 20
-        },
-        {
           "fish_id": 3012,
           "fish_code": null,
           "fish_name": "葛氏鲈塘鳢",
@@ -31849,13 +33190,6 @@
           "fish_code": null,
           "fish_name": "特殊欧洲鳗鲡",
           "form": "unique",
-          "score": 15
-        },
-        {
-          "fish_id": 3011,
-          "fish_code": null,
-          "fish_name": "奖杯纵带泥鳅",
-          "form": "trophy",
           "score": 15
         },
         {
@@ -31948,11 +33282,32 @@
           "fish_name": "特殊欧川鲽",
           "form": "unique",
           "score": 10
+        },
+        {
+          "fish_id": 3010,
+          "fish_code": null,
+          "fish_name": "纵带泥鳅",
+          "form": "normal",
+          "score": 2
+        },
+        {
+          "fish_id": 3011,
+          "fish_code": null,
+          "fish_name": "奖杯纵带泥鳅",
+          "form": "trophy",
+          "score": 1
+        },
+        {
+          "fish_id": 5336,
+          "fish_code": null,
+          "fish_name": "特殊纵带泥鳅",
+          "form": "unique",
+          "score": 0
         }
       ]
     },
     {
-      "table_id": "base-12",
+      "table_id": "base-14",
       "type": "base",
       "kind": "fish_attract",
       "item_ids": [

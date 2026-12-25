@@ -13,6 +13,8 @@
 | `tackle.html` | 物品数据库：1823 件装备与窝料，含隐藏属性、鱼种吸引力、浓度曲线 |
 | `baitdb.html` | 饵料数据库：路亚 / 传统饵 / 软饵的隐藏属性与按鱼种的吸引力 |
 | `recommender.html` | 饵料推荐器：按目标鱼种或饵料查吸引力匹配与适用鱼钩 |
+| `fishbook.html` | 鱼种图鉴：407 个鱼种群的立绘与官方介绍，形态切换、推荐饵吸引力与高分未推荐饵 |
+| `tips.html` | 游戏加载提示速查：85 条加载页提示整理（分类、校对译文与原文对照） |
 
 页面用 `<script>` 直接加载 `data/` 下的数据文件，地图数据在 `maps/data/`，所有路径都是相对路径，整个目录可以放在任何位置。
 
@@ -49,4 +51,4 @@ open fishing-planet-data/index.html
 
 ## English
 
-Unofficial Fishing Planet item data and offline lookup pages. Static HTML/JS, no build step: clone and open `index.html`. Pages: hot-spot maps (28 waters), tackle database (1823 items incl. hidden stats), bait database, bait recommender. Machine-readable datasets (JSON / CSV) with field notes live in `datasets/` — see `datasets/README.md`. Item and fish names are the game's Simplified Chinese localization; use IDs to map them to other languages. Everything in this repository (data and page code) is released under the MIT License. Not affiliated with Fishing Planet LLC.
+Unofficial Fishing Planet item data and offline lookup pages. Static HTML/JS, no build step: clone and open `index.html`. Pages: hot-spot maps (28 waters), tackle database (1823 items incl. hidden stats), bait database, bait recommender, fish encyclopedia (illustrated), and loading tips reference. Machine-readable datasets (JSON / CSV) with field notes live in `datasets/` — see `datasets/README.md`. Item and fish names are the game's Simplified Chinese localization; use IDs to map them to other languages. Everything in this repository (data and page code) is released under the MIT License. Not affiliated with Fishing Planet LLC.
