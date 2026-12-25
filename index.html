@@ -126,13 +126,13 @@ footer .update-info { color: #4caf50; }
             <div class="card-icon">🪱</div>
             <div class="card-title">饵料数据库</div>
             <div class="card-desc">全量饵料参数查询：吸引力、适合鱼种、装备等级。浏览和筛选所有可用饵料。</div>
-            <span class="card-tag" id="tag-baitdb">1060 种饵料</span>
+            <span class="card-tag" id="tag-baitdb">1064 种饵料</span>
         </a>
         <a class="nav-card fishbook" href="fishbook.html">
             <div class="card-icon">🐟</div>
             <div class="card-title">鱼种图鉴</div>
             <div class="card-desc">全鱼种游戏立绘与官方介绍，形态切换、推荐饵吸引力标注与高分未推荐饵推荐。</div>
-            <span class="card-tag" id="tag-fishbook">431+ 鱼种</span>
+            <span class="card-tag" id="tag-fishbook">407 鱼群 · 932 形态</span>
         </a>
         <a class="nav-card tackle" href="tackle.html">
             <div class="card-icon">⚙️</div>
@@ -163,14 +163,14 @@ footer .update-info { color: #4caf50; }
     var pondsCovered = MAPS_META.filter(function(m) {
         return typeof MAP_FISH !== 'undefined' && MAP_FISH.ponds.some(function(p) { return p.id === m.id && p.fish.length > 0; });
     }).length;
-    var totalBait = 1060;
+    var totalBait = 1064;
     var totalTackle = 1745;
     var totalChum = 155;
 
     // Update card tags with live counts
     document.getElementById('tag-maps').textContent = totalMaps + ' 水域 · ' + completeMaps + ' 完整地图';
     document.getElementById('tag-baitdb').textContent = totalBait + ' 种饵料';
-    document.getElementById('tag-fishbook').textContent = totalFish + '+ 鱼种';
+    document.getElementById('tag-fishbook').textContent = '407 鱼群 · 932 形态';
     document.getElementById('tag-tackle').textContent = totalTackle + ' 装备 · ' + totalChum + ' 窝料';
 
     // Render stats grid
